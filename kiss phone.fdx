@@ -1,0 +1,2340 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<FinalDraft DocumentType="Script" Template="No" Version="6">
+
+  <DocumentRef DateTime="20250414T184941" id="1908dd22-cc77-40e2-b20a-f834d5410896">
+    <XRef DateTime="20250414T174753" id="e41ed616-d0f8-40d0-b6d8-278dabdaf73f"/>
+  </DocumentRef>
+
+  <Content>
+    <Paragraph Type="Scene Heading" id="c8551364-395f-47c4-a6cb-b4d9a2e0ff8d">
+      <SceneProperties Length="2 7/8" Page="1" Title="">
+        <SceneArcBeats>
+          <CharacterArcBeat Name="MOM">
+            <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" OutlineLevel="0" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+          </CharacterArcBeat>
+          <CharacterArcBeat Name="SKY">
+            <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" OutlineLevel="0" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+          </CharacterArcBeat>
+          <CharacterArcBeat Name="VIA">
+            <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" OutlineLevel="0" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+          </CharacterArcBeat>
+        </SceneArcBeats>
+      </SceneProperties>
+      <Text>Int. Bedroom - day</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="5f576c2c-4f50-4b1f-915c-cad2247b5737">
+      <Text>Warm yellow lights shine on pastel pink walls. Clothes and papers lay scattered all across the floor. Plushies occupy most of the bed but for the corner, where a bottle of red nail polish, toe spacers, and a bag of cotton balls sit.</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="34444bdf-fb15-44bc-97df-8530f2d0000c">
+      <Text>VIA (18), a girl whose dark brown eyes constantly swirl with indiscernible thought, sits in all pink at a dressing table strewn with assorted makeup products. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="7cc9c6c8-4ce7-4906-ae91-91b810196cde">
+      <Text>Via applies eyeliner, looking in the mirror, blinking.</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="38eb2716-ebfc-4b7c-9e40-3f7317fb6b20">
+      <Text>The DOORBELL RINGS and the door opens. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="0ed71473-d3bc-4aa0-8e06-048fd14e0860">
+      <Text>Via snaps her head to look at her door, smearing her eyeliner.</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="1a263d94-66f7-493d-8776-1ee64f36ec75">
+      <Text>Mom (o.s.)</Text>
+    </Paragraph>
+    <Paragraph Type="Parenthetical" id="a4552145-45fd-4415-ae42-e1a0070964e5">
+      <Text>(indistinct)</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="dbea9e0c-b484-406a-8430-0ad67a6073db">
+      <Text>Yeah, she’s right up there. You wouldn’t mind bringing this up would you?</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="235f1cdd-8cd8-4eaf-8415-69d0c59bd3a8">
+      <Text>Via looks back at her reflection and hastily begins to fix it.</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="92bfa046-b366-4333-8bf8-443c4e817315">
+      <Text>SKY (o.s.)</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="1891b302-a1f0-421f-a3f9-6f026d9843ac">
+      <Text>Sure.</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="5e4a82ea-ac2a-4cfc-8d76-0ae59743b9d9">
+      <Text>SKY (18), a sharp-looking girl with long, pearly white teeth enters the door with mail in her hand. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="613543ac-3191-4feb-b21c-38aad1b1c6a1">
+      <Text>Via</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="afa2651c-53c4-46a0-a57f-2023007d1ee6">
+      <Text>Hi... sorry for looking so awful right now. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="e4062ef7-7567-4155-896e-96ad46f60b8e">
+      <Text>Via swivels around, still holding the eyeliner. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="720bdec9-c35a-412e-85a6-e791f0f2ce9c">
+      <Text>SKY</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="f0031af2-f491-4114-aa2a-72dc4cefc251">
+      <Text>You’re fishing. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="aa839906-1749-4d6b-8059-6c878dd785ca">
+      <Text>Sky walks towards the closet, not paying attention.</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="3d7ae32f-afc5-49ee-9716-55ff34400104">
+      <Text>VIA</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="cdef1e0e-77c3-46ea-87c9-5cd49407db33">
+      <Text>Well I can’t help it. I just want to know that I look good. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="3f20acf4-b5c8-4b23-a41a-564c294935bf">
+      <Text>Sky opens the door.</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="6a750cc7-f45b-4f00-bc3d-9e95a7c2a5b6">
+      <Text>SKY</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="ecdda888-695c-4a1f-ba30-ec8769c15ef9">
+      <Text>Look in the mirror then. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="28acd35f-f0d6-43d6-bc55-984e43226756">
+      <Text>She begins looking through Via’s wardrobe.</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="e734b8ae-c1ba-46dc-b3a0-115f52161c44">
+      <Text>VIA</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="b02db783-cf16-42e6-bf46-df3f6f978e37">
+      <Text>Well, I want to get some compliments. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="73f41fb1-fcb4-4bfa-aaec-346640b5815e">
+      <Text>Sky selects a soft PINK SWEATER.</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="db24a884-f03b-4f68-a466-2c163e62f8c2">
+      <Text>SKY</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="a1c360e1-f089-4836-8938-3ae601a15bae">
+      <Text>You’ll get plenty of those later. Here.</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="a37322f6-91d1-4214-a0ff-4d97a2b2f73a">
+      <Text>Sky tosses the stack of mail onto her bed. She then picks the sweater’s hanger off the rod.</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="497371ef-d15e-430e-938a-1f2fa97f40f6">
+      <Text>Via gets up and grabs the mail.</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="625b7b96-74be-4c77-b25e-5b9f13f53cc0">
+      <Text>Sky</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="59144f05-7d5b-40b4-ae0c-e82bc2e8a41c">
+      <Text>You don’t mind, right?</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="8216735e-38fa-4ef1-91cf-c046622280b8">
+      <Text>Via</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="97367e83-7f93-4d88-a42b-ba45226a326d">
+      <Text>Just bring it back.</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="7cdb6e27-6052-4240-b5ff-41cf9cc22ec4">
+      <Text>Sky nods and drapes the sweater across her arm.</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="d4eb3563-d227-4ad0-8640-10cef3763502">
+      <Text>Via flips through MAGAZINES and small JUNK LETTERS and COUPONS until she reaches a thick MANILLA ENVELOPE. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="3200828d-91de-4330-a45c-a27343e38c90">
+      <Text>VIA</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="f2724b04-6eea-478e-ae57-86d4203967b7">
+      <Text>They couldn’t have chosen a worse time. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="039e5fc3-aba4-413c-ad34-34e11be3708c">
+      <Text>SKY</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="7f25680b-08ce-4a9c-9e7d-2d798f0afa28">
+      <Text>A worse time? This is the best time! Open it!</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="9354c3f7-35a5-4cbc-9ce4-1076ffd9b55b">
+      <Text>VIA</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="5595d61f-032a-437f-b13a-103951f8466e">
+      <Text>No. I can’t have this hanging over my head the whole date. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="595a76c9-d4fe-4f7c-9bb8-514aa46fe127">
+      <Text>Sky furrows her eyebrows. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="ab2873e6-ff4d-452a-a32b-f57dc7c2884f">
+      <Text>SKY</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="ba25a9e4-2edc-464e-b2bc-336fe822a822">
+      <Text>Alright. I’ll read it then. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="04bdb5e5-ce02-4bcc-99b5-c7de2f16ece7">
+      <Text>Sky snatches the envelope. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="fe8ddbc5-2908-48c4-a30e-b098a64f22fa">
+      <Text>VIA</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="fd3f473a-eb27-42ee-a1f3-cb645568d957">
+      <Text>Don’t open it. C’mon. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="42355bcb-d8d9-4742-b159-e92562658080">
+      <Text>SKY</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="bdd08b23-75cd-445d-ae7d-c903f74142a6">
+      <Text>It’s okay. I’ll read it. It won’t bother you, I’ll only tell you if it’s good. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="8a26bb3a-8b99-4dbc-8a21-a86c26b581f6">
+      <Text>VIA</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="28153f5c-7cc5-4c50-b83d-bc1ed723b149">
+      <Text>Then if you don’t tell me, I know it’s bad. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="bab8bd5a-6e7a-45a0-8edc-4af316f213e8">
+      <Text>SKY</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="29bae396-f2fc-485d-9142-fed40cbbb885">
+      <Text>Fine. I won’t tell you either way. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="f89219a1-1656-4723-93c4-0b648a41cb12">
+      <Text>VIA</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="16e9f77f-fcc2-4961-90ac-4322e2be743c">
+      <Text>I can read your expressions. Don’t make any faces. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="a5d46ae9-30b3-4648-b67c-741ac1196701">
+      <Text>Via closes her eyes and waits. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="d3ee8708-b303-45f3-9c71-f86546da48ea">
+      <Text>Beat. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="c03244d1-f66f-4db7-816b-7e65ecf821b9">
+      <Text>The manilla envelope slaps her in the face. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="f326446b-6776-460a-8b55-2395c8733c20">
+      <Text>SKY</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="b742d3ff-6048-4da2-bf48-78c2e661d1bb">
+      <Text>I can’t do all that.</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="bdee149e-63a4-4e04-912c-5e565a979b03">
+      <Text>Via opens her eyes. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="d3bf3080-0502-497a-93cd-e120e1076477">
+      <Text>Sky holds out the envelope to her. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="8600968b-b3d8-49de-9576-017fa7fdbab3">
+      <Text>Sky</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="b742d3ff-6048-4da2-bf48-78c2e661d1bb">
+      <Text>Read it yourself, whenever you want.</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="8cc97820-f479-4332-9691-2694599cc2c6">
+      <Text>Via takes the envelope back gingerly. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="9f998727-60ee-479d-95de-a9dcddf711b6">
+      <Text>Sky stands at the door, holding the handle. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="84654410-8eeb-4ae9-bf17-02a07279dcc9">
+      <Text>SKY</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="33d79b2e-f992-4b6c-b250-a8f32551e039">
+      <Text>Have fun, lover girl. Let me know if you got in. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="2aa8ec3a-035d-4281-9295-7b09dcb2feec">
+      <Text>Sky leaves, slamming the door shut. Via’s COATS swing on the hook on the back of the door. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="d93c757e-4844-4c6b-b33e-7188286ae008">
+      <Text>Via looks around the room. Her pink BAG sits at the foot of the bed.</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="fe7251ff-f4f0-431f-99b6-b3e29dd6044c">
+      <Text>Via puts her envelope in the bag. </Text>
+    </Paragraph>
+    <Paragraph Type="Transition" id="56ce0b5f-4f24-4466-8aaf-a4778956825e">
+      <Text>MaTCH CUT TO:</Text>
+    </Paragraph>
+    <Paragraph Type="Scene Heading" id="4233a726-12b2-4dc0-b3d5-dc1607479f8e">
+      <SceneProperties Length="5/8" Page="3" Title="">
+        <SceneArcBeats>
+          <CharacterArcBeat Name="ANI">
+            <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" OutlineLevel="0" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+          </CharacterArcBeat>
+          <CharacterArcBeat Name="VIA">
+            <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" OutlineLevel="0" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+          </CharacterArcBeat>
+        </SceneArcBeats>
+      </SceneProperties>
+      <Text>Ext. driveway - later that day</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="9fd87971-50f5-4bbb-830e-122a3d1d6e19">
+      <Text>The bag sits in the backseat. The door slams shut. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="c19676ce-0f79-4539-986c-eaa82632beea">
+      <Text>Via walks over to the passenger side door, opens it and pops her head down to talk to the driver, ANI, (18). </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="39ad2336-c119-4cf2-bbab-21335e51a01c">
+      <Text>Via</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="3c3c0274-88c2-4854-9507-93cf61477c30">
+      <Text>Aren’t you gonna open my door?</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="93ea0c6d-a9d4-4699-846e-f18e372da1ca">
+      <Text>Ani</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="8956a9ca-cbc5-4dfd-a001-3ab0d0648ce7">
+      <Text>Oh shoot. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="61dfa37c-d18c-41d1-892c-a0c31428a46e">
+      <Text>Ani opens the door, runs around the hood of the car and over to Via. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="84f60389-7528-4d9f-a59c-599632ef4e9a">
+      <Text>Via smirks and lets the door swing shut. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="2429d615-cdf3-4492-8d94-7a53e9f51503">
+      <Text>Ani opens it with a smile and waves Via in. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="af7a69e0-cea6-408c-a9bd-059a3dc464f2">
+      <Text>Via sits and smiles at Ani. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="f980c973-8db4-47e7-ad4e-2447d84cfc4b">
+      <Text>Ani smiles back. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="9e1e5caf-ba9d-4b9c-bdd4-097c167d1afd">
+      <Text>Via’s smile flickers as she looks back at her bag. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="41b0a730-4127-4c78-a1fb-3da6ee9bef6f">
+      <Text>Ani looks back at her bag and frowns. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="ec3a9fd1-5c64-4489-8878-8b2abbaf21ee">
+      <Text>She follows his gaze and touches his arm.</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="6c800678-49bf-4df0-928c-08916c09eb70">
+      <Text>Ani smiles, pulls the stick back, and depresses the accelerator. </Text>
+    </Paragraph>
+    <Paragraph Type="Scene Heading" id="bd8bfa8f-7a8c-49a4-b5b9-5b930ad1687c">
+      <SceneProperties Length="6/8" Page="4" Title="">
+        <SceneArcBeats/>
+      </SceneProperties>
+      <Text>InT. Movie Theater - That night</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="fb9c0643-2252-4d51-b086-debfeb5a2741">
+      <Text>A beam of light emanating from the projector dances across the screen. A thin line of light to its right escapes the scene: the projector is misaligned. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="ef9ab735-1565-4ecb-8f7f-fdd3a08dcef4">
+      <Text>Via watches irregardless, the smile on her face revealing popcorn between her teeth. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="06e2ba2e-89b6-4e32-b3d7-05f8ac75a11c">
+      <Text>Via reaches over to grab more popcorn from the basket sitting in Ani’s lap. Ani’s hand comes down too, but mistakenly grabs her fingers.</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="174f468e-e97c-451f-ae9e-617601c2356d">
+      <Text>Via looks down at her hand. Then his hand, then his arm, then his face.</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="257d9115-a6a4-4e58-8f35-138695694bd7">
+      <Text>Ani has been looking at her with eyes shining in the dark. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="d6b36f97-9d0d-4381-8ba7-5473aeaa5f39">
+      <Text>He smiles. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="f24a07bf-c2ee-4c86-8cce-085fb719169a">
+      <Text>Via smiles contentedly and turns back to the movie.</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="c6f2e832-6f9c-479e-9b60-bf92fbea0e09">
+      <Text>Ani does not stop staring. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="dc390b69-fb9a-487d-ab02-e82cabc2ff94">
+      <Text>Via glances back. A smirk plays across her face like a waltz across a ballroom.</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="32e1d992-fd04-48cf-b114-cfbd9d7ebcbb">
+      <Text>She grabs his face and turns it towards the movie. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="b3855775-702d-4389-bd3f-1fbb1f12f441">
+      <Text>She stares at him now. But something catches her eye. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="756a000d-51cd-4e5c-a152-0ca455b69a8f">
+      <Text>Just over in the next seat, her bag lies invitingly: the zipper quite seductively undone, the manilla envelope just lightly creased and apparent from the opening. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="9f61ff4d-1ca7-4ce0-b40a-b17e8102dd1d">
+      <Text>Via turns back towards the movie. </Text>
+    </Paragraph>
+    <Paragraph Type="Scene Heading" id="21478b5f-a9e6-4a06-b542-b6038c83cfba">
+      <SceneProperties Length="3/8" Page="5" Title="">
+        <SceneArcBeats>
+          <CharacterArcBeat Name="ANI">
+            <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" OutlineLevel="0" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+          </CharacterArcBeat>
+          <CharacterArcBeat Name="VIA">
+            <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" OutlineLevel="0" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+          </CharacterArcBeat>
+        </SceneArcBeats>
+      </SceneProperties>
+      <Text>Ext. Parking Lot - Night</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="3215d25e-67ce-4a14-b73d-1b9dd055d217">
+      <Text>Via walks towards the car. Her bag in her right hand like she’s dragging a dead body. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="c0b2ed81-29bc-4d31-aed1-f8341ae8d635">
+      <Text>Ani slows down and puts his hand on one of its straps. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="e22b2cf8-98a6-4c2b-bffd-341f3c457900">
+      <Text>VIA</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="86c44d85-73b6-430d-95d8-f53765254db4">
+      <Text>I’ve got it, babe. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="8a4d7ab4-09ae-4aa0-a3e9-4da67536ed8e">
+      <Text>Ani lets go of the strap and grabs onto her right hand.</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="bf0c4e8f-7b55-465b-a59c-738dfd9c7739">
+      <Text>Ani</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="6f7892a2-66fb-4801-85f0-26ae79c97065">
+      <Text>Then I suppose we’ll just have to hold hands this way. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="c99c61e3-0c22-45b5-8bea-382a7c1ec739">
+      <Text>Via smiles and walks a little taller.</Text>
+    </Paragraph>
+    <Paragraph Type="Scene Heading" id="b0cde3aa-d74d-4e22-9215-81176ca67162">
+      <SceneProperties Length="2 4/8" Page="5" Title="">
+        <SceneArcBeats>
+          <CharacterArcBeat Name="ANI">
+            <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" OutlineLevel="0" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+          </CharacterArcBeat>
+          <CharacterArcBeat Name="VIA">
+            <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" OutlineLevel="0" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+          </CharacterArcBeat>
+        </SceneArcBeats>
+      </SceneProperties>
+      <Text>In the car</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="42cd173c-34cb-4332-86f9-2e95588a77af">
+      <Text>Ani sits down in his seat and closes the door. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="1b04a77b-6125-401b-9867-c4f73a097e7b">
+      <Text>Ani</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="98d823d8-0a9d-4c9e-865b-b110751a6e23">
+      <Text>So you gonna tell me what’s in there?</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="09136889-ba04-4e11-b534-8373ba11e029">
+      <Text>Via turns on the AC.</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="ec75bba4-89d4-4444-a64d-18a57db03b56">
+      <Text>Via</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="65eadba1-8c5b-4bc7-86e9-1dab820a04b2">
+      <Text>Yes, but I don’t want to right now. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="7e8bf94e-9f37-4316-b4f5-4a203198c225">
+      <Text>Ani puts the keys in the ignition but refrains from turning it.</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="f8e6b00b-c995-48dd-8bd0-4253a0dd6c4a">
+      <Text>ANI</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="56231b5f-6b27-427b-be01-7642bcbe3416">
+      <Text>Will talking about it right now help you or hurt you?</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="626bdfeb-f292-46f2-96d5-6d65cb9a8452">
+      <Text>Via closes one eye and looks at a lamp post out the window. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="0104b472-b95c-4e90-92b7-ab12f83f1787">
+      <Text>Via sighs.</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="6a88d472-ae62-4a38-bc3e-967f82f390df">
+      <Text>VIA</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="b090933e-9016-43bb-bccf-3d4a9584e1e1">
+      <Text>I don’t know if it’ll help or hurt.  What do you think?</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="3f88666b-b940-4e8b-a8c1-4a775f453b4e">
+      <Text>A GRACKLE outside starts pecking at a BUCKET OF OVERTURNED POPCORN.</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="c63734bf-fa5f-4ccc-8af9-b13e3b493e1f">
+      <Text>ANI</Text>
+    </Paragraph>
+    <Paragraph Type="Parenthetical" id="f77478c0-f548-4bb1-abd1-715d97fed5aa">
+      <Text>(looking out at the bird)</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="99c233fd-28c0-4da7-9a6f-b1be98c4502a">
+      <Text>Well you weren’t talking about it so far tonight. If you enjoyed that, we can keep going as-is.</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="428e87f2-4bd0-4d93-a39f-ae3a21a8ad62">
+      <Text>Via spies the same bird. She puts a hand on Ani’s shoulder, stretches over, and cranes her neck to watch. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="3197751c-b12c-485c-ac36-8f664cdb0017">
+      <Text>VIA</Text>
+    </Paragraph>
+    <Paragraph Type="Parenthetical" id="beec5aa5-e802-4280-ac6e-9384b5db2286">
+      <Text>(Whispering)</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="70562fa3-423e-419b-9944-66ab41e0f2ee">
+      <Text>It’s bad news either way, Ani.</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="8bb7c4dd-9b33-4ec8-9779-65b7815f0a9d">
+      <Text>A second bird arrives. It makes a WARBLE and pecks at the grackle. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="6d9c5bb5-f57c-47c2-9848-92f019abfc14">
+      <Text>ANI</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="08d67572-cb2d-4d2b-a8eb-ab6e39a2b739">
+      <Text>Why?</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="496788b9-39c8-4f4b-941d-3b4b20c5069a">
+      <Text>VIA</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="658bbc0e-1a35-415c-8e54-a00f7c3466dc">
+      <Text>Because it’s my dream school, Ani. I want to get in. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="48b79260-8e61-45ed-8074-745e7dd0faa5">
+      <Text>Both birds fly away. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="be70e1f6-b5ac-4acd-8fd8-74e81b8ba01d">
+      <Text>Ani turns around and puts his hands on Via’s shoulders. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="0229dd79-c6bb-4e4d-865f-0f47613f8fdb">
+      <Text>ANI</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="db3a1c1a-5f65-4e33-8cf6-ac5b3a67e992">
+      <Text>And that part’s the bad news?</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="3af79b58-7737-46d8-a919-cc4294def154">
+      <Text>VIA</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="3f85da1b-2fd3-4e64-ae28-2b1c342f5335">
+      <Text>If I don’t get in, it sucks. If I do get in, it’ll also suck, cause I won’t get to see you all year. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="4bb9e449-a50e-4b6b-b0d6-afca712da76b">
+      <Text>Ani caresses her cheek. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="2ddcb694-27e5-428f-8be3-c9cc353e0ce3">
+      <Text>ANI</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="46026ef5-897d-4195-943a-94f987890364">
+      <Text>Well think of it this way. If you get in, you get to go to your dream school. If not, babe, well... you’ll get to hang out with me all year.</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="2ad62f94-09a7-45ae-831d-341230b994a4">
+      <Text>VIA</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="29dceafe-caa3-4d32-b689-79a83f26f386">
+      <Text AdornmentStyle="-1">ANIIIII</Text>
+      <Text>!</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="b9c57385-058f-4398-af53-b4cd837a8a56">
+      <Text>Via hugs Ani, and he hugs her back.</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="6bd3cd7a-cb09-4607-a43b-b63e9fb61664">
+      <Text>Beat. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="a6da1f1d-53a4-46ae-8dea-a3b93af729d7">
+      <Text>Ani pulls back.</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="c8f9da1e-8bfb-4d53-be9b-07b37f04de4a">
+      <Text>ANI</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="58def3bf-5673-475b-9d71-662066531c91">
+      <Text>So you wanna open it?</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="9241c5c0-9e40-44ff-a735-e9343b8e4b5c">
+      <Text>VIA</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="15c982e0-6c98-427f-8298-70ed0135de3b">
+      <Text>Okay...</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="aef11d38-a7b8-43ea-8e67-87f52589246c">
+      <Text>She opens the bag and pulls out the envelope. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="1106f199-3b40-4e6b-83cd-433ae09bc9e3">
+      <Text>VIA</Text>
+    </Paragraph>
+    <Paragraph Type="Parenthetical" id="57528190-cac0-4c72-9ec3-c916eb71f697">
+      <Text>(staring at the envelope)</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="5d96f987-78ec-4e3e-98fa-f0862956d24e">
+      <Text>Do you wanna open it for me? </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="aa95ae13-2a2a-456d-ba9e-b91ec6fe08e6">
+      <Text>Ani takes the envelope from her.</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="1d9c4347-7daf-4a0a-b4a1-2914891ad29f">
+      <Text>Ani</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="bbfd82a5-3199-470a-96f0-0240dbd8664d">
+      <Text>Sure. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="60555152-1e2d-48c5-acea-38835b62df6b">
+      <Text>Ani bends the brass brad back and peels the lip open. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="14782ff8-efe5-4818-a72e-46c6052ee1da">
+      <Text>Via covers her face with her hands.</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="fd9c7744-d005-4e9b-a50b-875fb19865e7">
+      <Text>Ani looks over, suppresses a smile, and peels her hands away from her face. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="ca557e6b-b6e5-4c88-b78e-301fa17da037">
+      <Text>VIA</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="a6bfa10c-0c8c-4762-b0d0-8b6ff29978e6">
+      <Text>Ani just open it. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="1c2dd7e0-8837-47a9-9c4b-9511144bbf0c">
+      <Text>ANI</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="de6929c3-455d-4911-bbfb-ad4f04ca6178">
+      <Text>Sorry. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="5ea3d269-32ae-498c-8963-b029e93c2f51">
+      <Text>Ani pulls the contents out. Then he hugs her. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="5ea3d269-32ae-498c-8963-b029e93c2f51">
+      <Text>Via freezes.</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="63b351bf-21a1-47d9-955c-0386e4a9c1c8">
+      <Text>VIA</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="c69c9699-85c0-44fa-bcda-b3f05ab08bd0">
+      <Text>What? What happened?</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="6fb17cd4-401a-4c28-8f45-d447a6c6a168">
+      <Text>ANI</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="35ecb0a4-81de-4d6c-9524-0bd42cef5c3a">
+      <Text>CONGRATULATIONS! You got in! </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="a84cc74c-a777-4e4d-a8f8-8def54430628">
+      <Text>VIA</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="c6118450-959e-458c-ba0b-132e5141794f">
+      <Text>Yay!</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="95632ac6-b7d2-491a-9708-dd6c5d8de6a4">
+      <Text>Ani nearly pulls back from the hug, but Via pulls him back in stronger.</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="d6e66bec-ebbb-4bf5-a4d0-5ee4e8bfb767">
+      <Text>Via</Text>
+    </Paragraph>
+    <Paragraph Type="Parenthetical" id="a44e2307-4de4-4107-941e-12c89fa35743">
+      <Text>(Whispering)</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="96dced74-de47-4412-8d99-18194b38e1bf">
+      <Text>Thank you. </Text>
+    </Paragraph>
+    <Paragraph Type="Transition" id="8f970473-03bb-4506-86e8-92279f08b132">
+      <Text>Fade to BLACK:</Text>
+    </Paragraph>
+    <Paragraph Type="Scene Heading" id="908a2b13-c35a-4f0c-935f-c5eff1aa3d49">
+      <SceneProperties Length="2/8" Page="8" Title="">
+        <SceneArcBeats/>
+      </SceneProperties>
+      <Text>Ext. Frat House - Night</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="85408e46-de02-4fdb-b1d4-3c681c0de703">
+      <Text>A MASS OF PEOPLE forms at the side of the austere establishment. POP MUSIC blares indistinctly over the sound of the crowd. The shine of a passing car’s headlights rarely illuminates a face in the midnight dark.</Text>
+    </Paragraph>
+    <Paragraph Type="Scene Heading" id="4e39cc38-1c94-4029-b405-7a93e2eb076c">
+      <SceneProperties Length="7/8" Page="8" Title="">
+        <SceneArcBeats>
+          <CharacterArcBeat Name="FRAT BOUNCER">
+            <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" OutlineLevel="0" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+          </CharacterArcBeat>
+          <CharacterArcBeat Name="VIA">
+            <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" OutlineLevel="0" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+          </CharacterArcBeat>
+        </SceneArcBeats>
+      </SceneProperties>
+      <Text>NEarer to the House</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="74142522-6906-423d-b18f-bc9794e32db1">
+      <Text>A sagging FOLDING TABLE sits between the crowd and the raging backyard party. An equally decrepit plastic FOLDING CHAIR seats the FRAT BOUNCER (~20). A stamp sits on the table along with a steel cashbox.</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="cd031af1-5153-4006-9e4e-12b0cd837ba3">
+      <Text>The Frat Bouncer lets a PRETTY GIRL past.</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="7e7cca1e-48b4-4b2d-bbbc-631b4c94e2ce">
+      <Text>Sky, wearing the pink sweater from earlier, and Via, wearing a black frilly dress, come to the front. The Frat Bouncer lets them past.</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="f3cb3c32-121c-4731-b467-d5f742797328">
+      <Text>Via steps forward but stumbles on a stump. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="eb9a3ca7-a30f-4692-90c9-59a929d1b6dd">
+      <Text>Sky walks in, not looking back.</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="a18e3e21-ecbb-4e54-acbb-6bb7c681539e">
+      <Text>Via gets back up and tries to walk in.</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="d5f402f2-ed1b-49ab-b900-f0ddb801938a">
+      <Text>Frat Bouncer</Text>
+    </Paragraph>
+    <Paragraph Type="Parenthetical" id="d561533f-5776-4c1a-b128-bdf6b531e817">
+      <Text>(not looking)</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="7dfb2bd5-fda5-46ff-b4f7-59cd0ff2630b">
+      <Text>Admission’s </Text>
+      <Text AdornmentStyle="-1">twenny</Text>
+      <Text> bucks. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="9174163b-fda3-4979-9df1-125fe5b0db8a">
+      <Text>Via</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="13d1cb3b-7ce6-46db-9fc0-b8a54bdec1a5">
+      <Text>I’m a girl.</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="1adb441d-40b5-412e-b3cf-97b863919f48">
+      <Text>The Frat Bouncer looks up.</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="2bc61a2a-444f-4316-8682-d92e90e7a68e">
+      <Text>FRAT BOUNCER</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="66b26c95-41bd-4d02-a3f6-c5e6cc35b1cf">
+      <Text>I already said you could go in. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="14d38b24-77cf-409d-8b25-3da2bcee8c0d">
+      <Text>VIA</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="c202adfa-b783-4a2a-8c6b-298367fefebe">
+      <Text>Oh okay I just...</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="51ab308d-deb3-438d-9766-fede688cf837">
+      <Text>FRAT BOUNCER</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="ea7d2c3c-ca95-4e7e-9f03-232fd66d2655">
+      <Text>Just go in dude. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="3805f19c-b5ba-49bd-bc83-df000df92605">
+      <Text>Via awkwardly nods and enters the party. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="bf42e4a3-9969-4a80-8f3a-e997c5227aaf">
+      <Text>She calls for Sky a few times. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="03f35510-716d-4679-b5fd-ac129c85d230">
+      <Text>The press of the crowd makes it difficult for her to breathe.</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="03f35510-716d-4679-b5fd-ac129c85d230">
+      <Text>She has to wade through the fog of vapes and cigarettes glowing bright with shining colors and thoughts, trying to find Sky.</Text>
+    </Paragraph>
+    <Paragraph Type="Scene Heading" id="f8bdd7fc-918b-4bdd-9111-d1a9f1f6f15d">
+      <SceneProperties Length="1 2/8" Page="9" Title="">
+        <SceneArcBeats>
+          <CharacterArcBeat Name="GUY #1">
+            <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" OutlineLevel="0" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+          </CharacterArcBeat>
+          <CharacterArcBeat Name="GUY #2">
+            <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" OutlineLevel="0" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+          </CharacterArcBeat>
+          <CharacterArcBeat Name="VIA">
+            <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" OutlineLevel="0" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+          </CharacterArcBeat>
+        </SceneArcBeats>
+      </SceneProperties>
+      <Text>Later</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="db52ba72-efcf-4693-acbd-1aace0103c51">
+      <Text>She approaches the DRINKS TABLE, where she sees RED SOLO CUPS strewn across it haphazardly. Some overturned. The table is covered in spilled drink. A huge JUG of yellow drink slowly slides down the light slope of the table. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="0491fed8-0a63-4f64-bb47-c0adbcc82b06">
+      <Text>GUY #1 takes a cup and puts it up to the spout, depresses the nozzle and fills up a cup. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="e9d50e6d-5453-48c4-b0a4-f644074a3ba1">
+      <Text>He places it on the table, picks up another cup, and repeats the process.</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="c295d6c0-a09e-4a98-8d68-7a667e97adb1">
+      <Text>GUY #2, a grossly overweight boulder of a man approaches, holding TWO BOTTLES OF LEMONADE.</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="4ed7613f-fc16-4fe3-b170-ea275cc0a33d">
+      <Text>Guy #2</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="a4ab7526-ff41-4e4d-ae05-738e15a1e77c">
+      <Text>Fill it up. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="224bdf7b-976a-4846-a182-ce83925254cd">
+      <Text>He hands a bottle of lemonade to Guy #1 and puts the other on the table. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="68104cbf-5c26-4942-9382-41a40f1f7ab7">
+      <Text>The bottle tips over and rolls across the table, knocking all the filled cups off and falling to the muddy ground.</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="7231ff40-1d7e-477a-bb47-4b5e4fb0d0d8">
+      <Text>Guy #1 is pissed but Guy #2 pays it no mind. He starts unscrewing the top of the jug, rattling the table.</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="78f43ae7-f6b0-49c6-a8f8-c5853c711ba6">
+      <Text>Guy #1</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="0fe98c25-6324-4cd9-a1b3-44e91cf24534">
+      <Text>Dude.</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="b5c6e610-4772-4a73-8990-42d913553cd3">
+      <Text>Guy #2 pops the lid off and holds it under his arm. He adjusts his shirt to cover his lower stomach better. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="afc40d84-c66b-4551-ba67-1e06234db479">
+      <Text>GUY #2</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="55227153-3ac9-457b-afcb-c1996459d3a2">
+      <Text>Fill er up.</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="22deee83-4e15-437c-8429-8ed51fe38fdf">
+      <Text>GUY #1</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="90767da0-64d4-4c47-825a-3d7bc7ad7eec">
+      <Text>You’re gonna dilute it. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="d7cf50d2-f3f6-4caa-a10c-1879fcd2eafe">
+      <Text>Guy #2 snatches the lemonade from Guy #1, unscrews it and starts pouring it in.</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="e89b2b67-fd57-4607-a37c-de9bf2fb0694">
+      <Text>Via approaches Guy #1.</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="9b64e8cc-2e64-4e97-81b8-12d9723d4be2">
+      <Text>Via</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="437f3b3d-f7eb-4681-88cf-a15eb5224a7f">
+      <Text>Have you seen a girl in a pink sweater? Like 2 inches taller than me?</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="8c15ee4d-dd78-4290-b7a2-16c0a136633b">
+      <Text>GUY #1</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="41e7d9e6-8274-47a7-977b-ef79fd982bf8">
+      <Text>Is she a drinker?</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="0dcb84c8-1ff9-4e12-8a0f-6c1cfa3d7467">
+      <Text>VIA</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="49cb2052-4ba7-4014-b0d9-d74c7704b1dc">
+      <Text>Hopefully not.</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="5fc1db54-9676-4475-918d-47bd4e0060d1">
+      <Text>GUY #1</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="4f1e45b4-56a1-4c9c-b866-df7be23e62e1">
+      <Text>Well I wouldn’t have seen her. This place couldn’t get you drunk off a gallon.</Text>
+    </Paragraph>
+    <Paragraph Type="Scene Heading" id="a2818171-2b1a-4242-ab81-0806b95fa300">
+      <SceneProperties Length="2" Page="10" Title="">
+        <SceneArcBeats>
+          <CharacterArcBeat Name="ANI">
+            <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" OutlineLevel="0" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+          </CharacterArcBeat>
+          <CharacterArcBeat Name="SKYE">
+            <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" OutlineLevel="0" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+          </CharacterArcBeat>
+          <CharacterArcBeat Name="VIA">
+            <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" OutlineLevel="0" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+          </CharacterArcBeat>
+        </SceneArcBeats>
+      </SceneProperties>
+      <Text>Later</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="9412bec6-6376-42be-a96c-aef2655b46d5">
+      <Text>Via wanders a gap in the crowd, looking this way and that. Stragglers stagger around the edges. People talk in rings. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="e4d84ead-83af-48a7-bdcd-3f5deea6e003">
+      <Text>Via</Text>
+    </Paragraph>
+    <Paragraph Type="Parenthetical" id="51410fd3-0a68-49ea-89a9-2b0fb0c6ce36">
+      <Text>(</Text>
+      <Text AdornmentStyle="-1">hoarsly</Text>
+      <Text>)</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="e8c709ef-df52-4824-8538-01f9eab37b60">
+      <Text>Sky? SKY? </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="9b594a47-5551-4ece-a5e5-a2fa518e4eea">
+      <Text>SKYE, a girl with pink and blue hair in a pixie cut, approaches Via.</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="67646b5c-e22f-4539-8a47-85945643c333">
+      <Text>Skye</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="f338e6dd-94e4-4532-95a4-351b064826a2">
+      <Text>How’d you know my name?</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="063a622d-ee0f-4aa7-9165-b6573642c9d0">
+      <Text>VIA</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="dab0d560-5b26-4226-817e-359427a6025c">
+      <Text>Huh?</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="002dfbc6-7467-4751-a1f5-1257a12c6319">
+      <Text>Via brings her ear closer. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="10f5548c-bb0e-4720-87d7-057c8c438889">
+      <Text>SKYE</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="91dce896-0167-43e5-9bec-a7c755feb2fb">
+      <Text>How’d you know my name, sweetheart?</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="962a97af-8b49-457a-b9d1-06e095dee759">
+      <Text>Via giggles.</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="f22e1e8f-ad2c-478a-a96d-b89b32bf3b76">
+      <Text>VIA</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="9f45166f-81c7-43df-af27-970c0d716bc9">
+      <Text>What’s your name?</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="1bde5f66-0ea9-4d8e-b3cb-1d4ec6c471e2">
+      <Text>SKYE</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="6d99d8b7-b464-40e6-a00a-5f5062745e64">
+      <Text>Sky.</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="8f62f03e-e67b-45ae-97d4-6c21428b3d5f">
+      <Text>VIA</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="673ee561-6cdf-4e43-ab43-ae12a7b79a5a">
+      <Text>You’ve seen her?</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="cc696a88-93b5-444b-8784-4a12962b17fd">
+      <Text>SKYE</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="f7b88ac1-01b3-4af6-b8cb-96b4cce60828">
+      <Text>Seen her? I am her.</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="bdc91a65-8c2e-4515-a5b9-57c183fef477">
+      <Text>VIA</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="3f123fc6-4ed4-45b8-bf62-8fc113b05aae">
+      <Text>I think I know a different Sky. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="2f21687e-1034-4f30-8669-7ee010dcf080">
+      <Text>SKYE</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="2584b129-9c42-47a0-881f-1697388f8166">
+      <Text>I think you should get to know this one.</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="ea0d3896-1014-4f33-8477-f77957e0b30e">
+      <Text>Via is left speechless for a moment. She begins to turn red. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="50804501-bd29-4ff7-9c78-51810831d3c7">
+      <Text>She looks down, and somehow, there’s a drink in her hand. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="6673c1b8-5e01-4653-bee0-89ac450cdce0">
+      <Text>VIA</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="17dcce27-3caa-4143-ab11-8eccad4b185b">
+      <Text>Okay, Sky number two, let me get to know you. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="ad05ff7f-ad20-499e-82a4-112358be41fb">
+      <Text>SKYE</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="5b6dc2a9-ce2e-4125-a5ef-d2a763627e72">
+      <Text>That rhymed.</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="408069c8-7fd6-4054-9328-20fae3751cd4">
+      <Text>VIA</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="731147d5-d791-4203-ba5e-8842630209ff">
+      <Text>So you’re a poet?</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="19af1856-6d1d-45b3-8b6e-25f065b6961f">
+      <Text>Skye laughs. She takes the drink from Via’s hand and sips deeply, while looking into her eyes. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="c6dbd559-fabf-4489-a6e7-906b73ebee57">
+      <Text>SKYE</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="5ffcc09d-7a22-49d3-8f06-0d34d80a5871">
+      <Text>Aren’t we all?</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="897e471e-8a97-48f4-9d81-89f8f9e32c8a">
+      <Text>VIA</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="a702c82f-2d57-4c28-ab54-8f80a1070b21">
+      <Text>Um. Actually, I think you’ve got the wrong idea.</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="ea06d4b3-e86d-421c-a3f6-4cf86270182d">
+      <Text>SKYE</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="e9550111-9260-400e-884c-d9d5af79dea2">
+      <Text>What happened to getting to know me?</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="f42e69c2-8c29-4186-a9bd-109d8336ca2e">
+      <Text>Via’s phone rings. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="14ed1f0a-1072-486a-a33d-c89e7564607c">
+      <Text>Via picks it up. She lifts her head and lets the soft torchlight bathe her face. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="5a2f29fc-29d1-4835-8f2b-eeed39ca69bb">
+      <Text>VIA</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="ea148dee-fc2c-473e-b02c-19b88546c6d5">
+      <Text>Ani?</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="adbb297c-42e3-4ece-ac2b-436e2c6743a9">
+      <Text>Ani (O.s.)</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="fb7859df-0954-4eba-9033-ac12c177f7e3">
+      <Text>Whats up? Busy?</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="3764c156-ef86-4574-b478-b9d8a2a3bcf3">
+      <Text>Via, holding a finger up to Skye.</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="3c57ccdc-8a33-463f-a3f9-bcd70853daef">
+      <Text>VIA</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="bde9fa9b-7027-4256-a512-0d8fbb74fe18">
+      <Text>Not at all. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="bd31d08e-99d8-4b48-9cb2-6d3b16de4b40">
+      <Text>ANI</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="578e8a4b-d180-4162-9aad-cf84efec53f4">
+      <Text>It sounds loud over there.</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="0a951126-0bfc-48f8-a6a5-198b303b9dfe">
+      <Text>VIA</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="e70a2fa9-6233-4f48-b4ae-c690d0ce9555">
+      <Text>It is. Let me go somewhere quieter.</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="c163f5e7-9055-4f60-8bda-05ec2d7248c6">
+      <Text>Via walks past Skye. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="d28260d2-27e0-49d9-acd7-653bb97333bf">
+      <Text>Skye watches her walk away, mouth agape. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="fa78a7e5-e8dc-4e1b-8387-8ce9b1820145">
+      <Text>Via walks through the party, colored lights dancing across the side of her face. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="086d9d4f-d3e8-48d9-bb56-aad5680d097b">
+      <Text>Sky sees Via and waves to her. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="5f177b0c-f6b3-4144-bc66-c55688565c2e">
+      <Text>Via doesn’t notice and keeps walking, past the bouncers.</Text>
+    </Paragraph>
+    <Paragraph Type="Scene Heading" id="9c19450e-560f-4b69-a9db-6f608e26a153">
+      <SceneProperties Length="1" Page="12" Title="">
+        <SceneArcBeats>
+          <CharacterArcBeat Name="ANI">
+            <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" OutlineLevel="0" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+          </CharacterArcBeat>
+          <CharacterArcBeat Name="VIA">
+            <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" OutlineLevel="0" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+          </CharacterArcBeat>
+        </SceneArcBeats>
+      </SceneProperties>
+      <Text>In front of the frat house</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="16d4e0ab-2c47-4430-bcd4-fe79932f6770">
+      <Text>Via starts walking back to her apartment.</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="4aca0a14-cc1f-4d9b-8243-4ba4e98b488e">
+      <Text>Via</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="aace5168-528b-4b41-873c-1c5c4c924fc7">
+      <Text>So whats up, how was your day?</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="7955eb69-fa56-4993-a967-fd3716f0b865">
+      <Text>Ani (O.S.)</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="d545d431-29cc-4b14-9d9a-6f66f93f948d">
+      <Text>I was gonna ask you that. Sounds like you were having fun.</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="688b1dfc-4516-4091-8e01-337254ada138">
+      <Text>VIA</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="692256ee-1383-4712-abee-012c1221830a">
+      <Text>I was. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="2d101a96-8847-4bbc-a73d-a03c3f4d9588">
+      <Text>ANI (o.S.)</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="a61f11cc-59c6-497c-ac63-ccaebe366450">
+      <Text>I really wouldn’t want to interrupt your fun, you should go back!</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="330c2498-1a40-4cab-8932-0d2e7dac724e">
+      <Text>VIA</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="fbf2a966-c466-482e-a506-0cd691b4e25b">
+      <Text>No!</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="edb8c524-15fb-462d-8a0d-2b916b7e6036">
+      <Text>ANI</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="1785088e-f9d2-4a1e-8ac8-e4aa49545e69">
+      <Text>C’mon, Via, that sounded like your first party. I don’t want to be your ball and chain.</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="bbe03428-f807-4cda-a3f3-55c68f734d8f">
+      <Text>VIA</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="cf034047-454f-4fe5-b6d5-dfa641d2757c">
+      <Text>Ani, you’re not. Okay you’re not. I prefer talking to you than to talk to random people at a party. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="8a9c7d32-a695-47dd-9e13-c12b29c6a135">
+      <Text>ANI</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="4ca7217e-493e-48d4-93e7-cb6eadcf5578">
+      <Text>Thats flattering. I’m glad I’m better than random people. You’re also better than random people, by the way. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="352c9f75-2518-4d1d-995c-8865a8739b85">
+      <Text>VIA</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="a585f678-3969-4339-bdbe-c717b49ee7e5">
+      <Text>ANI. That’s not what I mean. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="fc974f98-5e4a-449a-9528-bc8a69b01ef2">
+      <Text>ANI</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="1519b27a-89de-4f8c-b3ed-a7903e2feb2d">
+      <Text>Yeah I know. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="bcfd5db7-a8cf-4e7f-ae22-931c16b64b5c">
+      <Text>VIA</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="00f2a285-fb58-48e9-9c6f-4b00b4ce6e56">
+      <Text>And I know too. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="1ea7f970-948a-44d0-879e-ed9005fa5b32">
+      <Text>They’re captured by a moment of pleasant silence. </Text>
+    </Paragraph>
+    <Paragraph Type="Scene Heading" id="34352759-4be6-4a16-8f45-1964d17b33b7">
+      <SceneProperties Length="7/8" Page="13" Title="">
+        <SceneArcBeats>
+          <CharacterArcBeat Name="ANI">
+            <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" OutlineLevel="0" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+          </CharacterArcBeat>
+          <CharacterArcBeat Name="VIA">
+            <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" OutlineLevel="0" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+          </CharacterArcBeat>
+        </SceneArcBeats>
+      </SceneProperties>
+      <Text>Across the street </Text>
+      <Text AdornmentStyle="-1">campusside</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="de833ea5-ae3a-4b4e-ac08-355cd9fb1096">
+      <Text>ANI</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="e58bd1b0-5428-4589-afd3-e3a69ff9bd98">
+      <Text>So, Via, when do you want to go back.</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="125baf14-e414-48dc-810b-82960e965abd">
+      <Text>Via</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="164fc60b-429e-4912-a7aa-622fc5e876ac">
+      <Text>I don’t. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="8f3f72a1-a4e6-4dc7-8377-8bc6226ae389">
+      <Text>ANI</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="50cb7206-00b4-44c6-9197-2947a1989467">
+      <Text>Huh?</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="1867600a-daa5-4f21-9c89-3fea501b9da2">
+      <Text>VIA</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="45fd85ea-40f6-4d93-b77c-77fc4693cdd4">
+      <Text>I’m not going back to the party. I had my fill you know. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="b146849c-dcd1-4c7b-ba4d-c965ce738afb">
+      <Text>ANI</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="9f6cdf69-e736-4596-9440-c934aa94b003">
+      <Text>So where are you now? Are you walking?</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="3013d510-cdb8-4493-a7e5-77adba7a5bb7">
+      <Text>VIA</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="3beb0165-cb53-4149-99e6-c27572e04ae7">
+      <Text>Yeah. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="30acd87c-b28a-427c-9e3a-a7d57780d040">
+      <Text>ANI</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="7bdd6b16-f524-4905-819a-f3e5bbb1427f">
+      <Text>Alone?</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="6d0be441-c1c5-4620-91cd-a689f9bd710a">
+      <Text>VIA</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="c7150344-3738-40f3-86fc-ec83385ac69d">
+      <Text>I mean- yeah.</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="5ca37785-87b1-4680-aeec-73f1cbf459a3">
+      <Text>ANI</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="3e6cd084-30f6-43d8-9e4d-c9cdbce85d02">
+      <Text>What happened to Sky?</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="868d9b8d-8b15-4a60-8f85-bc0741558df5">
+      <Text>VIA</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="0f603e3c-6b3d-4e13-bafd-3dc42755057e">
+      <Text>Oh back at the party.</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="bfc289e8-7efc-4fc9-8c60-ea6586e986c2">
+      <Text>ANI</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="bba35bbb-b4b6-4630-a032-f5043c672562">
+      <Text>Won’t she be upset that you left without her? Isn’t this </Text>
+      <Text AdornmentStyle="-1">yall’s</Text>
+      <Text> hangout?</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="86ba76f6-3822-4bee-a152-dbbd0d738961">
+      <Text>VIA</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="b10e860d-1e5b-4a24-836a-46313c2cb5f1">
+      <Text>Alright bro.</Text>
+    </Paragraph>
+    <Paragraph Type="Scene Heading" id="c7e496d5-a9c0-4681-803f-d134cd845e75">
+      <SceneProperties Length="1/8" Page="13" Title="">
+        <SceneArcBeats/>
+      </SceneProperties>
+    </Paragraph>
+    <Paragraph Type="New Act" id="db1f0299-af73-4290-bd74-cfc8dc8fe441">
+      <Text>Act II</Text>
+    </Paragraph>
+    <Paragraph Type="Scene Heading" id="e3b13bdc-94ca-42cb-9808-89206ba8c042">
+      <SceneProperties Length="5/8" Page="14" Title="">
+        <SceneArcBeats>
+          <CharacterArcBeat Name="ROOMMATE">
+            <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" OutlineLevel="0" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+          </CharacterArcBeat>
+          <CharacterArcBeat Name="VIA">
+            <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" OutlineLevel="0" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+          </CharacterArcBeat>
+        </SceneArcBeats>
+      </SceneProperties>
+      <Text>Ext. Dorm - Day</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="56c5f7fe-3528-4b16-8932-5c77e0400cc3">
+      <Text>Warm sunshine filters through the </Text>
+      <Text AdornmentStyle="-1">windowblinds</Text>
+      <Text>, landing on Via’s face in golden shafts. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="25a0e520-5d8f-4411-bda8-f542cd12a452">
+      <Text>Her phone lies face up, not more six inches away. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="dbe31b06-1f2f-45f1-9ac3-6a33aa7257b3">
+      <Text>Via’s nose wrinkles and she throws her blanket up across her face. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="6f0fda45-4ebb-4dad-93f9-0c5e2a0efa72">
+      <Text>Her hand lies off the edge of her lofted bunk. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="1d724edb-e0b9-4e04-8154-9f8895c3fba7">
+      <Text>Suddenly she begins being pulled off.</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="ff54bf8f-48dd-4272-bb46-a991528eeb16">
+      <Text>Her eyes open. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="c15f2ded-53e6-4949-a129-ea9b10197616">
+      <Text>Her roommate pulls her off the bed. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="0c73ebed-08b1-4b5b-a70b-c386300bd908">
+      <Text>ViA</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="26035617-b4bd-4bef-bca1-23aa1a55d6bf">
+      <Text>Damn it!</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="c5b6b70f-b500-42e3-abb7-0fbce22d937c">
+      <Text>Roommate</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="c8f33bca-68fb-429d-9601-44160c20b6db">
+      <Text>Come on! We’re going out. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="cac6dd8b-4fd9-42ce-98a2-d9a0db840e9c">
+      <Text>VIA</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="d7e6e881-bc65-42d9-ae22-daad7d65c9a1">
+      <Text>Its a </Text>
+      <Text AdornmentStyle="-1">saturday</Text>
+      <Text> morning!</Text>
+    </Paragraph>
+    <Paragraph Type="Scene Heading" id="b0cc7349-bcbc-4010-ab71-f0d38f880971">
+      <SceneProperties Length="3/8" Page="14" Title="">
+        <SceneArcBeats>
+          <CharacterArcBeat Name="SKY">
+            <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" OutlineLevel="0" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+          </CharacterArcBeat>
+        </SceneArcBeats>
+      </SceneProperties>
+      <Text>Ext. Coffee shop - day</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="6e71c302-50a6-414e-a292-4d99caf5d2a7">
+      <Text>Sky, Via, her roommate, and girl #5 sit around a table. Coffees rest at the table. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="9494b04f-3be9-4717-a41f-d358beb4f2e2">
+      <Text>Sky</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="0c3af51c-4c3c-46de-a3af-677812bbe464">
+      <Text>I’m gonna say some inane drivel</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="0e912542-e398-4a99-bb0d-29a3eea82780">
+      <Text>Via texts into her phone. “Sky’s saying some inane drivel”</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="5ea0aaab-4ece-46ae-9d6b-1e3beb2c0b20">
+      <Text>A response pings. “Lol </Text>
+      <Text>what</Text>
+      <Text> a moron” from Ani. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="95259437-1a5d-4890-a689-c3e388970104">
+      <Text>Via: “She </Text>
+      <Text AdornmentStyle="-1">hasnt</Text>
+      <Text> </Text>
+      <Text AdornmentStyle="-1">gven</Text>
+      <Text> me my sweater back”</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="ce69af12-4ac3-4aa6-85f6-570820143518"/>
+    <Paragraph Type="Scene Heading" id="c7e496d5-a9c0-4681-803f-d134cd845e75">
+      <SceneProperties Length="1/8" Page="14" Title="">
+        <SceneArcBeats/>
+      </SceneProperties>
+      <Text>Ext. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="2c952b1a-d536-4bff-8970-41dd5aa39efa"/>
+    <Paragraph Type="New Act" id="c9bdf945-6f8b-479b-8d8c-ed939b2365d3">
+      <Text>Act III</Text>
+    </Paragraph>
+    <Paragraph Type="Scene Heading" id="9e4000fd-a6f6-4dd9-94a3-feece9979d0d">
+      <SceneProperties Length="1/8" Page="15" Title="">
+        <SceneArcBeats/>
+      </SceneProperties>
+      <Text>Int. Dorm - Night</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="6976065b-c045-4e33-87ee-f0a520e4eac9">
+      <Text>Via stares at her computer, watching some inane cartoon in the dark.</Text>
+    </Paragraph>
+    <Paragraph Type="Scene Heading" id="76ab5ed3-8119-4444-a5ec-d6cc56bb47de">
+      <SceneProperties Length="3/8" Page="15" Title="">
+        <SceneArcBeats/>
+      </SceneProperties>
+      <Text>Later</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="02461607-46a1-4e24-b372-7a9490338cba">
+      <Text>Via lies in bed looking at her phone as well. Pink and green light dashes across her face, reflected like stars in her eyes.</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="189df66e-1e84-4b13-b9be-5501f8377143">
+      <Text>Via looks over at the painting Ani made her on the wall. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="e9332710-50a5-45a7-a2ab-d6a9b45fc313">
+      <Text>Via looks away, back to her phone, but her eyes flicker to the painting again. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="ce9980aa-3860-4f4e-9a1a-66f02ec48a59">
+      <Text>She bites her lip and slips out of bed. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="4fe45faa-7c69-4250-b956-fe2163aa6e3d">
+      <Text>She exits the door and slams it. </Text>
+    </Paragraph>
+    <Paragraph Type="Scene Heading" id="219806db-cf68-491b-9291-12a5ed6d94ea">
+      <SceneProperties Length="7/8" Page="15" Title="">
+        <SceneArcBeats>
+          <CharacterArcBeat Name="VIA">
+            <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" OutlineLevel="0" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+          </CharacterArcBeat>
+        </SceneArcBeats>
+      </SceneProperties>
+      <Text>Later</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="3956faba-e5fc-42b9-bfb3-840bcbedb414">
+      <Text>Via enters the dorm with a hammer. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="09ee418b-4167-4e44-8644-53f6d1408e6c">
+      <Text>She climbs up on the desk and pries the nail out of the wall. The painting slams to the desk and falls on her foot.  </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="17b103b3-3a81-424e-ae35-f215f8452314">
+      <Text>Via wobbles on the desk, tosses the hammer to her bed and jumps backwards and somehow lands on her feet. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="5bf26ba0-9e4a-42bb-9dde-cea0c69efcac">
+      <Text>She looks down, wide eyed, breathes a sigh of relief, and then laughs nervously.</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="57676f63-539f-41a8-a0c6-d9895ff407f6">
+      <Text>She slowly stands up from a crouch and walks to her bed.</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="63e08804-f2ac-4ae0-a574-d3671740ad59">
+      <Text>She clambers up and grabs her phone. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="29d299c9-6afa-4485-964d-6582948a142a">
+      <Text>She gives it a look. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="f5369b16-f66a-420d-951c-d2c82cdca8aa">
+      <Text>The clock strikes 12 AM.</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="3815af0c-d25f-454d-9fec-4257869c3af1">
+      <Text>Via begins pressing her lips to her phone, making out with it softly, but then her screen turns on. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="5d3194da-89b5-4a70-8ce8-0079682954fb">
+      <Text>She’s face to face with a screensaver of Ani. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="6d46096f-f4dc-4c7c-9a98-368b0cffc6a8">
+      <Text>She pulls back from her phone and wipes her mouth. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="ffe99d99-b726-48ec-a968-b334316aae51">
+      <Text>She looks at Ani and winces, rubbing hard at her lips. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="b2d851cb-7eec-40ff-8284-9c3c68d1677b">
+      <Text>Ani looks back at her innocently.</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="9e306b54-02bd-4269-a303-52644d2eed7b">
+      <Text>Via juts her jaw out and sucks on her tongue. She breathes heavily through her nose. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="92c06cbe-8399-4aa8-abb1-3cb29be31604">
+      <Text>And she glances at the hammer, then at his face. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="97ab9932-19d4-4562-859f-10fba9a06bff">
+      <Text>In one deft motion she grabs the hammer and brings it down on Ani’s face. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="ecec8af9-d1ac-4951-88c9-3c99169d3974">
+      <Text>She looks at her phone again. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="77b2d83f-ca82-4f41-b3ec-85c0ae8d0b2c">
+      <Text>Via</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="026caace-37df-407b-a215-4e9e91a15c89">
+      <Text>Fuck this. </Text>
+    </Paragraph>
+    <Paragraph Type="Scene Heading" id="4767c803-0a2c-4b07-bad0-98750f71b2a2">
+      <SceneProperties Length="2/8" Page="16" Title="">
+        <SceneArcBeats/>
+      </SceneProperties>
+      <Text>EXT. Garage - Night</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="661e5528-aba5-401b-8a67-ffdd47902751">
+      <Text>Via gets in her car and tosses the hammer into the passenger seat. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="44e4c7ca-ef2d-40b5-aea3-f182bb546a1d">
+      <Text>She turns on the engine and pulls out of the garage</Text>
+    </Paragraph>
+    <Paragraph Type="Scene Heading" id="23e068ff-9259-4712-92ba-753ba2e96def">
+      <SceneProperties Length="1/8" Page="16" Title="">
+        <SceneArcBeats/>
+      </SceneProperties>
+      <Text>At A Stoplight - later</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="0e04a650-e436-4416-b609-d6443406a70a">
+      <Text>Via looks at her hammer, then covers it with strewn clothes. </Text>
+    </Paragraph>
+    <Paragraph Type="Scene Heading" id="2b460e63-b6d4-4fcd-a48d-13f5b135f415">
+      <SceneProperties Length="4/8" Page="16" Title="">
+        <SceneArcBeats>
+          <CharacterArcBeat Name="ANI">
+            <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" OutlineLevel="0" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+          </CharacterArcBeat>
+          <CharacterArcBeat Name="VIA">
+            <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" OutlineLevel="0" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+          </CharacterArcBeat>
+        </SceneArcBeats>
+      </SceneProperties>
+      <Text>Ext. Ani’s House - the neXT DAY</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="e1d29085-d8da-4813-996f-23e4a11beb0d">
+      <Text>Via bangs on the front door until it opens with a creak.</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="2fd3b751-ba79-4f39-9c46-d5d5698e1aa1">
+      <Text>Ani pops his head through. He appears bedraggled. His eyes are bagged, his hair unkempt. He’s pleased to see her and has trouble hiding it. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="d58b58ac-64af-4ade-abf5-830efd43e7f6">
+      <Text>Via holds her hands behind her back, clasped together on the hammer. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="1efc6f79-022f-4847-9b3f-848ed6ac9c7b">
+      <Text>Ani</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="17def36d-e544-4154-8c0c-669d7c4763e3">
+      <Text>When’d you get here? Its a long drive. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="e406130b-b7ff-4aa4-a594-3d972382c849">
+      <Text>VIA</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="2c8f4114-f7b7-4b5b-96ea-e0fe0d6d3124">
+      <Text>I had nothing else to do all night. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="f6198979-a69a-460c-a9fc-a1e3737badb0">
+      <Text>He looks back into the house. Then he looks back, noticing her insomnia-deranged face. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="24d04fd7-1a79-43d3-8815-a22aff3c5a9b">
+      <Text>Ani</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="d0aeefdb-95fa-4736-b1e6-49b42a53a1eb">
+      <Text>Then I better let you inside. </Text>
+    </Paragraph>
+    <Paragraph Type="Scene Heading" id="9d8e3ddb-34c6-4168-9299-64c9c2c2a2b1">
+      <SceneProperties Length="2" Page="17" Title="">
+        <SceneArcBeats>
+          <CharacterArcBeat Name="ANI">
+            <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" OutlineLevel="0" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+          </CharacterArcBeat>
+          <CharacterArcBeat Name="VIA">
+            <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" OutlineLevel="0" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+          </CharacterArcBeat>
+        </SceneArcBeats>
+      </SceneProperties>
+      <Text>In the house</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="8d531ce2-73ec-44fd-a514-841bc54f1bc1">
+      <Text>Via</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="1c32f5d7-a369-48b2-963d-7ec0594f3855">
+      <Text>So... how’ve you been. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="502eb96b-f364-4fef-abb7-88704b8b7294">
+      <Text>Ani</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="839a984e-a0d1-4bfe-9627-198bddf6925a">
+      <Text>Good. How’s Sky?</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="dba0e334-40f1-44ba-b91d-068d805d70a3">
+      <Text>VIA</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="a25ccd13-edb1-4c4d-a51b-894f6c849417">
+      <Text>Well she’s-- You know what? Fuck this shit. Ani you moron. Who cares.</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="084da6e9-06a0-43d6-af03-78abeb602ff3">
+      <Text>Via tosses the hammer aside onto a table. Ani turns his head, furrows his brows and widens his eyes. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="e93304fb-d076-48f9-9d1c-6a1b4024ec20">
+      <Text>ANI</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="48c1ff56-9d89-41b5-aa09-79ab9392d57b">
+      <Text>What?</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="997edb87-3247-4037-a3b6-b71844487e57">
+      <Text>VIA</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="b83ed7c3-8b6c-4b74-9301-e5d1b582d20a">
+      <Text>Fuck this. I don’t care. I don’t care if its unhealthy, I don’t care if it works out. I don’t care if I’m not making any new friends or meeting new people or having the college fucking experience. I don’t care. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="66227fbb-6c55-40af-afd4-e8c817442439">
+      <Text>ANI</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="67979ec8-aa62-4c0d-a63c-597e662d2e7a">
+      <Text>Via...</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="5d4c9a44-ccea-477e-9b89-65931b4ad53d">
+      <Text>VIA</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="a1bb47f9-7b96-4e94-9020-b612b5eeafad">
+      <Text>Let me finish. We’re not meant for each other, but I don’t give a single damn. I like you. I enjoy spending time with you. I don’t care if its gonna ruin my life or ruin yours. As long as we fuck everything up together, it works for me. Can’t we just ignore all the problems and keep doing what we were doing earlier. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="f0999f23-f25f-471a-bf0b-e3bffd4aec28">
+      <Text>ANI</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="5b78ba38-9954-416c-85ff-51c7640e762a">
+      <Text>Via...</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="eaf077c2-8a99-4b3d-a727-4910e38113df">
+      <Text>VIA</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="f8fdfe8e-2ed1-487d-8465-a6bf06d39d0e">
+      <Text>Wait. Before you say anything- you should know I haven’t slept all night, so... let me sleep and make the argument to you again in the morning.</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="d4e5a6c1-a8f4-43c5-bf7c-d79386d15fca">
+      <Text>ANI</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="256659a9-6b1b-43e7-9504-e9ee7377bf86">
+      <Text>Via, it is the morning- and well... I have only one question about...</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="f89b0142-7032-49d1-923a-291ddd65197d">
+      <Text>He gestures to her. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="40f732de-d04b-4487-bd72-38d2e5d3236e">
+      <Text>Ani</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="4e61b8b2-3f1e-4d6f-beb4-c4a7795c89a5">
+      <Text>All this. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="2a21452c-7373-4e17-aa93-1e4caeaf5816">
+      <Text>Via nods biting her lip. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="ce3b39d9-c5d8-46c5-945b-333ae0deb7b3">
+      <Text>ANI</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="cdd6926d-e9e8-4f0e-b498-754edc4b37b1">
+      <Text>What’s that hammer for?</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="6f49cb14-2a11-47e2-9dd9-cb17d8fed973">
+      <Text>Via starts laughing maniacally. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="5d254ba1-e88f-43ae-a46f-32a823b3592b">
+      <Text>Via</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="9ea16d3f-98f3-4e64-94e4-435221d0783d">
+      <Text>To beat you to death with. What else?</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="092ece77-cbd0-465e-b849-e12b0feae6a2">
+      <Text>ANI</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="e180fd98-ab26-4710-a024-b0e1733e3b99">
+      <Text>Oh okay. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="6525d99e-9de5-48c1-96a7-b4ddbea44b70">
+      <Text>Ani </Text>
+      <Text AdornmentStyle="-1">supresses</Text>
+      <Text> a smile. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="a3435981-9587-4e5d-8c49-f3d1e672dac2">
+      <Text>Ani</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="0eace6a3-a362-4861-aae5-cb5270081ff3">
+      <Text>I’d let you. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="276a98ca-3cc1-4cd2-b314-6878cabb5ac2">
+      <Text>Via</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="4352f001-7fd9-4a0f-818e-59ed1ee0ce02">
+      <Text>You’d better. Or else I’d beat you to death with a hammer. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="b28ee9d4-272b-4882-85cb-a9e1ca779606">
+      <Text>Ani puts his arms around Via’s shoulder. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="5bc82b65-e367-405c-9ba6-0764d73a8db5">
+      <Text>ANI</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="43553e31-d784-47bf-a0e9-ad77bffd76d8">
+      <Text>You’re wrong you know.</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="2a31e14f-438b-476b-afcc-b0308b644d76">
+      <Text>Via furrows her brows and looks at him.</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="3006a16e-16e6-4615-9dba-381452831ee4">
+      <Text>Ani</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="2bbd95d3-4c43-4c01-a923-589a9f8c9033">
+      <Text>Only about one thing. We </Text>
+      <Text Style="Italic">are</Text>
+      <Text> meant to be together. And no, I’m not just saying this because of the hammer.</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="913824b0-28bf-480b-a349-045a8def090e">
+      <Text>Via</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="ce50a3a2-5725-4618-b76f-711beff18125">
+      <Text>Even if you were, I wouldn’t care.</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="69f80a74-3bad-4e1d-b337-f5bcf5fa4396">
+      <Text>ANI</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="e4f30372-1a06-439a-977e-1aba882dab42">
+      <Text>And I wouldn’t have it any other way. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="44443892-2313-48d4-838c-64835c24ad19"/>
+  </Content>
+
+  <Watermarking Opacity="70" Position="Diagonal Descending">
+    <DynamicContent>
+      <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" OutlineLevel="1" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+    </DynamicContent>
+    <Distribution>
+      <Name></Name>
+    </Distribution>
+    <WatermarkImage Height="144"></WatermarkImage>
+  </Watermarking>
+
+  <HeaderAndFooter FooterFirstPage="Yes" FooterVisible="No" HeaderFirstPage="No" HeaderVisible="Yes" StartingPage="1">
+    <Header>
+      <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.25" OutlineLevel="1" RightIndent="-1.00" SpaceBefore="0" Spacing="1" StartsNewPage="No">
+        <Text AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style="">	</Text>
+        <DynamicLabel AdornmentStyle="0" Background="#RRRRGGGGBBBB" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style="" Type="Collated Revisions"/>
+        <Text AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style="">	</Text>
+        <DynamicLabel AdornmentStyle="0" Background="#RRRRGGGGBBBB" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style="" Type="Page #"/>
+        <Text AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style="">.</Text>
+        <Tabstops>
+          <Tabstop Position="4.50" Type="Center"/>
+          <Tabstop Position="7.25" Type="Right"/>
+        </Tabstops>
+      </Paragraph>
+    </Header>
+    <Footer>
+      <Paragraph Alignment="Right" FirstIndent="0.00" Leading="Regular" LeftIndent="1.25" OutlineLevel="1" RightIndent="-1.25" SpaceBefore="0" Spacing="1" StartsNewPage="No">
+        <Text AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style=""> </Text>
+      </Paragraph>
+    </Footer>
+  </HeaderAndFooter>
+
+  <SpellCheckIgnoreLists>
+    <IgnoredRanges/>
+    <IgnoredWords/>
+  </SpellCheckIgnoreLists>
+
+  <PageLayout BackgroundColor="#FFFFFFFFFFFF" BottomMargin="72" BreakDialogueAndActionAtSentences="Yes" DocumentLeading="Normal" FooterMargin="36" ForegroundColor="#000000000000" HeaderMargin="36" InvisiblesColor="#808080808080" TopMargin="72" UsesSmartQuotes="Yes">
+    <PageSize Height="11.00" Width="8.50"/>
+    <AutoCastList AddParentheses="Yes" AutomaticallyGenerate="Yes" CastListElement="Cast List"/>
+  </PageLayout>
+
+  <WindowState Height="786" Left="0" Mode="Normal" Top="133" Width="870"/>
+
+  <TextState Scaling="100" Selection="12434,12434" ShowInvisibles="No"/>
+
+  <ElementSettings Type="General">
+    <FontSpec AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style=""/>
+    <ParagraphSpec Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.50" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No" Type="General"/>
+    <Behavior PaginateAs="General" ReturnKey="General" Shortcut="0" WinShortcut="0"/>
+    <Outline CanHide="No" Level="1"/>
+  </ElementSettings>
+
+  <ElementSettings Type="Scene Heading">
+    <FontSpec AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style="AllCaps"/>
+    <ParagraphSpec Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.50" RightIndent="7.50" SpaceBefore="24" Spacing="1" StartsNewPage="No" Type="Scene Heading"/>
+    <Behavior PaginateAs="Scene Heading" ReturnKey="Action" Shortcut="1" WinShortcut="1"/>
+    <Outline CanHide="No" Level="2"/>
+  </ElementSettings>
+
+  <ElementSettings Type="Action">
+    <FontSpec AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style=""/>
+    <ParagraphSpec Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.50" RightIndent="7.50" SpaceBefore="12" Spacing="1" StartsNewPage="No" Type="Action"/>
+    <Behavior PaginateAs="Action" ReturnKey="Action" Shortcut="2" WinShortcut="2"/>
+    <Outline CanHide="No" Level="1"/>
+  </ElementSettings>
+
+  <ElementSettings Type="Character">
+    <FontSpec AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style="AllCaps"/>
+    <ParagraphSpec Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="3.50" RightIndent="7.25" SpaceBefore="12" Spacing="1" StartsNewPage="No" Type="Character"/>
+    <Behavior PaginateAs="Character" ReturnKey="Dialogue" Shortcut="3" WinShortcut="3"/>
+    <Outline CanHide="No" Level="1"/>
+  </ElementSettings>
+
+  <ElementSettings Type="Parenthetical">
+    <FontSpec AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style=""/>
+    <ParagraphSpec Alignment="Left" FirstIndent="-0.10" Leading="Regular" LeftIndent="3.00" RightIndent="5.50" SpaceBefore="0" Spacing="1" StartsNewPage="No" Type="Parenthetical"/>
+    <Behavior PaginateAs="Parenthetical" ReturnKey="Dialogue" Shortcut="4" WinShortcut="4"/>
+    <Outline CanHide="No" Level="1"/>
+  </ElementSettings>
+
+  <ElementSettings Type="Dialogue">
+    <FontSpec AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style=""/>
+    <ParagraphSpec Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="2.50" RightIndent="6.00" SpaceBefore="0" Spacing="1" StartsNewPage="No" Type="Dialogue"/>
+    <Behavior PaginateAs="Dialogue" ReturnKey="Action" Shortcut="5" WinShortcut="5"/>
+    <Outline CanHide="No" Level="1"/>
+  </ElementSettings>
+
+  <ElementSettings Type="Transition">
+    <FontSpec AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style="AllCaps"/>
+    <ParagraphSpec Alignment="Right" FirstIndent="0.00" Leading="Regular" LeftIndent="5.50" RightIndent="7.10" SpaceBefore="12" Spacing="1" StartsNewPage="No" Type="Transition"/>
+    <Behavior PaginateAs="Transition" ReturnKey="Scene Heading" Shortcut="6" WinShortcut="6"/>
+    <Outline CanHide="No" Level="1"/>
+  </ElementSettings>
+
+  <ElementSettings Type="Shot">
+    <FontSpec AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style="AllCaps"/>
+    <ParagraphSpec Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.50" RightIndent="7.50" SpaceBefore="12" Spacing="1" StartsNewPage="No" Type="Shot"/>
+    <Behavior PaginateAs="Scene Heading" ReturnKey="Action" Shortcut="7" WinShortcut="7"/>
+    <Outline CanHide="No" Level="1"/>
+  </ElementSettings>
+
+  <ElementSettings Type="Cast List">
+    <FontSpec AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style="AllCaps"/>
+    <ParagraphSpec Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.50" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No" Type="Cast List"/>
+    <Behavior PaginateAs="Action" ReturnKey="Action" Shortcut="8" WinShortcut="8"/>
+    <Outline CanHide="No" Level="1"/>
+  </ElementSettings>
+
+  <ElementSettings Type="New Act">
+    <FontSpec AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style="Bold+Underline+AllCaps"/>
+    <ParagraphSpec Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" RightIndent="7.50" SpaceBefore="12" Spacing="1" StartsNewPage="Yes" Type="New Act"/>
+    <Behavior PaginateAs="Scene Heading" ReturnKey="Scene Heading" Shortcut="9" WinShortcut="9"/>
+    <Outline CanHide="No" Level="6"/>
+  </ElementSettings>
+
+  <ElementSettings Type="Sequence">
+    <FontSpec AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style="Bold+Underline+AllCaps"/>
+    <ParagraphSpec Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.25" RightIndent="7.50" SpaceBefore="24" Spacing="1" StartsNewPage="No" Type="Sequence"/>
+    <Behavior PaginateAs="Scene Heading" ReturnKey="Scene Heading" Shortcut="Ctrl+8" WinShortcut="Shift+8"/>
+    <Outline CanHide="No" Level="4"/>
+  </ElementSettings>
+
+  <ElementSettings Type="End of Act">
+    <FontSpec AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style="Bold+Underline+AllCaps"/>
+    <ParagraphSpec Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" RightIndent="7.50" SpaceBefore="24" Spacing="1" StartsNewPage="No" Type="End of Act"/>
+    <Behavior PaginateAs="Character" ReturnKey="New Act" Shortcut="Ctrl+9" WinShortcut="Shift+9"/>
+    <Outline CanHide="No" Level="6"/>
+  </ElementSettings>
+
+  <ElementSettings Type="Summary">
+    <FontSpec AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#87878F8FE0E0" Font="Arial" RevisionID="0" Size="12" Style="HiddenText"/>
+    <ParagraphSpec Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.88" RightIndent="7.50" SpaceBefore="12" Spacing="1" StartsNewPage="No" Type="Summary"/>
+    <Behavior PaginateAs="Outline Body" ReturnKey="Summary" Shortcut="Ctrl+0" WinShortcut="Shift+0"/>
+    <Outline CanHide="Yes" Level="0"/>
+  </ElementSettings>
+
+  <ElementSettings Type="Outline 1">
+    <FontSpec AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#87878F8FE0E0" Font="Arial" RevisionID="0" Size="16" Style="Bold+HiddenText"/>
+    <ParagraphSpec Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.88" RightIndent="7.50" SpaceBefore="16" Spacing="1" StartsNewPage="No" Type="Outline 1"/>
+    <Behavior PaginateAs="Outline" ReturnKey="Summary" Shortcut="Ctrl+1" WinShortcut="Shift+1"/>
+    <Outline CanHide="Yes" Level="7"/>
+  </ElementSettings>
+
+  <ElementSettings Type="Outline 2">
+    <FontSpec AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#87878F8FE0E0" Font="Arial" RevisionID="0" Size="14" Style="Bold+HiddenText"/>
+    <ParagraphSpec Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.12" RightIndent="7.50" SpaceBefore="14" Spacing="1" StartsNewPage="No" Type="Outline 2"/>
+    <Behavior PaginateAs="Outline" ReturnKey="Summary" Shortcut="Ctrl+2" WinShortcut="Shift+2"/>
+    <Outline CanHide="Yes" Level="5"/>
+  </ElementSettings>
+
+  <ElementSettings Type="Outline 3">
+    <FontSpec AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#87878F8FE0E0" Font="Arial" RevisionID="0" Size="12" Style="Bold+HiddenText"/>
+    <ParagraphSpec Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.38" RightIndent="7.50" SpaceBefore="12" Spacing="1" StartsNewPage="No" Type="Outline 3"/>
+    <Behavior PaginateAs="Outline" ReturnKey="Summary" Shortcut="Ctrl+3" WinShortcut="Shift+3"/>
+    <Outline CanHide="Yes" Level="3"/>
+  </ElementSettings>
+
+  <ElementSettings Type="Note">
+    <FontSpec AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#87878F8FE0E0" Font="Arial" RevisionID="0" Size="12" Style="Italic+HiddenText"/>
+    <ParagraphSpec Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.62" RightIndent="7.50" SpaceBefore="12" Spacing="1" StartsNewPage="No" Type="Note"/>
+    <Behavior PaginateAs="Outline" ReturnKey="Summary" Shortcut="Ctrl+4" WinShortcut="Shift+4"/>
+    <Outline CanHide="Yes" Level="1"/>
+  </ElementSettings>
+
+  <TitlePage>
+    <HeaderAndFooter FooterFirstPage="Yes" FooterVisible="No" HeaderFirstPage="No" HeaderVisible="Yes" StartingPage="1">
+      <Header>
+        <Paragraph Alignment="Right" FirstIndent="0.00" Leading="Regular" LeftIndent="1.25" OutlineLevel="1" RightIndent="-1.25" SpaceBefore="0" Spacing="1" StartsNewPage="No">
+          <DynamicLabel AdornmentStyle="0" Background="#RRRRGGGGBBBB" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style="" Type="Page #"/>
+          <Text AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style="">.</Text>
+        </Paragraph>
+      </Header>
+      <Footer>
+        <Paragraph Alignment="Right" FirstIndent="0.00" Leading="Regular" LeftIndent="1.25" OutlineLevel="1" RightIndent="-1.25" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      </Footer>
+    </HeaderAndFooter>
+    <Content>
+      <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No">
+        <Text AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style="Underline+AllCaps">Script Title</Text>
+      </Paragraph>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No">
+        <Text AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style="">Written by</Text>
+      </Paragraph>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No">
+        <Text AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style="">Name of First Writer</Text>
+      </Paragraph>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No">
+        <Text AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style="">Based on, If Any</Text>
+      </Paragraph>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Full" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Full" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Full" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Full" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Full" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Full" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Full" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Full" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Full" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No">
+        <Text AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style="">Address</Text>
+      </Paragraph>
+      <Paragraph Alignment="Full" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No">
+        <Text AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style="">Phone Number</Text>
+      </Paragraph>
+    </Content>
+    <TextState Scaling="100" Selection="0,0" ShowInvisibles="No"/>
+  </TitlePage>
+
+  <SmartType>
+    <Characters>
+      <Character>Vi</Character>
+      <Character>Via</Character>
+      <Character>Sky</Character>
+      <Character>O</Character>
+      <Character>Mom</Character>
+      <Character>Ani</Character>
+      <Character>Frat Bouncer</Character>
+      <Character>Guy #2</Character>
+      <Character>Guy #1</Character>
+      <Character>Skye</Character>
+      <Character>Act III</Character>
+      <Character>Roommate</Character>
+    </Characters>
+    <Extensions>
+      <Extension>(V.O.)</Extension>
+      <Extension>(O.S.)</Extension>
+      <Extension>(O.C.)</Extension>
+      <Extension>(CONT'D)</Extension>
+      <Extension>(SUBTITLE)</Extension>
+      <Extension>(TEXT)</Extension>
+    </Extensions>
+    <SceneIntros Separator=". ">
+      <SceneIntro>INT</SceneIntro>
+      <SceneIntro>EXT</SceneIntro>
+      <SceneIntro>I/E</SceneIntro>
+    </SceneIntros>
+    <Locations>
+      <Location>BEDROOM</Location>
+      <Location>DRIVEWAY</Location>
+      <Location>MOVIE THEATER</Location>
+      <Location>PARKING LOT</Location>
+      <Location>IN THE CAR</Location>
+      <Location>FRAT HOUSE</Location>
+      <Location>NEARER TO THE HOUSE</Location>
+      <Location>IN FRONT OF THE FRAT HOUSE</Location>
+      <Location>DORM NIGHT</Location>
+      <Location>DORM</Location>
+      <Location>GARAGE</Location>
+      <Location>AT A STOPLIGHT</Location>
+      <Location>ANI'S HOUSE</Location>
+      <Location>IN THE HOUSE</Location>
+      <Location>COFFEE SHOP</Location>
+    </Locations>
+    <TimesOfDay Separator=" - ">
+      <TimeOfDay>DAY</TimeOfDay>
+      <TimeOfDay>NIGHT</TimeOfDay>
+      <TimeOfDay>AFTERNOON</TimeOfDay>
+      <TimeOfDay>MORNING</TimeOfDay>
+      <TimeOfDay>EVENING</TimeOfDay>
+      <TimeOfDay>LATER</TimeOfDay>
+      <TimeOfDay>MOMENTS LATER</TimeOfDay>
+      <TimeOfDay>CONTINUOUS</TimeOfDay>
+      <TimeOfDay>THE NEXT DAY</TimeOfDay>
+      <TimeOfDay>MAGIC HOUR</TimeOfDay>
+      <TimeOfDay>DAWN</TimeOfDay>
+      <TimeOfDay>DUSK</TimeOfDay>
+      <TimeOfDay>SAME</TimeOfDay>
+      <TimeOfDay>SAME TIME</TimeOfDay>
+      <TimeOfDay>LATER THAT DAY</TimeOfDay>
+      <TimeOfDay>THAT NIGHT</TimeOfDay>
+    </TimesOfDay>
+    <Transitions>
+      <Transition>CUT TO:</Transition>
+      <Transition>FADE IN:</Transition>
+      <Transition>FADE OUT.</Transition>
+      <Transition>FADE TO:</Transition>
+      <Transition>DISSOLVE TO:</Transition>
+      <Transition>BACK TO:</Transition>
+      <Transition>MATCH CUT TO:</Transition>
+      <Transition>JUMP CUT TO:</Transition>
+      <Transition>FADE TO BLACK.</Transition>
+      <Transition>SMASH CUT TO:</Transition>
+      <Transition>CUT TO BLACK.</Transition>
+      <Transition>TIME CUT:</Transition>
+      <Transition>Fade to BLACK:</Transition>
+    </Transitions>
+  </SmartType>
+
+  <MoresAndContinueds>
+    <FontSpec AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style=""/>
+    <DialogueBreaks AutomaticCharacterContinueds="Yes" BottomOfPage="Yes" DialogueBottom="(MORE)" DialogueTop="(CONT'D)" TopOfNext="Yes"/>
+    <SceneBreaks ContinuedNumber="No" SceneBottom="(CONTINUED)" SceneBottomOfPage="No" SceneTop="CONTINUED:" SceneTopOfNext="No"/>
+  </MoresAndContinueds>
+
+  <LockedPages/>
+
+  <Revisions ActiveSet="1" Location="7.75" RevisionMode="No" RevisionsShown="Active" ShowPageColor="No">
+    <Revision FullRevision="No" ID="1" Mark="*" Name="Blue Rev. (mm/dd/yy)" PageColor="#C6C6EDEDFEFE" Style=""/>
+    <Revision FullRevision="No" ID="2" Mark="*" Name="Pink Rev. (mm/dd/yy)" PageColor="#FDFDCCCCD4D4" Style=""/>
+    <Revision FullRevision="No" ID="3" Mark="*" Name="Yellow Rev. (mm/dd/yy)" PageColor="#FDFDFFFFABAB" Style=""/>
+    <Revision FullRevision="No" ID="4" Mark="*" Name="Green Rev. (mm/dd/yy)" PageColor="#D1D1FEFED0D0" Style=""/>
+    <Revision FullRevision="No" ID="5" Mark="*" Name="Goldenrod Rev. (mm/dd/yy)" PageColor="#FAFACDCD3939" Style=""/>
+    <Revision FullRevision="No" ID="6" Mark="*" Name="Buff Rev. (mm/dd/yy)" PageColor="#FCFCEDED9D9D" Style=""/>
+    <Revision FullRevision="No" ID="7" Mark="*" Name="Salmon Rev. (mm/dd/yy)" PageColor="#F8F8AEAE8E8E" Style=""/>
+    <Revision FullRevision="No" ID="8" Mark="*" Name="Cherry Rev. (mm/dd/yy)" PageColor="#FBFBA4A4B4B4" Style=""/>
+    <Revision FullRevision="No" ID="9" Mark="*" Name="Tan Rev. (mm/dd/yy)" PageColor="#FDFDF1F1C7C7" Style=""/>
+    <Revision FullRevision="No" ID="10" Mark="*" Name="2nd White Rev. (mm/dd/yy)" PageColor="#FFFFFFFFFFFF" Style=""/>
+    <Revision FullRevision="No" ID="11" Mark="*" Name="2nd Blue Rev. (mm/dd/yy)" PageColor="#C6C6EDEDFEFE" Style=""/>
+    <Revision FullRevision="No" ID="12" Mark="*" Name="2nd Pink Rev. (mm/dd/yy)" PageColor="#FDFDCCCCD4D4" Style=""/>
+    <Revision FullRevision="No" ID="13" Mark="*" Name="2nd Yellow Rev. (mm/dd/yy)" PageColor="#FDFDFFFFABAB" Style=""/>
+    <Revision FullRevision="No" ID="14" Mark="*" Name="2nd Green Rev. (mm/dd/yy)" PageColor="#D1D1FEFED0D0" Style=""/>
+    <Revision FullRevision="No" ID="15" Mark="*" Name="2nd Goldenrod Rev. (mm/dd/yy)" PageColor="#FAFACDCD3939" Style=""/>
+    <Revision FullRevision="No" ID="16" Mark="*" Name="2nd Buff Rev. (mm/dd/yy)" PageColor="#FCFCEDED9D9D" Style=""/>
+    <Revision FullRevision="No" ID="17" Mark="*" Name="2nd Salmon Rev. (mm/dd/yy)" PageColor="#F8F8AEAE8E8E" Style=""/>
+    <Revision FullRevision="No" ID="18" Mark="*" Name="2nd Cherry Rev. (mm/dd/yy)" PageColor="#FBFBA4A4B4B4" Style=""/>
+    <Revision FullRevision="No" ID="19" Mark="*" Name="2nd Tan Rev. (mm/dd/yy)" PageColor="#FDFDF1F1C7C7" Style=""/>
+  </Revisions>
+
+  <SplitState ActivePanel="1" CardsAcross="2" ShowAction="Yes" ShowSceneTitle="Yes" ShowSummary="Yes" SplitMode="None" SplitterPosition="0">
+    <ScriptPanel DisplayMode="Page">
+      <FontSpec AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Arial" RevisionID="0" Size="12" Style=""/>
+    </ScriptPanel>
+  </SplitState>
+
+  <Macros>
+    <Macro Element="Scene Heading" Name="INT" Shortcut="Ctrl+Alt+1" Text="INT. " Transition="None">
+      <Alias Confirm="No" MatchCase="No" SmartReplace="Yes" Text="" WordOnly="No">
+        <ActivateIn Element="General"/>
+        <ActivateIn Element="Scene Heading"/>
+        <ActivateIn Element="Action"/>
+        <ActivateIn Element="Character"/>
+        <ActivateIn Element="Parenthetical"/>
+        <ActivateIn Element="Dialogue"/>
+        <ActivateIn Element="Transition"/>
+        <ActivateIn Element="Shot"/>
+      </Alias>
+    </Macro>
+    <Macro Element="Scene Heading" Name="EXT" Shortcut="Ctrl+Alt+2" Text="EXT. " Transition="None">
+      <Alias Confirm="No" MatchCase="No" SmartReplace="Yes" Text="" WordOnly="No">
+        <ActivateIn Element="General"/>
+        <ActivateIn Element="Scene Heading"/>
+        <ActivateIn Element="Action"/>
+        <ActivateIn Element="Character"/>
+        <ActivateIn Element="Parenthetical"/>
+        <ActivateIn Element="Dialogue"/>
+        <ActivateIn Element="Transition"/>
+        <ActivateIn Element="Shot"/>
+      </Alias>
+    </Macro>
+    <Macro Element="Scene Heading" Name="I/E" Shortcut="Ctrl+Alt+3" Text="I/E " Transition="None">
+      <Alias Confirm="No" MatchCase="No" SmartReplace="Yes" Text="" WordOnly="No">
+        <ActivateIn Element="General"/>
+        <ActivateIn Element="Scene Heading"/>
+        <ActivateIn Element="Action"/>
+        <ActivateIn Element="Character"/>
+        <ActivateIn Element="Parenthetical"/>
+        <ActivateIn Element="Dialogue"/>
+        <ActivateIn Element="Transition"/>
+        <ActivateIn Element="Shot"/>
+      </Alias>
+    </Macro>
+    <Macro Element="Scene Heading" Name="DAY" Shortcut="Ctrl+Alt+4" Text=" - DAY" Transition="Action">
+      <Alias Confirm="No" MatchCase="No" SmartReplace="Yes" Text="" WordOnly="No">
+        <ActivateIn Element="General"/>
+        <ActivateIn Element="Scene Heading"/>
+        <ActivateIn Element="Action"/>
+        <ActivateIn Element="Character"/>
+        <ActivateIn Element="Parenthetical"/>
+        <ActivateIn Element="Dialogue"/>
+        <ActivateIn Element="Transition"/>
+        <ActivateIn Element="Shot"/>
+      </Alias>
+    </Macro>
+    <Macro Element="Scene Heading" Name="NIGHT" Shortcut="Ctrl+Alt+5" Text=" - NIGHT" Transition="Action">
+      <Alias Confirm="No" MatchCase="No" SmartReplace="Yes" Text="" WordOnly="No">
+        <ActivateIn Element="General"/>
+        <ActivateIn Element="Scene Heading"/>
+        <ActivateIn Element="Action"/>
+        <ActivateIn Element="Character"/>
+        <ActivateIn Element="Parenthetical"/>
+        <ActivateIn Element="Dialogue"/>
+        <ActivateIn Element="Transition"/>
+        <ActivateIn Element="Shot"/>
+      </Alias>
+    </Macro>
+    <Macro Element="Scene Heading" Name="SUNRISE" Shortcut="Ctrl+Alt+6" Text=" - SUNRISE" Transition="Action">
+      <Alias Confirm="No" MatchCase="No" SmartReplace="Yes" Text="" WordOnly="No">
+        <ActivateIn Element="General"/>
+        <ActivateIn Element="Scene Heading"/>
+        <ActivateIn Element="Action"/>
+        <ActivateIn Element="Character"/>
+        <ActivateIn Element="Parenthetical"/>
+        <ActivateIn Element="Dialogue"/>
+        <ActivateIn Element="Transition"/>
+        <ActivateIn Element="Shot"/>
+      </Alias>
+    </Macro>
+    <Macro Element="Scene Heading" Name="MAGIC" Shortcut="Ctrl+Alt+7" Text=" - MAGIC" Transition="Action">
+      <Alias Confirm="No" MatchCase="No" SmartReplace="Yes" Text="" WordOnly="No">
+        <ActivateIn Element="General"/>
+        <ActivateIn Element="Scene Heading"/>
+        <ActivateIn Element="Action"/>
+        <ActivateIn Element="Character"/>
+        <ActivateIn Element="Parenthetical"/>
+        <ActivateIn Element="Dialogue"/>
+        <ActivateIn Element="Transition"/>
+        <ActivateIn Element="Shot"/>
+      </Alias>
+    </Macro>
+    <Macro Element="Parenthetical" Name="CONT" Shortcut="Ctrl+Alt+8" Text="continuing" Transition="Dialogue">
+      <Alias Confirm="No" MatchCase="No" SmartReplace="Yes" Text="" WordOnly="No">
+        <ActivateIn Element="General"/>
+        <ActivateIn Element="Scene Heading"/>
+        <ActivateIn Element="Action"/>
+        <ActivateIn Element="Character"/>
+        <ActivateIn Element="Parenthetical"/>
+        <ActivateIn Element="Dialogue"/>
+        <ActivateIn Element="Transition"/>
+        <ActivateIn Element="Shot"/>
+      </Alias>
+    </Macro>
+    <Macro Element="Parenthetical" Name="INTER" Shortcut="Ctrl+Alt+9" Text="interrupting" Transition="Dialogue">
+      <Alias Confirm="No" MatchCase="No" SmartReplace="Yes" Text="" WordOnly="No">
+        <ActivateIn Element="General"/>
+        <ActivateIn Element="Scene Heading"/>
+        <ActivateIn Element="Action"/>
+        <ActivateIn Element="Character"/>
+        <ActivateIn Element="Parenthetical"/>
+        <ActivateIn Element="Dialogue"/>
+        <ActivateIn Element="Transition"/>
+        <ActivateIn Element="Shot"/>
+      </Alias>
+    </Macro>
+    <Macro Element="None" Name="" Shortcut="Ctrl+Alt+0" Text="" Transition="None">
+      <Alias Confirm="No" MatchCase="No" SmartReplace="Yes" Text="" WordOnly="No">
+        <ActivateIn Element="General"/>
+        <ActivateIn Element="Scene Heading"/>
+        <ActivateIn Element="Action"/>
+        <ActivateIn Element="Character"/>
+        <ActivateIn Element="Parenthetical"/>
+        <ActivateIn Element="Dialogue"/>
+        <ActivateIn Element="Transition"/>
+        <ActivateIn Element="Shot"/>
+      </Alias>
+    </Macro>
+    <Macro Element="Transition" Name="CUTTO" Shortcut="Ctrl+Shift+Alt+1" Text="CUT TO:" Transition="Scene Heading">
+      <Alias Confirm="No" MatchCase="No" SmartReplace="Yes" Text="" WordOnly="No">
+        <ActivateIn Element="General"/>
+        <ActivateIn Element="Scene Heading"/>
+        <ActivateIn Element="Action"/>
+        <ActivateIn Element="Character"/>
+        <ActivateIn Element="Parenthetical"/>
+        <ActivateIn Element="Dialogue"/>
+        <ActivateIn Element="Transition"/>
+        <ActivateIn Element="Shot"/>
+      </Alias>
+    </Macro>
+    <Macro Element="Action" Name="FADEIN" Shortcut="Ctrl+Shift+Alt+2" Text="FADE IN:" Transition="Scene Heading">
+      <Alias Confirm="No" MatchCase="No" SmartReplace="Yes" Text="" WordOnly="No">
+        <ActivateIn Element="General"/>
+        <ActivateIn Element="Scene Heading"/>
+        <ActivateIn Element="Action"/>
+        <ActivateIn Element="Character"/>
+        <ActivateIn Element="Parenthetical"/>
+        <ActivateIn Element="Dialogue"/>
+        <ActivateIn Element="Transition"/>
+        <ActivateIn Element="Shot"/>
+      </Alias>
+    </Macro>
+    <Macro Element="Transition" Name="FADEOUT" Shortcut="Ctrl+Shift+Alt+3" Text="FADE OUT." Transition="Scene Heading">
+      <Alias Confirm="No" MatchCase="No" SmartReplace="Yes" Text="" WordOnly="No">
+        <ActivateIn Element="General"/>
+        <ActivateIn Element="Scene Heading"/>
+        <ActivateIn Element="Action"/>
+        <ActivateIn Element="Character"/>
+        <ActivateIn Element="Parenthetical"/>
+        <ActivateIn Element="Dialogue"/>
+        <ActivateIn Element="Transition"/>
+        <ActivateIn Element="Shot"/>
+      </Alias>
+    </Macro>
+    <Macro Element="Transition" Name="FADETO" Shortcut="Ctrl+Shift+Alt+4" Text="FADE TO:" Transition="Scene Heading">
+      <Alias Confirm="No" MatchCase="No" SmartReplace="Yes" Text="" WordOnly="No">
+        <ActivateIn Element="General"/>
+        <ActivateIn Element="Scene Heading"/>
+        <ActivateIn Element="Action"/>
+        <ActivateIn Element="Character"/>
+        <ActivateIn Element="Parenthetical"/>
+        <ActivateIn Element="Dialogue"/>
+        <ActivateIn Element="Transition"/>
+        <ActivateIn Element="Shot"/>
+      </Alias>
+    </Macro>
+    <Macro Element="Transition" Name="DISSLV" Shortcut="Ctrl+Shift+Alt+5" Text="DISSOLVE TO:" Transition="Scene Heading">
+      <Alias Confirm="No" MatchCase="No" SmartReplace="Yes" Text="" WordOnly="No">
+        <ActivateIn Element="General"/>
+        <ActivateIn Element="Scene Heading"/>
+        <ActivateIn Element="Action"/>
+        <ActivateIn Element="Character"/>
+        <ActivateIn Element="Parenthetical"/>
+        <ActivateIn Element="Dialogue"/>
+        <ActivateIn Element="Transition"/>
+        <ActivateIn Element="Shot"/>
+      </Alias>
+    </Macro>
+    <Macro Element="Transition" Name="BACKTO" Shortcut="Ctrl+Shift+Alt+6" Text="BACK TO:" Transition="Scene Heading">
+      <Alias Confirm="No" MatchCase="No" SmartReplace="Yes" Text="" WordOnly="No">
+        <ActivateIn Element="General"/>
+        <ActivateIn Element="Scene Heading"/>
+        <ActivateIn Element="Action"/>
+        <ActivateIn Element="Character"/>
+        <ActivateIn Element="Parenthetical"/>
+        <ActivateIn Element="Dialogue"/>
+        <ActivateIn Element="Transition"/>
+        <ActivateIn Element="Shot"/>
+      </Alias>
+    </Macro>
+    <Macro Element="Transition" Name="MATCHCUT" Shortcut="Ctrl+Shift+Alt+7" Text="MATCH CUT TO:" Transition="Scene Heading">
+      <Alias Confirm="No" MatchCase="No" SmartReplace="Yes" Text="" WordOnly="No">
+        <ActivateIn Element="General"/>
+        <ActivateIn Element="Scene Heading"/>
+        <ActivateIn Element="Action"/>
+        <ActivateIn Element="Character"/>
+        <ActivateIn Element="Parenthetical"/>
+        <ActivateIn Element="Dialogue"/>
+        <ActivateIn Element="Transition"/>
+        <ActivateIn Element="Shot"/>
+      </Alias>
+    </Macro>
+    <Macro Element="Transition" Name="JUMPCUT" Shortcut="Ctrl+Shift+Alt+8" Text="JUMP CUT TO:" Transition="Scene Heading">
+      <Alias Confirm="No" MatchCase="No" SmartReplace="Yes" Text="" WordOnly="No">
+        <ActivateIn Element="General"/>
+        <ActivateIn Element="Scene Heading"/>
+        <ActivateIn Element="Action"/>
+        <ActivateIn Element="Character"/>
+        <ActivateIn Element="Parenthetical"/>
+        <ActivateIn Element="Dialogue"/>
+        <ActivateIn Element="Transition"/>
+        <ActivateIn Element="Shot"/>
+      </Alias>
+    </Macro>
+    <Macro Element="Transition" Name="FBLACK" Shortcut="Ctrl+Shift+Alt+9" Text="FADE TO BLACK." Transition="None">
+      <Alias Confirm="No" MatchCase="No" SmartReplace="Yes" Text="" WordOnly="No">
+        <ActivateIn Element="General"/>
+        <ActivateIn Element="Scene Heading"/>
+        <ActivateIn Element="Action"/>
+        <ActivateIn Element="Character"/>
+        <ActivateIn Element="Parenthetical"/>
+        <ActivateIn Element="Dialogue"/>
+        <ActivateIn Element="Transition"/>
+        <ActivateIn Element="Shot"/>
+      </Alias>
+    </Macro>
+    <Macro Element="None" Name="" Shortcut="E" Text="" Transition="None">
+      <Alias Confirm="No" MatchCase="No" SmartReplace="Yes" Text="" WordOnly="No">
+        <ActivateIn Element="General"/>
+        <ActivateIn Element="Scene Heading"/>
+        <ActivateIn Element="Action"/>
+        <ActivateIn Element="Character"/>
+        <ActivateIn Element="Parenthetical"/>
+        <ActivateIn Element="Dialogue"/>
+        <ActivateIn Element="Transition"/>
+        <ActivateIn Element="Shot"/>
+      </Alias>
+    </Macro>
+  </Macros>
+
+  <Actors>
+    <Actor MacVoice="" Name="Man 1" Pitch="Normal" Speed="Medium" WinVoice=""/>
+    <Actor MacVoice="" Name="Man 2" Pitch="Normal" Speed="Medium" WinVoice=""/>
+    <Actor MacVoice="" Name="Woman 1" Pitch="Normal" Speed="Medium" WinVoice=""/>
+    <Actor MacVoice="" Name="Woman 2" Pitch="Normal" Speed="Medium" WinVoice=""/>
+    <Actor MacVoice="" Name="Boy 1" Pitch="Normal" Speed="Medium" WinVoice=""/>
+    <Actor MacVoice="" Name="Boy 2" Pitch="Normal" Speed="Medium" WinVoice=""/>
+    <Actor MacVoice="" Name="Girl 1" Pitch="Normal" Speed="Medium" WinVoice=""/>
+    <Actor MacVoice="" Name="Girl 2" Pitch="Normal" Speed="Medium" WinVoice=""/>
+    <Actor MacVoice="" Name="Old Man" Pitch="Normal" Speed="Medium" WinVoice=""/>
+    <Actor MacVoice="" Name="Old Woman" Pitch="Normal" Speed="Medium" WinVoice=""/>
+  </Actors>
+
+  <Cast>
+    <Narrator Actor="Man 1">
+      <Element Type="Character"/>
+      <Element Type="Dialogue"/>
+    </Narrator>
+    <Member Actor="" Character="Vi"/>
+    <Member Actor="" Character="Via"/>
+    <Member Actor="" Character="Sky"/>
+    <Member Actor="" Character="O"/>
+    <Member Actor="" Character="Mom"/>
+    <Member Actor="" Character="Ani"/>
+    <Member Actor="" Character="Frat Bouncer"/>
+    <Member Actor="" Character="Guy #2"/>
+    <Member Actor="" Character="Guy #1"/>
+    <Member Actor="" Character="Skye"/>
+    <Member Actor="" Character="Act III"/>
+    <Member Actor="" Character="Roommate"/>
+  </Cast>
+
+  <SceneNumberOptions LeftLocation="0.75" NumberScheme="1A" RightLocation="7.38" ShowNumbersOnLeft="Yes" ShowNumbersOnRight="Yes">
+    <FontSpec AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style=""/>
+  </SceneNumberOptions>
+
+  <CastList SortOption="Alphabetical">
+    <CustomOrder/>
+  </CastList>
+
+  <CharacterHighlighting>
+    <Character Color="#RRRRGGGGBBBB" Name="ANI" Visible="No"/>
+    <Character Color="#RRRRGGGGBBBB" Name="FRAT BOUNCER" Visible="No"/>
+    <Character Color="#RRRRGGGGBBBB" Name="GUY #1" Visible="No"/>
+    <Character Color="#RRRRGGGGBBBB" Name="GUY #2" Visible="No"/>
+    <Character Color="#RRRRGGGGBBBB" Name="MOM" Visible="No"/>
+    <Character Color="#RRRRGGGGBBBB" Name="ROOMMATE" Visible="No"/>
+    <Character Color="#RRRRGGGGBBBB" Name="SKY" Visible="No"/>
+    <Character Color="#RRRRGGGGBBBB" Name="SKYE" Visible="No"/>
+    <Character Color="#RRRRGGGGBBBB" Name="VIA" Visible="No"/>
+  </CharacterHighlighting>
+
+  <ScriptNavigatorPreferences>
+    <TableColumnSettings Filter="" IsSortAscending="Yes" Label="Script" SortColumn="" TableIdentifier="NavDynScenes" id="b9b7824e-5e89-4b12-8668-01503b77a15b"/>
+  </ScriptNavigatorPreferences>
+
+  <AltCollection/>
+
+  <TargetScriptLength>120</TargetScriptLength>
+
+  <ListItems/>
+
+  <DisplayBoards>
+    <DisplayBoard Height="10000" Id="ea5ac6af-4926-415c-897c-51bfeff25831" ScrollOrigin="0,0" Type="Beat" Width="24000" ZoomLevel="100.000"/>
+    <DisplayBoard Height="90" Id="f54e428f-4469-484b-8c9d-7dba54866258" ScrollOrigin="0,0" Type="StoryMap" Width="14600" ZoomLevel="730.000">
+      <Lanes>
+        <Lane Id="b50ec640-d207-490c-a991-b0abd28973a9" Label="Outline 1" Level="7" Type="Outline 1"/>
+        <Lane Id="23cc8d67-2d96-485a-bf1a-0d27e5ecf168" Label="Outline 2" Level="5" Type="Outline 2"/>
+      </Lanes>
+    </DisplayBoard>
+  </DisplayBoards>
+
+  <Writers/>
+
+  <WriterMarkup State="Off"/>
+
+  <TagData>
+    <TagCategories>
+      <TagCategory Color="#00003600B700" Id="01fc9642-84ff-4366-b37c-a3068dee57e8" Name="Cast Members" Number="2" Style="Bold"/>
+      <TagCategory Color="#94AA11150000" Id="028a4e2b-b507-4d09-88ab-90e3edae9071" Name="Background Actors" Number="3" Style="Bold"/>
+      <TagCategory Color="#94AA11150000" Id="0377dbe6-77a3-41af-bda8-86eb2468fdbf" Name="Stunts" Number="4" Style="Bold"/>
+      <TagCategory Color="#94AA11150000" Id="04721a56-f54b-49c8-80ad-d53887d6b851" Name="Vehicles" Number="5" Style="Bold"/>
+      <TagCategory Color="#94AA11150000" Id="05c556eb-6bc1-4a3a-b09f-f8b5ba1b6afa" Name="Props" Number="6" Style="Bold"/>
+      <TagCategory Color="#94AA11150000" Id="069e18b8-2109-4f3d-94e7-d802027a60a8" Name="Special Effects" Number="8" Style="Bold"/>
+      <TagCategory Color="#94AA11150000" Id="0726fa85-1e65-4ab8-87de-bf21d09b01f0" Name="Wardrobe" Number="9" Style="Bold"/>
+      <TagCategory Color="#94AA11150000" Id="08ae1eef-32ce-415f-9a9b-0982d2453ec4" Name="Makeup/Hair" Number="10" Style="Bold"/>
+      <TagCategory Color="#94AA11150000" Id="09cb0d1c-ce01-4f22-bb64-b5f2e6c491c6" Name="Animals" Number="11" Style="Bold"/>
+      <TagCategory Color="#94AA11150000" Id="0ae40617-cc7c-48e6-ae2b-5aaecc09986f" Name="Animal Wrangler" Number="12" Style="Bold"/>
+      <TagCategory Color="#94AA11150000" Id="0b0b44c9-aa4b-4c40-88b1-d94472ad7a26" Name="Music" Number="13" Style="Bold"/>
+      <TagCategory Color="#94AA11150000" Id="0ce7d308-096d-4603-8fe8-349f72cd89ff" Name="Sound" Number="15" Style="Bold"/>
+      <TagCategory Color="#94AA11150000" Id="0debb71b-5743-4c53-80cc-e17e841ce645" Name="Set Dressing" Number="17" Style="Bold"/>
+      <TagCategory Color="#94AA11150000" Id="0e7a8fc5-5441-4bad-a9bf-5ddd3fe51c69" Name="Greenery" Number="18" Style="Bold"/>
+      <TagCategory Color="#94AA11150000" Id="0ff5cda4-4d43-4cfe-940f-91380c46fdad" Name="Special Equipment" Number="19" Style="Bold"/>
+      <TagCategory Color="#94AA11150000" Id="109d0eaa-0334-4823-ac0c-b44d3f209dc4" Name="Security" Number="20" Style="Bold"/>
+      <TagCategory Color="#94AA11150000" Id="1179a4b1-70ee-4011-b4a2-809a0af09e92" Name="Additional Labor" Number="21" Style="Bold"/>
+      <TagCategory Color="#94AA11150000" Id="12ab0932-e3b9-4b4a-bcd0-3da1b4e61d5e" Name="Visual Effects" Number="23" Style="Bold"/>
+      <TagCategory Color="#94AA11150000" Id="135cc9d1-c4d5-4d00-83d9-571f584ea9cd" Name="Mechanical Effects" Number="24" Style="Bold"/>
+      <TagCategory Color="#94AA11150000" Id="15b6f4fd-4e74-4ad8-9971-b239d88c2997" Name="Notes" Number="26" Style="Bold"/>
+      <TagCategory Color="#94AA11150000" Id="216f33fd-fc42-4269-be01-b05b18f815a0" Name="Comments" Number="31" Style="Bold"/>
+      <TagCategory Color="#94AA11150000" Id="47b02ff1-5161-4137-b736-f36eebba7643" Name="Camera" Number="7" Style="Bold"/>
+      <TagCategory Color="#94AA11150000" Id="63c140da-ef2b-491a-b416-b46f461abb89" Name="Script Day" Number="27" Style="Bold"/>
+      <TagCategory Color="#94AA11150000" Id="70877d87-30ef-45b6-be46-c6fa94b83a71" Name="Sequence" Number="29" Style="Bold"/>
+      <TagCategory Color="#94AA11150000" Id="849f1ebf-5507-4f33-bff6-3a5b4d73be14" Name="Unit" Number="28" Style="Bold"/>
+      <TagCategory Color="#000000000000" Id="8e5e75c2-713b-47df-a75f-f12648b98ded" Name="Synopsis" Number="1" Style="Bold"/>
+      <TagCategory Color="#94AA11150000" Id="c5e89e4d-f83e-4c28-950c-92a63f1b5f26" Name="Location" Number="30" Style="Bold"/>
+      <TagCategory Color="#94AA11150000" Id="c86eae40-3b01-41c3-a7de-6859e6ec971d" Name="Art Department" Number="16" Style="Bold"/>
+      <TagCategory Color="#94AA11150000" Id="ce04f547-f7ee-40c9-ab66-d95a0c98034e" Name="Miscellaneous" Number="25" Style="Bold"/>
+    </TagCategories>
+  </TagData>
+
+  <Characters>
+    <CharacterTraitData>
+      <Traits>
+        <Trait ID="a771e8a7-0c6f-401c-ab87-b50f83fc64b4" Name="Age" Type="text"/>
+        <Trait ID="6b3a0017-69de-4c7a-b6e8-1d0b4d2ad047" Name="Disability" Type="text"/>
+        <Trait ID="4b987a9f-24dc-44ae-9bb5-0756485c1c80" Name="Ethnicity" Type="text"/>
+        <Trait ID="611965b7-ffab-41a1-a154-023ea8caf768" Name="Gender" Type="text"/>
+        <Trait ID="9b51b304-a8c0-4277-a841-342b5f84fc65" Name="Occupation" Type="text"/>
+        <Trait ID="ecdbbc67-9a69-40dc-8e9f-745a665ab73a" Name="Orientation" Type="text"/>
+        <Trait ID="338d378b-5235-40ad-8102-0dbe0b32ff84" Name="Role" Type="text"/>
+      </Traits>
+      <Holders/>
+    </CharacterTraitData>
+    <ChartOptions Identifier="InclusivityAnalysis">
+      <FilterSets/>
+    </ChartOptions>
+  </Characters>
+
+  <ScriptNotes/>
+
+  <Navigator>
+    <Tabs>
+      <Tab Selected="Yes" id="b9b7824e-5e89-4b12-8668-01503b77a15b"/>
+    </Tabs>
+  </Navigator>
+
+  <Images/>
+
+  <Outlines Paragraphs="Show" StructureLines="Hide"/>
+
+</FinalDraft>

@@ -1,0 +1,1339 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<FinalDraft DocumentType="Script" Template="No" Version="6">
+
+  <DocumentRef DateTime="20250520T073237" id="eee70d3c-ab5d-4186-b3a7-108d0ef715d0">
+    <XRef DateTime="20250520T072003" id="6390b8c2-2b6f-4930-b103-8e6ac759a917"/>
+  </DocumentRef>
+
+  <Content>
+    <Paragraph Type="Scene Heading" id="2283a09c-f216-4934-bc26-51dcb1d45879">
+      <SceneProperties Length="1 2/8" Page="1" Title="">
+        <SceneArcBeats>
+          <CharacterArcBeat Name="LINDA">
+            <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" OutlineLevel="0" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+          </CharacterArcBeat>
+          <CharacterArcBeat Name="WALTER">
+            <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" OutlineLevel="0" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+          </CharacterArcBeat>
+        </SceneArcBeats>
+      </SceneProperties>
+      <Text>Ext. Sidewalk - Day</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="9eeec3c8-4389-4eef-b8f5-06771d62f9b6">
+      <Text>WALTER walks out with his dog, RANDALL, a big shaggy brown-black good natured mutt. The sky is blue, and the grass is green. A SQUIRREL eats a nut nearby, but RANDALL ignores it. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="aac4f397-7676-413c-8b6a-34d9f7b5a962">
+      <Text>Walter whistles good-naturedly, and a BIRD CHIRPS in a tree alongside him. Walter stops to watch it chirp. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="a88a8bb8-f062-4625-9c9a-0506a9c0fdce">
+      <Text>Randall pulls at the leash, but Walter holds him back, tight. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="91f2fa44-41a1-47a6-8a04-ef8ac19e9148">
+      <Text>Walter</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="62c4052c-8286-4cab-8dc3-a0e39d18cb21">
+      <Text>Sit. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="5271d228-d0f6-4c9a-a2d1-00d242be5f16">
+      <Text>Randall sits reluctantly.</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="a90033ca-495a-46c1-ac1e-e5817330b67b">
+      <Text>While Walter watches the bird, LINDA, and her DOG approach. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="b04151e2-bd2f-421e-9fe5-1777a3420fbe">
+      <Text>Walter turns. Linda’s dog and Randall stand and sniff each other, getting acquainted. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="3c6b9f6a-961c-41ae-bb68-14cf994aab7b">
+      <Text>Walter</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="e7493e2f-081c-4410-8dec-27bcd5dc6811">
+      <Text>Hey </Text>
+      <Text>I</Text>
+      <Text> think our dogs like each other. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="e319b9cb-9936-44b7-841b-c34c3f7f85e6">
+      <Text>Linda</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="b70a5f51-2edf-40c7-b7b9-ec607749523f">
+      <Text>They really do. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="381c3c75-5940-4c81-97ae-386f30670f42">
+      <Text>WaLTER</Text>
+    </Paragraph>
+    <Paragraph Type="Parenthetical" id="48a75d5b-8e3b-4f5d-92b5-7c18f7262793">
+      <Text>(Petting Randall)</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="500388c8-8fb9-44a5-9a31-d3abb6753bc8">
+      <Text>Isn’t that right, Randall?</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="dd2f7ca9-8995-4315-b541-c6e0a411adbd">
+      <Text>Walter stands up. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="47bcdb34-06ca-454a-906f-7621f4e929b4">
+      <Text>Walter</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="31398e7b-9e72-4354-ad4f-19efef58d6cb">
+      <Text>Maybe we should take them on a doggy date. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="ac1baecc-18a5-48ff-a865-a2ddb8c6c3de">
+      <Text>Linda</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="232abfdb-5bdb-48ec-baa4-4e625ce598fe">
+      <Text>Well, Max here’s a boy, but that doesn’t mean a date’s off the table. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="cba985ed-750d-4417-b1bd-6ebd2b55257b">
+      <Text>Walter pauses and calculates. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="aaf5d05c-200e-47fd-9306-0176e180785b">
+      <Text>WALTER</Text>
+    </Paragraph>
+    <Paragraph Type="Parenthetical" id="9e5275fb-1b41-48c7-978e-8f0bca8447a9">
+      <Text>(Hesitantly)</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="9527cc36-ce6b-45df-8ed4-511f3ca83f19">
+      <Text>Yes... I too am a supporter of gay dog marriage. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="0ed8d35e-bd1d-4e7f-ad50-a9e0cac9e51b">
+      <Text>LINDA</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="1cc49a63-ac08-4efe-a9c2-d090ccae3eff">
+      <Text>I meant a regular date.</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="e208b274-a33e-4274-b10b-466603b21162">
+      <Text>Walter looks around. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="c98f437d-4832-4e65-a7c4-e27a5b69a21e">
+      <Text>Linda</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="c405ff31-fc51-4b1a-a070-1256860ff5be">
+      <Text>A human one.</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="dcbdac29-7fb3-4847-99fd-e4840aaae3d5">
+      <Text>Randall looks up at Walter. Walter looks down at Randall and then back up at Linda. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="8e3e354a-40ac-450d-a7a0-e76c668a0a7f">
+      <Text>WaLTER</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="b0225771-e9bd-4bb4-bfba-45436d2db20b">
+      <Text>Really..?</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="6ba8f267-a629-41fe-9d21-a748f8825b20">
+      <Text>LINDA</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="bf3307c9-ab43-4723-a117-0ba207993b23">
+      <Text>No. </Text>
+    </Paragraph>
+    <Paragraph Type="Transition" id="4676f79a-1451-4438-ae99-419baf62e156">
+      <Text>Flash Cut</Text>
+    </Paragraph>
+    <Paragraph Type="Scene Heading" id="977e0a60-e39b-4dff-a704-5b7c08db333f">
+      <SceneProperties Length="2/8" Page="2" Title="">
+        <SceneArcBeats/>
+      </SceneProperties>
+      <Text>Int. Walter’s house: Bathroom - that Evening</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="dec06d5c-07ea-443a-b8be-9d645df36fae">
+      <Text>Walter stands in front of the bathroom mirror combing his hair nice and neat. He’s wearing his best tuxedo, still rather shabby, just like the rest of his house. </Text>
+    </Paragraph>
+    <Paragraph Type="Scene Heading" id="af576d89-bfa6-49f5-95fb-5c1a3edb2d22">
+      <SceneProperties Length="4/8" Page="2" Title="">
+        <SceneArcBeats>
+          <CharacterArcBeat Name="WALTER">
+            <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" OutlineLevel="0" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+          </CharacterArcBeat>
+        </SceneArcBeats>
+      </SceneProperties>
+      <Text>INT. Walter’s house: Living Room - That Night</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="58956d74-27d4-45f0-824a-d781cc5ada70">
+      <Text>The living room is dilapidated, old and encrusted yellow with peeling paint and a worn down carpet. Sitting in the center of the room is an ancient yellow-green striped wingback. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="79165d6b-6d61-4071-8472-ac5df63a74a6">
+      <Text>Walter leaves the bathroom looking spiffy. Randall walks up to him with a tennis ball.</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="e3dab275-8430-4cf9-98e5-fe452a8a47c0">
+      <Text>Walter kneels down. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="1b706aaa-83c7-455b-bac3-cd961d8a7ffb">
+      <Text>Walter</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="3e458956-f67e-4b4f-ad0f-4bd6f74208c3">
+      <Text>Sorry Randy, we’ll play fetch when I’m back. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="dc8e2a11-b5f5-4fa2-80b9-f12123299f07">
+      <Text>The clock reads 7:00 PM. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="e8d7b2d1-e1ba-49e1-826e-b15432138c5f">
+      <Text>The dog looks at the clock.</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="aeb1dc5f-2f37-4c0b-8062-475ae509bdc8">
+      <Text>Walter exits the house. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="c3830214-0f5c-4a36-bd1a-6c1682c25248">
+      <Text>The dog sits, watching the door. </Text>
+    </Paragraph>
+    <Paragraph Type="Scene Heading" id="dba80a99-7986-477b-a7f3-3c4d99ff1587">
+      <SceneProperties Length="2/8" Page="2" Title="">
+        <SceneArcBeats/>
+      </SceneProperties>
+      <Text>Ext. Walter’s House - That NIGHT</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="39933910-a916-4d2f-91a6-eb10232c31a0">
+      <Text>Walter walks back towards his front door, a smirk on his face. The day is late. The wind rustles in the trees and the silver moonlight edges his face with light. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="e69936b5-9ba7-400a-903a-3b57d4a2f7ef">
+      <Text>Walter puts his key in the door and opens it. </Text>
+    </Paragraph>
+    <Paragraph Type="Scene Heading" id="816d9c15-7055-445c-9e5c-1b8fc326191a">
+      <SceneProperties Length="1 3/8" Page="3" Title="">
+        <SceneArcBeats>
+          <CharacterArcBeat Name="RANDALL">
+            <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" OutlineLevel="0" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+          </CharacterArcBeat>
+          <CharacterArcBeat Name="WALTER">
+            <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" OutlineLevel="0" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+          </CharacterArcBeat>
+        </SceneArcBeats>
+      </SceneProperties>
+      <Text>INt. WaLTER'S HOUSE - Night</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="a798ee73-1132-4717-b270-822ea9f8b24c">
+      <Text>Randall is sitting in the old wingback in the center of the room like a human being. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="4242108c-c0d7-4155-a8d0-83f3b00e8f0c">
+      <Text>Randall</Text>
+    </Paragraph>
+    <Paragraph Type="Parenthetical" id="5bcf1b93-cf4c-4883-901a-96351b36a843">
+      <Text>(Booming)</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="acdcb0ac-2006-43be-9faf-68d2002a37ae">
+      <Text>Good evening Walter. My water dish is empty. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="108eae35-a8b8-4ecc-be7e-04bede92a63b">
+      <Text>Walter slowly enters the house. His eyes fixed on what appears to be Randall sitting in the chair like a human being, speaking to him in human tongue. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="737b6a18-3b90-4acf-91ca-cd70de483b40">
+      <Text>Randall also stares at Walter without pause. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="852f97be-2cdd-4b78-8be7-8022927ffb66">
+      <Text>Walter quickly peeks over to the water dish. Indeed it is empty. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="89e6b6af-1c0c-45dc-9659-8bf3afd31ffe">
+      <Text>WALTER</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="73647cf9-622b-43b1-b46c-fd3b035c5fdc">
+      <Text>I’m sorry... Randy. I’ll get your water. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="4ddedfba-9811-40ee-8964-ec866acca37a">
+      <Text>RANDALL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="37ee6235-4dea-4299-87ca-626097dc4801">
+      <Text>Call me Randall, Walter, Randall. My God-given name. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="a73e54c3-6614-4d7a-af28-3f19a58ffc78">
+      <Text>Walter picks up the water dish slowly and fills it up. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="903e3c59-7c91-4e4a-aa11-8baeba6a4196">
+      <Text>WALTER</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="a01df085-533c-435c-9919-a2270726d069">
+      <Text>I thought I named you.</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="a73e54c3-6614-4d7a-af28-3f19a58ffc78">
+      <Text>Walter brings it over to its spot on the floor. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="d48f5a7f-fc94-42f1-a5d8-2993aca3e8fa">
+      <Text>RANDALL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="100d4e8f-6977-4741-a2e2-981250db27ca">
+      <Text>And who put that thought in your head, Walter? </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="a3a2cc9c-f466-41d9-adfa-fedbf60d74a5">
+      <Text>Randall stands up and walks to the dish. He bends over ominously to begin drinking. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="d828f056-4b7f-43f1-8cfe-a36b656ec578">
+      <Text>WALTER</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="77487151-c035-4531-bfb3-acc40a5a1dfa">
+      <Text>So when’d you start walking on your hind legs, Randall?</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="8dc45df7-4e1c-4ef4-802d-2836cf6e9330">
+      <Text>Randall raises a paw for Walter to wait. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="d2ebe3ee-62b2-475b-ac67-e01477b9eb87">
+      <Text>Walter waits, frowning. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="36346ca1-d1dc-464e-a6df-7938aebb7da4">
+      <Text>Randall finishes drinking and sighs.</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="9fa58729-cc44-4207-b178-588e06261a0d">
+      <Text>RANDALL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="b5bbeade-2916-4226-9f98-a3cebb7c22c7">
+      <Text>That is irrelevant, Walter. Would I ask you when you too started toddling?</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="c8b8dc3e-0667-46fd-84d3-0cf9994d2a4e">
+      <Text>WALTER</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="0a159214-65bc-412c-82d8-f1a8566713eb">
+      <Text>It was just a question. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="ee53ccbb-78e0-4c25-9290-2aafd4fe24a9">
+      <Text>RANDALL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="e7255d85-d8e8-4b6f-84eb-6e4868946e10">
+      <Text>Come, Walter. Let us play fetch, as was promised. As was vowed. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="94b8e0dd-529a-455d-9a1e-c329d0e3a2b7">
+      <Text>Walter looks over at the clock. It reads 3:12 AM. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="234d9712-f1b8-433a-81e6-a2f211b53120">
+      <Text>WALTER</Text>
+    </Paragraph>
+    <Paragraph Type="Parenthetical" id="b0924e54-4a16-4a17-b92f-6bface98b9fb">
+      <Text>(sighs)</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="2cfc8c62-a1ca-45b1-ab81-2322d3fc184b">
+      <Text>Okay.</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="77fb7b67-939c-4e66-8d02-3167d4966342">
+      <Text>Walter picks up the ball and goes to the backyard.</Text>
+    </Paragraph>
+    <Paragraph Type="Scene Heading" id="63ccee06-cbad-4bed-8767-d22dfe09689c">
+      <SceneProperties Length="1 7/8" Page="4" Title="">
+        <SceneArcBeats>
+          <CharacterArcBeat Name="RANDALL">
+            <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" OutlineLevel="0" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+          </CharacterArcBeat>
+          <CharacterArcBeat Name="WALTER">
+            <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" OutlineLevel="0" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+          </CharacterArcBeat>
+        </SceneArcBeats>
+      </SceneProperties>
+      <Text>Ext. Walter'S HOUSE: Backyard - Night</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="77fb7b67-939c-4e66-8d02-3167d4966342">
+      <Text>He makes to throw it, but Randall stops him. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="7efdfc6c-5f7e-4a33-a3eb-96a08079c9a7">
+      <Text>Randall plucks the ball from his hand. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="33f8888b-1e6a-46cf-9b78-56dd487e87a6">
+      <Text>RANDALL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="dc7e5c7a-efdf-4fec-891d-958da0872019">
+      <Text>No, Walter. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="083c7962-7308-448e-921d-4cadd641f26a">
+      <Text>Randall throws the ball. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="41e82919-5bf6-4e06-a8e5-d3123018d754">
+      <Text>RandALL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="cb183c91-a2e5-4b51-869f-b6b7099f0534">
+      <Text>Go on now, Walter. Fetch it. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="616ac8f5-4c30-4acd-a5d6-47f5d6fd5097">
+      <Text>Walter looks over at the door behind him. Then he looks at the ball.</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="e3c79593-c6e4-4caa-8604-414b18e8b6e1">
+      <Text>Randall’s black soulless eyes study Walter. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="b82928f6-89f0-4258-a6a9-d0ce3bde3d84">
+      <Text>RANDALL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="4d672007-a44c-4128-909f-15ef47d5b370">
+      <Text>Come, come Walter. You ought to be glad I have matured. Proud of how far I have come. Further than any dog before.</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="4a5958cf-3f39-46b2-82d5-c23643bb1aad">
+      <Text>WalTER</Text>
+    </Paragraph>
+    <Paragraph Type="Parenthetical" id="ff2bf088-abda-4ecc-b0a5-4cd114fbc239">
+      <Text>(Cracks a smile)</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="5e309e5f-9df9-4469-967a-17fc22c6e10c">
+      <Text>I don’t remember anything special, but I’ll indulge you. This once. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="47ce49d2-6b75-4a87-8dff-f691cfe82200">
+      <Text>RANDALL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="1127a03c-79bb-423c-95e9-406f60381acc">
+      <Text>Attaboy, Walter. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="64c37169-0ae8-44f6-9633-773a18cd7275">
+      <Text>Walter sidles over to the ball and picks it up with his hand. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="c965cc09-ccbe-43ef-8ed2-dafebcef3757">
+      <Text>RaNDALL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="4ebcf7ec-2fd2-4fe2-999e-553ceb579fd3">
+      <Text>No, Walter. The mouth. Walter, the mouth.</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="c4fcd17f-8dee-4212-9154-55b3d232a2e4">
+      <Text>Walter drops the ball, perturbed. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="242a8e04-f37c-49c1-8d61-2d557369b072">
+      <Text>RANDALL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="1e584caa-fe61-482c-b763-1c4159fccbef">
+      <Text>Walter, did you not say you would indulge me. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="1b1275fd-f8bc-4796-a974-b396966f476c">
+      <Text>WaLTER</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="c637e0a9-62a5-4c05-97c1-205eda09b082">
+      <Text>Okay Randall, I’m sorry what’s this all about. All the bipedalism, the talking- the whole thing with the ball. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="4b1767c3-d1d7-47da-a8ac-c71187ba1bb3">
+      <Text>RANDALL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="9b6af844-3245-4dff-86b9-2796a4c60dd9">
+      <Text>Do you not walk upright, do you not speak? Do you not throw me a ball and have me return it orally? Why is it right when you do it, but not when I?</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="273f0a44-c3bf-4f23-a111-583f84f02dc0">
+      <Text>WALTER</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="32fc869b-6d14-416e-9191-b9098a96cf92">
+      <Text>What, did you find it demeaning?</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="2233e375-d3b4-4bfa-9cb1-1b32e121e368">
+      <Text>RANDALL</Text>
+    </Paragraph>
+    <Paragraph Type="Parenthetical" id="5ef48c3c-ffe7-497c-b1c9-679d91023bfe">
+      <Text>(Takes step forward)</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="e17c5c6f-92c3-434b-bffc-1c2be4f97e90">
+      <Text>Should I have? </Text>
+    </Paragraph>
+    <Paragraph Type="Parenthetical" id="d7333b6c-3423-4099-879d-e51c859a167a">
+      <Text>(Takes a step forward)</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="e17c5c6f-92c3-434b-bffc-1c2be4f97e90">
+      <Text>Do you find it demeaning to do as I did? </Text>
+    </Paragraph>
+    <Paragraph Type="Parenthetical" id="7d3d07b5-8bfc-4c4b-9bfc-415b6c7c4e19">
+      <Text>(Takes step forward)</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="e17c5c6f-92c3-434b-bffc-1c2be4f97e90">
+      <Text>Were you demeaning me, Walter?</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="c6f4cef0-cda7-4d6e-b293-0597a659dce0">
+      <Text>Walter</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="37befb1f-961b-445d-a780-5a62b051f47b">
+      <Text>No no no. Nothing like that, Randy. Nothing like that. Here, see?</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="b2258441-6237-49cd-b14e-9bfd1b3011aa">
+      <Text>Walter puts the ball in his mouth and begins walking towards him. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="0ccad8cd-67a8-4ced-a8d5-46ee9edc0253">
+      <Text>RANDALL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="198a0899-6dfc-47c9-ae78-761e13413420">
+      <Text AdornmentStyle="-1">Quadrupedally</Text>
+      <Text>. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="16c8d5c0-a264-46b0-8122-d9ccd021c71b">
+      <Text>Walter stops and sighs, claps his hands together and drops to all fours and begins walking towards Randall. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="ef7aaf9f-423c-4af0-aa7d-8ef8438ef1d3">
+      <Text>Randall takes a knee and holds out his paw. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="7c5d8c62-29b3-442a-ae59-221f71fd9e65">
+      <Text>Walter spits out the ball into his paw. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="9162ced4-9531-450d-9a98-3ba4c534fd8b">
+      <Text>Randall and Walter both stand straight up. Walter notices how Randall dwarfs him. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="3f165896-4b94-4ca2-a6fa-6e9cdd9ba5c2">
+      <Text>Randall examines the dirty tennis ball glistening with saliva. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="5f9bf952-0c14-4f0a-b84c-577687bcac63">
+      <Text>Randall drops the ball to the ground and lets it bounce. He wipes his paw on the wall. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="b064055a-e77b-4245-b38c-f6db7bc2fded">
+      <Text>RaNDALL</Text>
+    </Paragraph>
+    <Paragraph Type="Parenthetical" id="16e06b0e-1b98-4716-a32b-c8844fdaad8f">
+      <Text>(Under breath)</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="abe13836-e042-41a1-b6bf-d63277b0f7e5">
+      <Text>Disgusting. </Text>
+    </Paragraph>
+    <Paragraph Type="Scene Heading" id="d93f47f9-b87e-4f5c-b754-2cb6289ee792">
+      <SceneProperties Length="1 7/8" Page="6" Title="">
+        <SceneArcBeats>
+          <CharacterArcBeat Name="RANDALL">
+            <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" OutlineLevel="0" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+          </CharacterArcBeat>
+          <CharacterArcBeat Name="WALTER">
+            <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" OutlineLevel="0" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+          </CharacterArcBeat>
+        </SceneArcBeats>
+      </SceneProperties>
+      <Text>Int. Walter'S HOUSE: LiVING ROOM - Night</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="ee7d92dc-f41d-4562-9a87-407c96fb2634">
+      <Text>Walter and Randall reenter the house.</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="b908c7b5-e1d9-4c12-a22f-32f83705655b">
+      <Text>Walter goes to the bathroom quickly and comes out brushing his teeth.</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="ee7d92dc-f41d-4562-9a87-407c96fb2634">
+      <Text>Randall takes a seat in the central chair and watches the door. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="1d4f2be7-c822-4423-aadf-c1dbb5386197">
+      <Text>Walter walks over to the kitchen sink and continues brushing. His eyes on Randall.</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="303b8c4d-0788-4db3-8c66-ca17897ed941">
+      <Text>RaNDALL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="69b035cd-fe08-421a-931a-1918833c76f4">
+      <Text>Call your mate. Have her bring Max over. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="caaf0642-ae12-486e-a813-d888651de9ef">
+      <Text>Walter pauses and removes the toothbrush. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="8e803c6e-c3c1-4551-9075-ee6f7373c708">
+      <Text>WALTER</Text>
+    </Paragraph>
+    <Paragraph Type="Parenthetical" id="4451cb6b-59db-4315-bc44-05a9762f7049">
+      <Text>(Mouth full of toothpaste)</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="711f0974-a785-4f05-9639-8c556294bdd9">
+      <Text>What? </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="8e25cf58-722c-4cb5-b94c-69d4d5161d91">
+      <Text>Walter spits into the sink and puts water in his mouth. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="e748d457-41da-4055-bccd-50a05c3c9c6d">
+      <Text>RANDALL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="6468ed04-f726-4223-89d8-dcd89fa3b4d4">
+      <Text>Copulation is the right of all creatures. Do not deny it from me. You have certainly taken part tonight. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="fc1fda37-4063-4c70-b2eb-3e1e8191bff8">
+      <Text>WALTER</Text>
+    </Paragraph>
+    <Paragraph Type="Parenthetical" id="c4b1f601-f310-4c52-b19f-88abf3b0c110">
+      <Text>(Finished rinsing)</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="3f23e68d-7301-4888-ba33-ab58273d6533">
+      <Text>What are you saying? I didn’t have enough time for that. Plus, this place is filthy. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="a1ac4b81-02d1-4f71-bd46-b2257869600e">
+      <Text>RANDALL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="33766199-2103-40e7-87fb-bbb6f10157f8">
+      <Text>You said it yourself Walter. You support gay dog marriage, Walter. Bring Maximillian, bring your woman. Let us- (satiate ourselves, together.)</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="1b58ad73-9fee-4565-82d2-7ef0c75d3e2f">
+      <Text>WALTER</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="2e79d36c-165c-4d75-a7ff-d14bd1bd27f5">
+      <Text>Alright, that’s it. I’m taking you to the vet. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="e7433b4e-5218-4147-b8d3-6efbdc3ace3a">
+      <Text>Randall stands up and quickly comes to face Walter. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="fe222b29-594f-4897-9c97-2c0373764d14">
+      <Text>RANDALL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="77cfda27-f707-4595-8cd7-5b7f0d79b095">
+      <Text>The veterinarian need not be involved, Walter. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="370a56fa-d688-4368-9e77-bf63d06df6f3">
+      <Text>WALTER</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="454ceeba-9c15-4380-ae62-a11e7fee8975">
+      <Text>What happened to you? You used to be such a sweet dog. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="3caa58bc-963f-4190-bc60-be82a58dbce1">
+      <Text>RANDALL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="2b720d03-072e-4672-bf85-53f5bd180a8d">
+      <Text>What happened to me? I did what all living things do and grew up. We cannot all be playthings forever. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="ae45956f-609d-4246-847f-3bb9766cbc4f">
+      <Text>WALTER</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="55d56002-c07b-446d-895c-6ab66c3df7fa">
+      <Text>Walking on hind legs. Speaking like a bloated Englishman. Copulating. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="995cb27c-dae5-4fc7-a4b2-da85b63b49ff">
+      <Text>Randall</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="4b60fdb6-3679-47e8-8126-5b9d9c377b34">
+      <Text>You’re a thuggish hypocrite. All </Text>
+      <Text>I</Text>
+      <Text> do is what you have done and yet it is wrong. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="88ac4e29-e2d4-441b-94cf-2d5cf484c6c8">
+      <Text>WALTER</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="07ccbf67-d418-4a46-9a9b-9b0c95a94173">
+      <Text>ITS BECAUSE YOU’RE A DOG. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="bda5e368-cae6-4b97-9db4-b3aea6769d02">
+      <Text>Randall shrinks a little. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="fcf3ae14-09fe-4b46-964d-8e735fce81e5">
+      <Text>WALTER</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="7b555293-a5a8-4f0b-8589-50deb408fd46">
+      <Text>You’re not supposed to do any of that. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="ac6844d7-ddfa-4177-aabf-6a81600b5d6a">
+      <Text>RANDALL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="48b33c2e-cfa0-435a-a192-d89471abbfaa">
+      <Text>I see how it is. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="c08e7daf-5b13-4a70-bd92-94f6fb3f65c7">
+      <Text>Randall gets back onto the floor on all fours. Randall nuzzles up against Walter’s legs. </Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="ff83134c-efdc-4fbd-8a6c-343c559cb801">
+      <Text>WALTER</Text>
+    </Paragraph>
+    <Paragraph Type="Parenthetical" id="1a313103-284d-4507-8d2f-1059a690e67b">
+      <Text>(Softening)</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="66c46938-53cf-45a5-81dd-ebb2cf5b0327">
+      <Text>Its okay now Randy. This is all I wanted.</Text>
+    </Paragraph>
+    <Paragraph Type="Parenthetical" id="589c0655-6d7f-4f66-8832-4285dd03342e">
+      <Text>(Bends down and scratches him behind the ears)</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="4536ba95-815e-4158-aa22-478b0536ace2">
+      <Text>Lets go to bed, Randy. Its late. </Text>
+    </Paragraph>
+    <Paragraph Type="Scene Heading" id="d3d0d0d2-5247-4c10-aa9c-2d648d999172">
+      <SceneProperties Length="2/8" Page="8" Title="">
+        <SceneArcBeats/>
+      </SceneProperties>
+      <Text>Int. WAltER'S HOUSE: Bedroom - Night</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="d8d057ac-aaaf-4234-9aa8-0bc60ebb7760">
+      <Text>Walter lays in his bed, almost already knocked out. Randall attempts curling up at the foot of the bed, but he has trouble. He no longer feels like a dog. </Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="13b2b505-ec64-4dcd-831e-06174a0c5fa9">
+      <Text>Randall stands up, lifts the blankets, and gets in right next to Walter, putting a hairy forelimb around him. </Text>
+    </Paragraph>
+    <Paragraph Type="Transition" id="5afdaaac-638d-49c9-a3c5-c4fc10d47e16">
+      <Text>Fade to black.</Text>
+    </Paragraph>
+    <Paragraph Type="Scene Heading" id="2037215f-dc18-4419-be9c-cadca79238a8">
+      <SceneProperties Length="1/8" Page="8" Title="">
+        <SceneArcBeats/>
+      </SceneProperties>
+    </Paragraph>
+  </Content>
+
+  <Watermarking Opacity="70" Position="Diagonal Descending">
+    <DynamicContent>
+      <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" OutlineLevel="1" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+    </DynamicContent>
+    <Distribution>
+      <Name></Name>
+    </Distribution>
+    <WatermarkImage Height="144"></WatermarkImage>
+  </Watermarking>
+
+  <HeaderAndFooter FooterFirstPage="Yes" FooterVisible="No" HeaderFirstPage="No" HeaderVisible="Yes" StartingPage="1">
+    <Header>
+      <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.25" OutlineLevel="1" RightIndent="-1.00" SpaceBefore="0" Spacing="1" StartsNewPage="No">
+        <Text AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style="">	</Text>
+        <DynamicLabel AdornmentStyle="0" Background="#RRRRGGGGBBBB" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style="" Type="Collated Revisions"/>
+        <Text AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style="">	</Text>
+        <DynamicLabel AdornmentStyle="0" Background="#RRRRGGGGBBBB" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style="" Type="Page #"/>
+        <Text AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style="">.</Text>
+        <Tabstops>
+          <Tabstop Position="4.50" Type="Center"/>
+          <Tabstop Position="7.25" Type="Right"/>
+        </Tabstops>
+      </Paragraph>
+    </Header>
+    <Footer>
+      <Paragraph Alignment="Right" FirstIndent="0.00" Leading="Regular" LeftIndent="1.25" OutlineLevel="1" RightIndent="-1.25" SpaceBefore="0" Spacing="1" StartsNewPage="No">
+        <Text AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style=""> </Text>
+      </Paragraph>
+    </Footer>
+  </HeaderAndFooter>
+
+  <SpellCheckIgnoreLists>
+    <IgnoredRanges/>
+    <IgnoredWords/>
+  </SpellCheckIgnoreLists>
+
+  <PageLayout BackgroundColor="#FFFFFFFFFFFF" BottomMargin="72" BreakDialogueAndActionAtSentences="Yes" DocumentLeading="Normal" FooterMargin="36" ForegroundColor="#000000000000" HeaderMargin="36" InvisiblesColor="#808080808080" TopMargin="72" UsesSmartQuotes="Yes">
+    <PageSize Height="11.00" Width="8.50"/>
+    <AutoCastList AddParentheses="Yes" AutomaticallyGenerate="Yes" CastListElement="Cast List"/>
+  </PageLayout>
+
+  <WindowState Height="856" Left="0" Mode="Normal" Top="63" Width="870"/>
+
+  <TextState Scaling="100" Selection="7311,7311" ShowInvisibles="No"/>
+
+  <ElementSettings Type="General">
+    <FontSpec AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style=""/>
+    <ParagraphSpec Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.50" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No" Type="General"/>
+    <Behavior PaginateAs="General" ReturnKey="General" Shortcut="0" WinShortcut="0"/>
+    <Outline CanHide="No" Level="1"/>
+  </ElementSettings>
+
+  <ElementSettings Type="Scene Heading">
+    <FontSpec AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style="AllCaps"/>
+    <ParagraphSpec Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.50" RightIndent="7.50" SpaceBefore="24" Spacing="1" StartsNewPage="No" Type="Scene Heading"/>
+    <Behavior PaginateAs="Scene Heading" ReturnKey="Action" Shortcut="1" WinShortcut="1"/>
+    <Outline CanHide="No" Level="2"/>
+  </ElementSettings>
+
+  <ElementSettings Type="Action">
+    <FontSpec AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style=""/>
+    <ParagraphSpec Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.50" RightIndent="7.50" SpaceBefore="12" Spacing="1" StartsNewPage="No" Type="Action"/>
+    <Behavior PaginateAs="Action" ReturnKey="Action" Shortcut="2" WinShortcut="2"/>
+    <Outline CanHide="No" Level="1"/>
+  </ElementSettings>
+
+  <ElementSettings Type="Character">
+    <FontSpec AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style="AllCaps"/>
+    <ParagraphSpec Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="3.50" RightIndent="7.25" SpaceBefore="12" Spacing="1" StartsNewPage="No" Type="Character"/>
+    <Behavior PaginateAs="Character" ReturnKey="Dialogue" Shortcut="3" WinShortcut="3"/>
+    <Outline CanHide="No" Level="1"/>
+  </ElementSettings>
+
+  <ElementSettings Type="Parenthetical">
+    <FontSpec AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style=""/>
+    <ParagraphSpec Alignment="Left" FirstIndent="-0.10" Leading="Regular" LeftIndent="3.00" RightIndent="5.50" SpaceBefore="0" Spacing="1" StartsNewPage="No" Type="Parenthetical"/>
+    <Behavior PaginateAs="Parenthetical" ReturnKey="Dialogue" Shortcut="4" WinShortcut="4"/>
+    <Outline CanHide="No" Level="1"/>
+  </ElementSettings>
+
+  <ElementSettings Type="Dialogue">
+    <FontSpec AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style=""/>
+    <ParagraphSpec Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="2.50" RightIndent="6.00" SpaceBefore="0" Spacing="1" StartsNewPage="No" Type="Dialogue"/>
+    <Behavior PaginateAs="Dialogue" ReturnKey="Action" Shortcut="5" WinShortcut="5"/>
+    <Outline CanHide="No" Level="1"/>
+  </ElementSettings>
+
+  <ElementSettings Type="Transition">
+    <FontSpec AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style="AllCaps"/>
+    <ParagraphSpec Alignment="Right" FirstIndent="0.00" Leading="Regular" LeftIndent="5.50" RightIndent="7.10" SpaceBefore="12" Spacing="1" StartsNewPage="No" Type="Transition"/>
+    <Behavior PaginateAs="Transition" ReturnKey="Scene Heading" Shortcut="6" WinShortcut="6"/>
+    <Outline CanHide="No" Level="1"/>
+  </ElementSettings>
+
+  <ElementSettings Type="Shot">
+    <FontSpec AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style="AllCaps"/>
+    <ParagraphSpec Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.50" RightIndent="7.50" SpaceBefore="12" Spacing="1" StartsNewPage="No" Type="Shot"/>
+    <Behavior PaginateAs="Scene Heading" ReturnKey="Action" Shortcut="7" WinShortcut="7"/>
+    <Outline CanHide="No" Level="1"/>
+  </ElementSettings>
+
+  <ElementSettings Type="Cast List">
+    <FontSpec AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style="AllCaps"/>
+    <ParagraphSpec Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.50" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No" Type="Cast List"/>
+    <Behavior PaginateAs="Action" ReturnKey="Action" Shortcut="8" WinShortcut="8"/>
+    <Outline CanHide="No" Level="1"/>
+  </ElementSettings>
+
+  <ElementSettings Type="New Act">
+    <FontSpec AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style="Bold+Underline+AllCaps"/>
+    <ParagraphSpec Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" RightIndent="7.50" SpaceBefore="12" Spacing="1" StartsNewPage="Yes" Type="New Act"/>
+    <Behavior PaginateAs="Scene Heading" ReturnKey="Scene Heading" Shortcut="9" WinShortcut="9"/>
+    <Outline CanHide="No" Level="6"/>
+  </ElementSettings>
+
+  <ElementSettings Type="Sequence">
+    <FontSpec AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style="Bold+Underline+AllCaps"/>
+    <ParagraphSpec Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.25" RightIndent="7.50" SpaceBefore="24" Spacing="1" StartsNewPage="No" Type="Sequence"/>
+    <Behavior PaginateAs="Scene Heading" ReturnKey="Scene Heading" Shortcut="Ctrl+8" WinShortcut="Shift+8"/>
+    <Outline CanHide="No" Level="4"/>
+  </ElementSettings>
+
+  <ElementSettings Type="End of Act">
+    <FontSpec AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style="Bold+Underline+AllCaps"/>
+    <ParagraphSpec Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" RightIndent="7.50" SpaceBefore="24" Spacing="1" StartsNewPage="No" Type="End of Act"/>
+    <Behavior PaginateAs="Character" ReturnKey="New Act" Shortcut="Ctrl+9" WinShortcut="Shift+9"/>
+    <Outline CanHide="No" Level="6"/>
+  </ElementSettings>
+
+  <ElementSettings Type="Summary">
+    <FontSpec AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#87878F8FE0E0" Font="Arial" RevisionID="0" Size="12" Style="HiddenText"/>
+    <ParagraphSpec Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.88" RightIndent="7.50" SpaceBefore="12" Spacing="1" StartsNewPage="No" Type="Summary"/>
+    <Behavior PaginateAs="Outline Body" ReturnKey="Summary" Shortcut="Ctrl+0" WinShortcut="Shift+0"/>
+    <Outline CanHide="Yes" Level="0"/>
+  </ElementSettings>
+
+  <ElementSettings Type="Outline 1">
+    <FontSpec AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#87878F8FE0E0" Font="Arial" RevisionID="0" Size="16" Style="Bold+HiddenText"/>
+    <ParagraphSpec Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.88" RightIndent="7.50" SpaceBefore="16" Spacing="1" StartsNewPage="No" Type="Outline 1"/>
+    <Behavior PaginateAs="Outline" ReturnKey="Summary" Shortcut="Ctrl+1" WinShortcut="Shift+1"/>
+    <Outline CanHide="Yes" Level="7"/>
+  </ElementSettings>
+
+  <ElementSettings Type="Outline 2">
+    <FontSpec AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#87878F8FE0E0" Font="Arial" RevisionID="0" Size="14" Style="Bold+HiddenText"/>
+    <ParagraphSpec Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.12" RightIndent="7.50" SpaceBefore="14" Spacing="1" StartsNewPage="No" Type="Outline 2"/>
+    <Behavior PaginateAs="Outline" ReturnKey="Summary" Shortcut="Ctrl+2" WinShortcut="Shift+2"/>
+    <Outline CanHide="Yes" Level="5"/>
+  </ElementSettings>
+
+  <ElementSettings Type="Outline 3">
+    <FontSpec AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#87878F8FE0E0" Font="Arial" RevisionID="0" Size="12" Style="Bold+HiddenText"/>
+    <ParagraphSpec Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.38" RightIndent="7.50" SpaceBefore="12" Spacing="1" StartsNewPage="No" Type="Outline 3"/>
+    <Behavior PaginateAs="Outline" ReturnKey="Summary" Shortcut="Ctrl+3" WinShortcut="Shift+3"/>
+    <Outline CanHide="Yes" Level="3"/>
+  </ElementSettings>
+
+  <ElementSettings Type="Note">
+    <FontSpec AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#87878F8FE0E0" Font="Arial" RevisionID="0" Size="12" Style="Italic+HiddenText"/>
+    <ParagraphSpec Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.62" RightIndent="7.50" SpaceBefore="12" Spacing="1" StartsNewPage="No" Type="Note"/>
+    <Behavior PaginateAs="Outline" ReturnKey="Summary" Shortcut="Ctrl+4" WinShortcut="Shift+4"/>
+    <Outline CanHide="Yes" Level="1"/>
+  </ElementSettings>
+
+  <TitlePage>
+    <HeaderAndFooter FooterFirstPage="Yes" FooterVisible="No" HeaderFirstPage="No" HeaderVisible="Yes" StartingPage="1">
+      <Header>
+        <Paragraph Alignment="Right" FirstIndent="0.00" Leading="Regular" LeftIndent="1.25" OutlineLevel="1" RightIndent="-1.25" SpaceBefore="0" Spacing="1" StartsNewPage="No">
+          <DynamicLabel AdornmentStyle="0" Background="#RRRRGGGGBBBB" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style="" Type="Page #"/>
+          <Text AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style="">.</Text>
+        </Paragraph>
+      </Header>
+      <Footer>
+        <Paragraph Alignment="Right" FirstIndent="0.00" Leading="Regular" LeftIndent="1.25" OutlineLevel="1" RightIndent="-1.25" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      </Footer>
+    </HeaderAndFooter>
+    <Content>
+      <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No">
+        <Text AdornmentStyle="-1" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style="Underline+AllCaps">Dogman</Text>
+      </Paragraph>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No">
+        <Text AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style="">Written by</Text>
+      </Paragraph>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No">
+        <Text AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style="">Anirudh Valluru</Text>
+      </Paragraph>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Full" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Full" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Full" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Full" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Full" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Full" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Full" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Full" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Full" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No">
+        <Text AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style="">600 Whitetail Rd</Text>
+      </Paragraph>
+      <Paragraph Alignment="Full" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No">
+        <Text AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style="">4698106828</Text>
+      </Paragraph>
+    </Content>
+    <TextState Scaling="100" Selection="110,110" ShowInvisibles="No"/>
+  </TitlePage>
+
+  <SmartType>
+    <Characters>
+      <Character>Walter</Character>
+      <Character>Linda</Character>
+      <Character>Randall</Character>
+    </Characters>
+    <Extensions>
+      <Extension>(V.O.)</Extension>
+      <Extension>(O.S.)</Extension>
+      <Extension>(O.C.)</Extension>
+      <Extension>(CONT'D)</Extension>
+      <Extension>(SUBTITLE)</Extension>
+      <Extension>(TEXT)</Extension>
+    </Extensions>
+    <SceneIntros Separator=". ">
+      <SceneIntro>INT</SceneIntro>
+      <SceneIntro>EXT</SceneIntro>
+      <SceneIntro>I/E</SceneIntro>
+    </SceneIntros>
+    <Locations>
+      <Location>SIDEWALK DAY</Location>
+      <Location>SIDEWALK</Location>
+      <Location>WALTER'S HOUSE</Location>
+      <Location>WALTER'S HOUSE: LIVING ROOM</Location>
+      <Location>WALTER'S HOUSE: BEDROOM</Location>
+    </Locations>
+    <TimesOfDay Separator=" - ">
+      <TimeOfDay>DAY</TimeOfDay>
+      <TimeOfDay>NIGHT</TimeOfDay>
+      <TimeOfDay>AFTERNOON</TimeOfDay>
+      <TimeOfDay>MORNING</TimeOfDay>
+      <TimeOfDay>EVENING</TimeOfDay>
+      <TimeOfDay>LATER</TimeOfDay>
+      <TimeOfDay>MOMENTS LATER</TimeOfDay>
+      <TimeOfDay>CONTINUOUS</TimeOfDay>
+      <TimeOfDay>THE NEXT DAY</TimeOfDay>
+      <TimeOfDay>MAGIC HOUR</TimeOfDay>
+      <TimeOfDay>DAWN</TimeOfDay>
+      <TimeOfDay>DUSK</TimeOfDay>
+      <TimeOfDay>SAME</TimeOfDay>
+      <TimeOfDay>SAME TIME</TimeOfDay>
+      <TimeOfDay>THAT NIGHT</TimeOfDay>
+    </TimesOfDay>
+    <Transitions>
+      <Transition>CUT TO:</Transition>
+      <Transition>FADE IN:</Transition>
+      <Transition>FADE OUT.</Transition>
+      <Transition>FADE TO:</Transition>
+      <Transition>DISSOLVE TO:</Transition>
+      <Transition>BACK TO:</Transition>
+      <Transition>MATCH CUT TO:</Transition>
+      <Transition>JUMP CUT TO:</Transition>
+      <Transition>FADE TO BLACK.</Transition>
+      <Transition>SMASH CUT TO:</Transition>
+      <Transition>CUT TO BLACK.</Transition>
+      <Transition>TIME CUT:</Transition>
+      <Transition>Flash Cut</Transition>
+    </Transitions>
+  </SmartType>
+
+  <MoresAndContinueds>
+    <FontSpec AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style=""/>
+    <DialogueBreaks AutomaticCharacterContinueds="Yes" BottomOfPage="Yes" DialogueBottom="(MORE)" DialogueTop="(CONT'D)" TopOfNext="Yes"/>
+    <SceneBreaks ContinuedNumber="No" SceneBottom="(CONTINUED)" SceneBottomOfPage="No" SceneTop="CONTINUED:" SceneTopOfNext="No"/>
+  </MoresAndContinueds>
+
+  <LockedPages/>
+
+  <Revisions ActiveSet="1" Location="7.75" RevisionMode="No" RevisionsShown="Active" ShowPageColor="No">
+    <Revision FullRevision="No" ID="1" Mark="*" Name="Blue Rev. (mm/dd/yy)" PageColor="#C6C6EDEDFEFE" Style=""/>
+    <Revision FullRevision="No" ID="2" Mark="*" Name="Pink Rev. (mm/dd/yy)" PageColor="#FDFDCCCCD4D4" Style=""/>
+    <Revision FullRevision="No" ID="3" Mark="*" Name="Yellow Rev. (mm/dd/yy)" PageColor="#FDFDFFFFABAB" Style=""/>
+    <Revision FullRevision="No" ID="4" Mark="*" Name="Green Rev. (mm/dd/yy)" PageColor="#D1D1FEFED0D0" Style=""/>
+    <Revision FullRevision="No" ID="5" Mark="*" Name="Goldenrod Rev. (mm/dd/yy)" PageColor="#FAFACDCD3939" Style=""/>
+    <Revision FullRevision="No" ID="6" Mark="*" Name="Buff Rev. (mm/dd/yy)" PageColor="#FCFCEDED9D9D" Style=""/>
+    <Revision FullRevision="No" ID="7" Mark="*" Name="Salmon Rev. (mm/dd/yy)" PageColor="#F8F8AEAE8E8E" Style=""/>
+    <Revision FullRevision="No" ID="8" Mark="*" Name="Cherry Rev. (mm/dd/yy)" PageColor="#FBFBA4A4B4B4" Style=""/>
+    <Revision FullRevision="No" ID="9" Mark="*" Name="Tan Rev. (mm/dd/yy)" PageColor="#FDFDF1F1C7C7" Style=""/>
+    <Revision FullRevision="No" ID="10" Mark="*" Name="2nd White Rev. (mm/dd/yy)" PageColor="#FFFFFFFFFFFF" Style=""/>
+    <Revision FullRevision="No" ID="11" Mark="*" Name="2nd Blue Rev. (mm/dd/yy)" PageColor="#C6C6EDEDFEFE" Style=""/>
+    <Revision FullRevision="No" ID="12" Mark="*" Name="2nd Pink Rev. (mm/dd/yy)" PageColor="#FDFDCCCCD4D4" Style=""/>
+    <Revision FullRevision="No" ID="13" Mark="*" Name="2nd Yellow Rev. (mm/dd/yy)" PageColor="#FDFDFFFFABAB" Style=""/>
+    <Revision FullRevision="No" ID="14" Mark="*" Name="2nd Green Rev. (mm/dd/yy)" PageColor="#D1D1FEFED0D0" Style=""/>
+    <Revision FullRevision="No" ID="15" Mark="*" Name="2nd Goldenrod Rev. (mm/dd/yy)" PageColor="#FAFACDCD3939" Style=""/>
+    <Revision FullRevision="No" ID="16" Mark="*" Name="2nd Buff Rev. (mm/dd/yy)" PageColor="#FCFCEDED9D9D" Style=""/>
+    <Revision FullRevision="No" ID="17" Mark="*" Name="2nd Salmon Rev. (mm/dd/yy)" PageColor="#F8F8AEAE8E8E" Style=""/>
+    <Revision FullRevision="No" ID="18" Mark="*" Name="2nd Cherry Rev. (mm/dd/yy)" PageColor="#FBFBA4A4B4B4" Style=""/>
+    <Revision FullRevision="No" ID="19" Mark="*" Name="2nd Tan Rev. (mm/dd/yy)" PageColor="#FDFDF1F1C7C7" Style=""/>
+  </Revisions>
+
+  <SplitState ActivePanel="1" CardsAcross="2" ShowAction="Yes" ShowSceneTitle="Yes" ShowSummary="Yes" SplitMode="None" SplitterPosition="0">
+    <ScriptPanel DisplayMode="Page">
+      <FontSpec AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Arial" RevisionID="0" Size="12" Style=""/>
+    </ScriptPanel>
+  </SplitState>
+
+  <Macros>
+    <Macro Element="Scene Heading" Name="INT" Shortcut="Ctrl+Alt+1" Text="INT. " Transition="None">
+      <Alias Confirm="No" MatchCase="No" SmartReplace="Yes" Text="" WordOnly="No">
+        <ActivateIn Element="General"/>
+        <ActivateIn Element="Scene Heading"/>
+        <ActivateIn Element="Action"/>
+        <ActivateIn Element="Character"/>
+        <ActivateIn Element="Parenthetical"/>
+        <ActivateIn Element="Dialogue"/>
+        <ActivateIn Element="Transition"/>
+        <ActivateIn Element="Shot"/>
+      </Alias>
+    </Macro>
+    <Macro Element="Scene Heading" Name="EXT" Shortcut="Ctrl+Alt+2" Text="EXT. " Transition="None">
+      <Alias Confirm="No" MatchCase="No" SmartReplace="Yes" Text="" WordOnly="No">
+        <ActivateIn Element="General"/>
+        <ActivateIn Element="Scene Heading"/>
+        <ActivateIn Element="Action"/>
+        <ActivateIn Element="Character"/>
+        <ActivateIn Element="Parenthetical"/>
+        <ActivateIn Element="Dialogue"/>
+        <ActivateIn Element="Transition"/>
+        <ActivateIn Element="Shot"/>
+      </Alias>
+    </Macro>
+    <Macro Element="Scene Heading" Name="I/E" Shortcut="Ctrl+Alt+3" Text="I/E " Transition="None">
+      <Alias Confirm="No" MatchCase="No" SmartReplace="Yes" Text="" WordOnly="No">
+        <ActivateIn Element="General"/>
+        <ActivateIn Element="Scene Heading"/>
+        <ActivateIn Element="Action"/>
+        <ActivateIn Element="Character"/>
+        <ActivateIn Element="Parenthetical"/>
+        <ActivateIn Element="Dialogue"/>
+        <ActivateIn Element="Transition"/>
+        <ActivateIn Element="Shot"/>
+      </Alias>
+    </Macro>
+    <Macro Element="Scene Heading" Name="DAY" Shortcut="Ctrl+Alt+4" Text=" - DAY" Transition="Action">
+      <Alias Confirm="No" MatchCase="No" SmartReplace="Yes" Text="" WordOnly="No">
+        <ActivateIn Element="General"/>
+        <ActivateIn Element="Scene Heading"/>
+        <ActivateIn Element="Action"/>
+        <ActivateIn Element="Character"/>
+        <ActivateIn Element="Parenthetical"/>
+        <ActivateIn Element="Dialogue"/>
+        <ActivateIn Element="Transition"/>
+        <ActivateIn Element="Shot"/>
+      </Alias>
+    </Macro>
+    <Macro Element="Scene Heading" Name="NIGHT" Shortcut="Ctrl+Alt+5" Text=" - NIGHT" Transition="Action">
+      <Alias Confirm="No" MatchCase="No" SmartReplace="Yes" Text="" WordOnly="No">
+        <ActivateIn Element="General"/>
+        <ActivateIn Element="Scene Heading"/>
+        <ActivateIn Element="Action"/>
+        <ActivateIn Element="Character"/>
+        <ActivateIn Element="Parenthetical"/>
+        <ActivateIn Element="Dialogue"/>
+        <ActivateIn Element="Transition"/>
+        <ActivateIn Element="Shot"/>
+      </Alias>
+    </Macro>
+    <Macro Element="Scene Heading" Name="SUNRISE" Shortcut="Ctrl+Alt+6" Text=" - SUNRISE" Transition="Action">
+      <Alias Confirm="No" MatchCase="No" SmartReplace="Yes" Text="" WordOnly="No">
+        <ActivateIn Element="General"/>
+        <ActivateIn Element="Scene Heading"/>
+        <ActivateIn Element="Action"/>
+        <ActivateIn Element="Character"/>
+        <ActivateIn Element="Parenthetical"/>
+        <ActivateIn Element="Dialogue"/>
+        <ActivateIn Element="Transition"/>
+        <ActivateIn Element="Shot"/>
+      </Alias>
+    </Macro>
+    <Macro Element="Scene Heading" Name="MAGIC" Shortcut="Ctrl+Alt+7" Text=" - MAGIC" Transition="Action">
+      <Alias Confirm="No" MatchCase="No" SmartReplace="Yes" Text="" WordOnly="No">
+        <ActivateIn Element="General"/>
+        <ActivateIn Element="Scene Heading"/>
+        <ActivateIn Element="Action"/>
+        <ActivateIn Element="Character"/>
+        <ActivateIn Element="Parenthetical"/>
+        <ActivateIn Element="Dialogue"/>
+        <ActivateIn Element="Transition"/>
+        <ActivateIn Element="Shot"/>
+      </Alias>
+    </Macro>
+    <Macro Element="Parenthetical" Name="CONT" Shortcut="Ctrl+Alt+8" Text="continuing" Transition="Dialogue">
+      <Alias Confirm="No" MatchCase="No" SmartReplace="Yes" Text="" WordOnly="No">
+        <ActivateIn Element="General"/>
+        <ActivateIn Element="Scene Heading"/>
+        <ActivateIn Element="Action"/>
+        <ActivateIn Element="Character"/>
+        <ActivateIn Element="Parenthetical"/>
+        <ActivateIn Element="Dialogue"/>
+        <ActivateIn Element="Transition"/>
+        <ActivateIn Element="Shot"/>
+      </Alias>
+    </Macro>
+    <Macro Element="Parenthetical" Name="INTER" Shortcut="Ctrl+Alt+9" Text="interrupting" Transition="Dialogue">
+      <Alias Confirm="No" MatchCase="No" SmartReplace="Yes" Text="" WordOnly="No">
+        <ActivateIn Element="General"/>
+        <ActivateIn Element="Scene Heading"/>
+        <ActivateIn Element="Action"/>
+        <ActivateIn Element="Character"/>
+        <ActivateIn Element="Parenthetical"/>
+        <ActivateIn Element="Dialogue"/>
+        <ActivateIn Element="Transition"/>
+        <ActivateIn Element="Shot"/>
+      </Alias>
+    </Macro>
+    <Macro Element="None" Name="" Shortcut="Ctrl+Alt+0" Text="" Transition="None">
+      <Alias Confirm="No" MatchCase="No" SmartReplace="Yes" Text="" WordOnly="No">
+        <ActivateIn Element="General"/>
+        <ActivateIn Element="Scene Heading"/>
+        <ActivateIn Element="Action"/>
+        <ActivateIn Element="Character"/>
+        <ActivateIn Element="Parenthetical"/>
+        <ActivateIn Element="Dialogue"/>
+        <ActivateIn Element="Transition"/>
+        <ActivateIn Element="Shot"/>
+      </Alias>
+    </Macro>
+    <Macro Element="Transition" Name="CUTTO" Shortcut="Ctrl+Shift+Alt+1" Text="CUT TO:" Transition="Scene Heading">
+      <Alias Confirm="No" MatchCase="No" SmartReplace="Yes" Text="" WordOnly="No">
+        <ActivateIn Element="General"/>
+        <ActivateIn Element="Scene Heading"/>
+        <ActivateIn Element="Action"/>
+        <ActivateIn Element="Character"/>
+        <ActivateIn Element="Parenthetical"/>
+        <ActivateIn Element="Dialogue"/>
+        <ActivateIn Element="Transition"/>
+        <ActivateIn Element="Shot"/>
+      </Alias>
+    </Macro>
+    <Macro Element="Action" Name="FADEIN" Shortcut="Ctrl+Shift+Alt+2" Text="FADE IN:" Transition="Scene Heading">
+      <Alias Confirm="No" MatchCase="No" SmartReplace="Yes" Text="" WordOnly="No">
+        <ActivateIn Element="General"/>
+        <ActivateIn Element="Scene Heading"/>
+        <ActivateIn Element="Action"/>
+        <ActivateIn Element="Character"/>
+        <ActivateIn Element="Parenthetical"/>
+        <ActivateIn Element="Dialogue"/>
+        <ActivateIn Element="Transition"/>
+        <ActivateIn Element="Shot"/>
+      </Alias>
+    </Macro>
+    <Macro Element="Transition" Name="FADEOUT" Shortcut="Ctrl+Shift+Alt+3" Text="FADE OUT." Transition="Scene Heading">
+      <Alias Confirm="No" MatchCase="No" SmartReplace="Yes" Text="" WordOnly="No">
+        <ActivateIn Element="General"/>
+        <ActivateIn Element="Scene Heading"/>
+        <ActivateIn Element="Action"/>
+        <ActivateIn Element="Character"/>
+        <ActivateIn Element="Parenthetical"/>
+        <ActivateIn Element="Dialogue"/>
+        <ActivateIn Element="Transition"/>
+        <ActivateIn Element="Shot"/>
+      </Alias>
+    </Macro>
+    <Macro Element="Transition" Name="FADETO" Shortcut="Ctrl+Shift+Alt+4" Text="FADE TO:" Transition="Scene Heading">
+      <Alias Confirm="No" MatchCase="No" SmartReplace="Yes" Text="" WordOnly="No">
+        <ActivateIn Element="General"/>
+        <ActivateIn Element="Scene Heading"/>
+        <ActivateIn Element="Action"/>
+        <ActivateIn Element="Character"/>
+        <ActivateIn Element="Parenthetical"/>
+        <ActivateIn Element="Dialogue"/>
+        <ActivateIn Element="Transition"/>
+        <ActivateIn Element="Shot"/>
+      </Alias>
+    </Macro>
+    <Macro Element="Transition" Name="DISSLV" Shortcut="Ctrl+Shift+Alt+5" Text="DISSOLVE TO:" Transition="Scene Heading">
+      <Alias Confirm="No" MatchCase="No" SmartReplace="Yes" Text="" WordOnly="No">
+        <ActivateIn Element="General"/>
+        <ActivateIn Element="Scene Heading"/>
+        <ActivateIn Element="Action"/>
+        <ActivateIn Element="Character"/>
+        <ActivateIn Element="Parenthetical"/>
+        <ActivateIn Element="Dialogue"/>
+        <ActivateIn Element="Transition"/>
+        <ActivateIn Element="Shot"/>
+      </Alias>
+    </Macro>
+    <Macro Element="Transition" Name="BACKTO" Shortcut="Ctrl+Shift+Alt+6" Text="BACK TO:" Transition="Scene Heading">
+      <Alias Confirm="No" MatchCase="No" SmartReplace="Yes" Text="" WordOnly="No">
+        <ActivateIn Element="General"/>
+        <ActivateIn Element="Scene Heading"/>
+        <ActivateIn Element="Action"/>
+        <ActivateIn Element="Character"/>
+        <ActivateIn Element="Parenthetical"/>
+        <ActivateIn Element="Dialogue"/>
+        <ActivateIn Element="Transition"/>
+        <ActivateIn Element="Shot"/>
+      </Alias>
+    </Macro>
+    <Macro Element="Transition" Name="MATCHCUT" Shortcut="Ctrl+Shift+Alt+7" Text="MATCH CUT TO:" Transition="Scene Heading">
+      <Alias Confirm="No" MatchCase="No" SmartReplace="Yes" Text="" WordOnly="No">
+        <ActivateIn Element="General"/>
+        <ActivateIn Element="Scene Heading"/>
+        <ActivateIn Element="Action"/>
+        <ActivateIn Element="Character"/>
+        <ActivateIn Element="Parenthetical"/>
+        <ActivateIn Element="Dialogue"/>
+        <ActivateIn Element="Transition"/>
+        <ActivateIn Element="Shot"/>
+      </Alias>
+    </Macro>
+    <Macro Element="Transition" Name="JUMPCUT" Shortcut="Ctrl+Shift+Alt+8" Text="JUMP CUT TO:" Transition="Scene Heading">
+      <Alias Confirm="No" MatchCase="No" SmartReplace="Yes" Text="" WordOnly="No">
+        <ActivateIn Element="General"/>
+        <ActivateIn Element="Scene Heading"/>
+        <ActivateIn Element="Action"/>
+        <ActivateIn Element="Character"/>
+        <ActivateIn Element="Parenthetical"/>
+        <ActivateIn Element="Dialogue"/>
+        <ActivateIn Element="Transition"/>
+        <ActivateIn Element="Shot"/>
+      </Alias>
+    </Macro>
+    <Macro Element="Transition" Name="FBLACK" Shortcut="Ctrl+Shift+Alt+9" Text="FADE TO BLACK." Transition="None">
+      <Alias Confirm="No" MatchCase="No" SmartReplace="Yes" Text="" WordOnly="No">
+        <ActivateIn Element="General"/>
+        <ActivateIn Element="Scene Heading"/>
+        <ActivateIn Element="Action"/>
+        <ActivateIn Element="Character"/>
+        <ActivateIn Element="Parenthetical"/>
+        <ActivateIn Element="Dialogue"/>
+        <ActivateIn Element="Transition"/>
+        <ActivateIn Element="Shot"/>
+      </Alias>
+    </Macro>
+    <Macro Element="None" Name="" Shortcut="E" Text="" Transition="None">
+      <Alias Confirm="No" MatchCase="No" SmartReplace="Yes" Text="" WordOnly="No">
+        <ActivateIn Element="General"/>
+        <ActivateIn Element="Scene Heading"/>
+        <ActivateIn Element="Action"/>
+        <ActivateIn Element="Character"/>
+        <ActivateIn Element="Parenthetical"/>
+        <ActivateIn Element="Dialogue"/>
+        <ActivateIn Element="Transition"/>
+        <ActivateIn Element="Shot"/>
+      </Alias>
+    </Macro>
+  </Macros>
+
+  <Actors>
+    <Actor MacVoice="" Name="Man 1" Pitch="Normal" Speed="Medium" WinVoice=""/>
+    <Actor MacVoice="" Name="Man 2" Pitch="Normal" Speed="Medium" WinVoice=""/>
+    <Actor MacVoice="" Name="Woman 1" Pitch="Normal" Speed="Medium" WinVoice=""/>
+    <Actor MacVoice="" Name="Woman 2" Pitch="Normal" Speed="Medium" WinVoice=""/>
+    <Actor MacVoice="" Name="Boy 1" Pitch="Normal" Speed="Medium" WinVoice=""/>
+    <Actor MacVoice="" Name="Boy 2" Pitch="Normal" Speed="Medium" WinVoice=""/>
+    <Actor MacVoice="" Name="Girl 1" Pitch="Normal" Speed="Medium" WinVoice=""/>
+    <Actor MacVoice="" Name="Girl 2" Pitch="Normal" Speed="Medium" WinVoice=""/>
+    <Actor MacVoice="" Name="Old Man" Pitch="Normal" Speed="Medium" WinVoice=""/>
+    <Actor MacVoice="" Name="Old Woman" Pitch="Normal" Speed="Medium" WinVoice=""/>
+  </Actors>
+
+  <Cast>
+    <Narrator Actor="Man 1">
+      <Element Type="Character"/>
+      <Element Type="Dialogue"/>
+    </Narrator>
+    <Member Actor="" Character="Walter"/>
+    <Member Actor="" Character="Linda"/>
+    <Member Actor="" Character="Randall"/>
+  </Cast>
+
+  <SceneNumberOptions LeftLocation="0.75" NumberScheme="1A" RightLocation="7.38" ShowNumbersOnLeft="Yes" ShowNumbersOnRight="Yes">
+    <FontSpec AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style=""/>
+  </SceneNumberOptions>
+
+  <CastList SortOption="Alphabetical">
+    <CustomOrder/>
+  </CastList>
+
+  <CharacterHighlighting>
+    <Character Color="#RRRRGGGGBBBB" Name="LINDA" Visible="No"/>
+    <Character Color="#RRRRGGGGBBBB" Name="RANDALL" Visible="No"/>
+    <Character Color="#RRRRGGGGBBBB" Name="WALTER" Visible="No"/>
+  </CharacterHighlighting>
+
+  <ScriptNavigatorPreferences>
+    <TableColumnSettings Filter="" IsSortAscending="Yes" Label="Script" SortColumn="" TableIdentifier="NavDynScenes" id="d07b30b7-dcfb-4b04-9d4c-e9022bc46662"/>
+  </ScriptNavigatorPreferences>
+
+  <AltCollection/>
+
+  <TargetScriptLength>120</TargetScriptLength>
+
+  <ListItems/>
+
+  <DisplayBoards>
+    <DisplayBoard Height="10000" Id="ea5ac6af-4926-415c-897c-51bfeff25831" ScrollOrigin="0,0" Type="Beat" Width="24000" ZoomLevel="100.000"/>
+    <DisplayBoard Height="90" Id="f54e428f-4469-484b-8c9d-7dba54866258" ScrollOrigin="0,0" Type="StoryMap" Width="14600" ZoomLevel="730.000">
+      <Lanes>
+        <Lane Id="6fb4702c-75e3-48dc-a1ec-d4d99bb00755" Label="Outline 1" Level="7" Type="Outline 1"/>
+        <Lane Id="e5cf01df-6e97-482e-b5ad-32f877b5ffa2" Label="Outline 2" Level="5" Type="Outline 2"/>
+      </Lanes>
+    </DisplayBoard>
+  </DisplayBoards>
+
+  <Writers/>
+
+  <WriterMarkup State="Off"/>
+
+  <TagData>
+    <TagCategories>
+      <TagCategory Color="#00003600B700" Id="01fc9642-84ff-4366-b37c-a3068dee57e8" Name="Cast Members" Number="2" Style="Bold"/>
+      <TagCategory Color="#94AA11150000" Id="028a4e2b-b507-4d09-88ab-90e3edae9071" Name="Background Actors" Number="3" Style="Bold"/>
+      <TagCategory Color="#94AA11150000" Id="0377dbe6-77a3-41af-bda8-86eb2468fdbf" Name="Stunts" Number="4" Style="Bold"/>
+      <TagCategory Color="#94AA11150000" Id="04721a56-f54b-49c8-80ad-d53887d6b851" Name="Vehicles" Number="5" Style="Bold"/>
+      <TagCategory Color="#94AA11150000" Id="05c556eb-6bc1-4a3a-b09f-f8b5ba1b6afa" Name="Props" Number="6" Style="Bold"/>
+      <TagCategory Color="#94AA11150000" Id="069e18b8-2109-4f3d-94e7-d802027a60a8" Name="Special Effects" Number="8" Style="Bold"/>
+      <TagCategory Color="#94AA11150000" Id="0726fa85-1e65-4ab8-87de-bf21d09b01f0" Name="Wardrobe" Number="9" Style="Bold"/>
+      <TagCategory Color="#94AA11150000" Id="08ae1eef-32ce-415f-9a9b-0982d2453ec4" Name="Makeup/Hair" Number="10" Style="Bold"/>
+      <TagCategory Color="#94AA11150000" Id="09cb0d1c-ce01-4f22-bb64-b5f2e6c491c6" Name="Animals" Number="11" Style="Bold"/>
+      <TagCategory Color="#94AA11150000" Id="0ae40617-cc7c-48e6-ae2b-5aaecc09986f" Name="Animal Wrangler" Number="12" Style="Bold"/>
+      <TagCategory Color="#94AA11150000" Id="0b0b44c9-aa4b-4c40-88b1-d94472ad7a26" Name="Music" Number="13" Style="Bold"/>
+      <TagCategory Color="#94AA11150000" Id="0ce7d308-096d-4603-8fe8-349f72cd89ff" Name="Sound" Number="15" Style="Bold"/>
+      <TagCategory Color="#94AA11150000" Id="0debb71b-5743-4c53-80cc-e17e841ce645" Name="Set Dressing" Number="17" Style="Bold"/>
+      <TagCategory Color="#94AA11150000" Id="0e7a8fc5-5441-4bad-a9bf-5ddd3fe51c69" Name="Greenery" Number="18" Style="Bold"/>
+      <TagCategory Color="#94AA11150000" Id="0ff5cda4-4d43-4cfe-940f-91380c46fdad" Name="Special Equipment" Number="19" Style="Bold"/>
+      <TagCategory Color="#94AA11150000" Id="109d0eaa-0334-4823-ac0c-b44d3f209dc4" Name="Security" Number="20" Style="Bold"/>
+      <TagCategory Color="#94AA11150000" Id="1179a4b1-70ee-4011-b4a2-809a0af09e92" Name="Additional Labor" Number="21" Style="Bold"/>
+      <TagCategory Color="#94AA11150000" Id="12ab0932-e3b9-4b4a-bcd0-3da1b4e61d5e" Name="Visual Effects" Number="23" Style="Bold"/>
+      <TagCategory Color="#94AA11150000" Id="135cc9d1-c4d5-4d00-83d9-571f584ea9cd" Name="Mechanical Effects" Number="24" Style="Bold"/>
+      <TagCategory Color="#94AA11150000" Id="15b6f4fd-4e74-4ad8-9971-b239d88c2997" Name="Notes" Number="26" Style="Bold"/>
+      <TagCategory Color="#94AA11150000" Id="216f33fd-fc42-4269-be01-b05b18f815a0" Name="Comments" Number="31" Style="Bold"/>
+      <TagCategory Color="#94AA11150000" Id="47b02ff1-5161-4137-b736-f36eebba7643" Name="Camera" Number="7" Style="Bold"/>
+      <TagCategory Color="#94AA11150000" Id="63c140da-ef2b-491a-b416-b46f461abb89" Name="Script Day" Number="27" Style="Bold"/>
+      <TagCategory Color="#94AA11150000" Id="70877d87-30ef-45b6-be46-c6fa94b83a71" Name="Sequence" Number="29" Style="Bold"/>
+      <TagCategory Color="#94AA11150000" Id="849f1ebf-5507-4f33-bff6-3a5b4d73be14" Name="Unit" Number="28" Style="Bold"/>
+      <TagCategory Color="#000000000000" Id="8e5e75c2-713b-47df-a75f-f12648b98ded" Name="Synopsis" Number="1" Style="Bold"/>
+      <TagCategory Color="#94AA11150000" Id="c5e89e4d-f83e-4c28-950c-92a63f1b5f26" Name="Location" Number="30" Style="Bold"/>
+      <TagCategory Color="#94AA11150000" Id="c86eae40-3b01-41c3-a7de-6859e6ec971d" Name="Art Department" Number="16" Style="Bold"/>
+      <TagCategory Color="#94AA11150000" Id="ce04f547-f7ee-40c9-ab66-d95a0c98034e" Name="Miscellaneous" Number="25" Style="Bold"/>
+    </TagCategories>
+  </TagData>
+
+  <Characters>
+    <CharacterTraitData>
+      <Traits>
+        <Trait ID="a771e8a7-0c6f-401c-ab87-b50f83fc64b4" Name="Age" Type="text"/>
+        <Trait ID="6b3a0017-69de-4c7a-b6e8-1d0b4d2ad047" Name="Disability" Type="text"/>
+        <Trait ID="4b987a9f-24dc-44ae-9bb5-0756485c1c80" Name="Ethnicity" Type="text"/>
+        <Trait ID="611965b7-ffab-41a1-a154-023ea8caf768" Name="Gender" Type="text"/>
+        <Trait ID="9b51b304-a8c0-4277-a841-342b5f84fc65" Name="Occupation" Type="text"/>
+        <Trait ID="ecdbbc67-9a69-40dc-8e9f-745a665ab73a" Name="Orientation" Type="text"/>
+        <Trait ID="338d378b-5235-40ad-8102-0dbe0b32ff84" Name="Role" Type="text"/>
+      </Traits>
+      <Holders/>
+    </CharacterTraitData>
+    <ChartOptions Identifier="InclusivityAnalysis"/>
+  </Characters>
+
+  <ScriptNotes/>
+
+  <Navigator>
+    <Tabs>
+      <Tab Selected="Yes" id="d07b30b7-dcfb-4b04-9d4c-e9022bc46662"/>
+    </Tabs>
+  </Navigator>
+
+  <Images/>
+
+  <Outlines Paragraphs="Show" StructureLines="Hide"/>
+
+</FinalDraft>
