@@ -16,7 +16,7 @@ The ZOMBIE struggles to moan: a bloody rag is stuffed in its mouth. A CHAIN arou
 
 A myriad of bags hang from it. Some around its neck, the straps biting in. There's two or three CAMPING PACKS over its shoulders, and a GUITAR CASE slung about its back. 
 
-JADEN stumbles through the brush and turns to see the silhouette of the Zombie standing there. 
+JADEN, a young black woman, stumbles through the brush and turns to see the silhouette of the Zombie standing there. 
 
 She cowers in fear for a moment, then she approaches the Zombie. 
 
@@ -32,7 +32,7 @@ Then it stops and sits on the ground.
 
 Jaden walks a little closer and puts their hand on its cheek. The Zombie doesn't react. It just looks up at them. 
 
-TWO PEOPLE begin walking up. PATRICK, a man wearing nothing a t-shirt, jeans, and an easy smile on his face, and KELLY, a woman covered head to toe in a black trench coat, her face obscured by a gas mask.
+TWO PEOPLE begin walking up. PATRICK, a man wearing nothing a t-shirt, jeans, and an easy smile on his face, and KELLY, a woman wearing a black trench coat, her face obscured by a gas mask.
 
 PATRICK
 Ahoy there!
@@ -41,7 +41,7 @@ Jaden snatches away her hand and backs up.
 
 Kelly comes over to the Zombie and grabs the chain behind its neck and drags it to an upright position. 
 
-KELLY (CONT'D)
+KELLY
 You hungry?
 
 ext. Wooded Hollow - later
@@ -49,16 +49,19 @@ ext. Wooded Hollow - later
 Patrick, Kelly, and Jaden sit in a circle, around a small firepit, eating out of CANS of TOMATO SOUP. 
 
 KELLY
-For a moment, I thought you were a looter. 
+I'm surprised you're unarmed out here.
 
 Kelly's SPOON scrapes the metal at the bottom of the can. 
 Kelly's gas mask is down around her neck. Her face is marred with an ugly scar. Jaden tries not to stare at the scar.
 
 JADEN
-No reason to steal. There's plenty to go around... nowadays at least. 
+I don't see the point. People going around, hurting one another. Torture... Murder...
+
+Jaden shivers.
 
 KELLY
-True. There's no reason to steal from the living when the dead are easy pickings.
+(nods)
+Too many of us dead as-is.
 
 JADEN
 Speaking of the dead... what's up with the zombie? 
@@ -280,14 +283,7 @@ Jaden puts the knife away.
 JADEN
 I had it. 
 
-PATRICK
-You okay hon?
-
-KELLY
-Hon?
-
-PATRICK
-Kidding. Kidding.
+Kelly narrows her eyes.
 
 Jaden walks over to the zombie and begins taking off her pack. 
 
@@ -314,11 +310,6 @@ You can't! I... look! Just look!
 
 The zombie's belagured. Hunched from the weight of the packs, shoes soles are broken in, blood soaking the ground with each footstep.
 
-PATRICK
-That would be us if we were carrying our own things.
-
-JADEN
-We can carry less!
 
 KELLY
 I don't get it. You really feel that bad for it? It isn't innocent.
@@ -431,4 +422,4 @@ THE END
 
 
 
-/* If you're seeing this, you can remove the following stuff - BEAT: {"Review Ranges":[],"Revision":{},"Window Width":1470,"headerString":"v.5","Sidebar Visible":true,"Heading UUIDs":[{"string":"ext. old Road - dAy","uuid":"837465B8-EFE0-45A4-96D5-514FE9372923"},{"string":"ext. Wooded Hollow - later","uuid":"F9FBF8EF-7BB8-499E-9045-25EEF8348CCA"},{"string":"ext. grassy knoll - moments later","uuid":"54EFBB73-E11E-488D-8BC6-04A52575A49D"},{"string":"EXT. OLD ROAD - continuous","uuid":"8836F1E7-137B-4CC9-924E-E2801CDA9FC7"},{"string":"ext. Campfire - later","uuid":"8052C861-A6F4-4055-896C-FED999A023A1"},{"string":"EXT. path - later","uuid":"12140251-C804-4069-A81B-A34AB8D2400F"},{"string":"ext. Woods - That Night","uuid":"2E17EEBC-3240-4212-987C-7BABC7413F5E"},{"string":".Blank Screen: ","uuid":"674AFA9F-516F-42E4-B02C-034F7FD2BF8F"}],"Tags":[],"Active Plugins":[],"Revision Level":0,"Window Height":845,"CharacterData":{"JADEN":{"name":"JADEN","gender":"man"},"KELLY":{"name":"KELLY","gender":"woman"},"PATRICK":{"name":"PATRICK","gender":"man"}},"Caret Position":9925,"Text Length":10488,"TagDefinitions":[]} END_BEAT */
+/* If you're seeing this, you can remove the following stuff - BEAT: {"Review Ranges":[],"Revision":{},"Window Width":1470,"headerString":"v.5.2","Sidebar Visible":true,"Heading UUIDs":[{"string":"ext. old Road - dAy","uuid":"837465B8-EFE0-45A4-96D5-514FE9372923"},{"string":"ext. Wooded Hollow - later","uuid":"F9FBF8EF-7BB8-499E-9045-25EEF8348CCA"},{"string":"ext. grassy knoll - moments later","uuid":"54EFBB73-E11E-488D-8BC6-04A52575A49D"},{"string":"EXT. OLD ROAD - continuous","uuid":"8836F1E7-137B-4CC9-924E-E2801CDA9FC7"},{"string":"ext. Campfire - later","uuid":"8052C861-A6F4-4055-896C-FED999A023A1"},{"string":"EXT. path - later","uuid":"12140251-C804-4069-A81B-A34AB8D2400F"},{"string":"ext. Woods - That Night","uuid":"2E17EEBC-3240-4212-987C-7BABC7413F5E"},{"string":".Blank Screen: ","uuid":"674AFA9F-516F-42E4-B02C-034F7FD2BF8F"}],"Tags":[],"Active Plugins":[],"Revision Level":0,"Window Height":845,"CharacterData":{"JADEN":{"name":"JADEN","gender":"man"},"KELLY":{"name":"KELLY","gender":"woman"},"PATRICK":{"name":"PATRICK","gender":"man"}},"Caret Position":7982,"Text Length":10340,"TagDefinitions":[]} END_BEAT */
