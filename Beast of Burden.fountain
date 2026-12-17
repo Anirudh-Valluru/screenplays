@@ -22,22 +22,24 @@ She cowers in fear for a moment, then she approaches the Zombie.
 
 The Zombie sniffs and turns. Jaden stops in her tracks but sees that it's been bound and gagged.
 
-The Zombie stumbles as close to Jaden as its chain lets it. 
+The Zombie stumbles forwards, then trips and stumbles.
 
-Jaden observes its bags and the guitar case. 
+Jaden looks at the Zombie's legs. They're twisted in brambles. 
 
-The Zombie shakes and struggles, reaching out. Finally a bloody tear runs out of one of its eyes.  
+The Zombie shakes and struggles. Finally a bloody tear runs out of one of its eyes.  
 
 Then it stops and sits on the ground. 
 
-Jaden walks a little closer and puts their hand on its cheek. The Zombie doesn't react. It just looks up at them. 
+Jaden walks a little closer and pulls out a KNIFE. The Zombie doesn't react. It just looks up at them. 
+
+Then Jaden kneels down and cuts the brambles.
 
 TWO PEOPLE begin walking up. PATRICK, a man wearing nothing a t-shirt, jeans, and an easy smile on his face, and KELLY, a woman wearing a black trench coat, her face obscured by a gas mask.
 
 PATRICK
 Ahoy there!
 
-Jaden snatches away her hand and backs up.
+Jaden stows her knife and backs up.
 
 Kelly comes over to the Zombie and grabs the chain behind its neck and drags it to an upright position. 
 
@@ -488,4 +490,4 @@ THE END
 
 
 
-/* If you're seeing this, you can remove the following stuff - BEAT: {"Review Ranges":[],"Revision":{},"Window Width":1470,"headerString":"v.5.3","Sidebar Visible":true,"Heading UUIDs":[{"string":"ext. old Road - dAy","uuid":"837465B8-EFE0-45A4-96D5-514FE9372923"},{"string":"ext. Wooded Hollow - later","uuid":"F9FBF8EF-7BB8-499E-9045-25EEF8348CCA"},{"string":"ext. grassy knoll - moments later","uuid":"54EFBB73-E11E-488D-8BC6-04A52575A49D"},{"string":"EXT. OLD ROAD - continuous","uuid":"8836F1E7-137B-4CC9-924E-E2801CDA9FC7"},{"string":"ext. Campfire - later","uuid":"8052C861-A6F4-4055-896C-FED999A023A1"},{"string":"EXT. FIREPIT - Morning","uuid":"12140251-C804-4069-A81B-A34AB8D2400F"},{"string":"Ext. Woods - Simultaneously","uuid":"52E5EB97-40BB-4F34-870E-A4FB09D7ABBA"},{"string":".FIREPIT","uuid":"DBD00A26-34AC-45FC-B682-48E550992890"},{"string":".WOODS","uuid":"4CC0D4C1-D04A-49FD-BF99-40FB937B4176"},{"string":".FIREPIT ","uuid":"7937AB99-32C5-4DD8-AADA-E077A63BA938"},{"string":".Firepit - Moments later","uuid":"29FD3BEC-637F-45C7-A748-0CA021658879"},{"string":".later","uuid":"3CFC8EC7-2E74-401B-9EC7-B5D1722F9FDB"},{"string":"ext. Wooded trail - simultaneously","uuid":"51E2CFA4-4EA5-4588-BDE3-5A2B59A1234B"},{"string":"ext. Woods - That Night","uuid":"2E17EEBC-3240-4212-987C-7BABC7413F5E"},{"string":".Moments later","uuid":"DD0E3F18-A614-4CFD-82EA-CE23C7913A01"},{"string":".Blank Screen: ","uuid":"674AFA9F-516F-42E4-B02C-034F7FD2BF8F"}],"Tags":[],"Active Plugins":[],"Revision Level":0,"Window Height":845,"CharacterData":{"JADEN":{"name":"JADEN","gender":"man"},"KELLY":{"name":"KELLY","gender":"woman"},"PATRICK":{"name":"PATRICK","gender":"man"}},"Caret Position":10630,"Text Length":11358,"TagDefinitions":[]} END_BEAT */
+/* If you're seeing this, you can remove the following stuff - BEAT: {"Review Ranges":[],"Revision":{},"Window Width":1470,"headerString":"v.6","Sidebar Visible":true,"Heading UUIDs":[{"string":"ext. old Road - dAy","uuid":"837465B8-EFE0-45A4-96D5-514FE9372923"},{"string":"ext. Wooded Hollow - later","uuid":"F9FBF8EF-7BB8-499E-9045-25EEF8348CCA"},{"string":"ext. grassy knoll - moments later","uuid":"54EFBB73-E11E-488D-8BC6-04A52575A49D"},{"string":"EXT. OLD ROAD - continuous","uuid":"8836F1E7-137B-4CC9-924E-E2801CDA9FC7"},{"string":"ext. Campfire - later","uuid":"8052C861-A6F4-4055-896C-FED999A023A1"},{"string":"EXT. FIREPIT - Morning","uuid":"12140251-C804-4069-A81B-A34AB8D2400F"},{"string":"Ext. Woods - Simultaneously","uuid":"52E5EB97-40BB-4F34-870E-A4FB09D7ABBA"},{"string":".FIREPIT","uuid":"DBD00A26-34AC-45FC-B682-48E550992890"},{"string":".WOODS","uuid":"4CC0D4C1-D04A-49FD-BF99-40FB937B4176"},{"string":".FIREPIT ","uuid":"7937AB99-32C5-4DD8-AADA-E077A63BA938"},{"string":".Firepit - Moments later","uuid":"29FD3BEC-637F-45C7-A748-0CA021658879"},{"string":".later","uuid":"3CFC8EC7-2E74-401B-9EC7-B5D1722F9FDB"},{"string":"ext. Wooded trail - simultaneously","uuid":"51E2CFA4-4EA5-4588-BDE3-5A2B59A1234B"},{"string":"ext. Woods - That Night","uuid":"2E17EEBC-3240-4212-987C-7BABC7413F5E"},{"string":".Moments later","uuid":"DD0E3F18-A614-4CFD-82EA-CE23C7913A01"},{"string":".Blank Screen: ","uuid":"674AFA9F-516F-42E4-B02C-034F7FD2BF8F"}],"Tags":[],"Active Plugins":[],"Revision Level":0,"Window Height":845,"CharacterData":{"JADEN":{"name":"JADEN","gender":"man"},"KELLY":{"name":"KELLY","gender":"woman"},"PATRICK":{"name":"PATRICK","gender":"man"}},"Caret Position":1691,"Text Length":11385,"TagDefinitions":[]} END_BEAT */
