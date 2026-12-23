@@ -26,15 +26,11 @@ The Zombie shambles forwards, then trips and stumbles.
 
 Jaden looks at the Zombie's legs. Brambles wind around them biting through the cloth into the skin.
 
-The Zombie shakes and struggles, attempting to reach her. Finally a bloody tear runs out of one of its eyes.  
-
-Then it stops and sits on the ground. 
-
 Jaden walks a little closer and pulls out a KNIFE. The Zombie doesn't react. It just looks up at her. 
 
 Then Jaden kneels down and cuts the brambles off its legs.
 
-TWO PEOPLE begin walking up. PATRICK, a man wearing nothing a t-shirt, jeans, and an easy smile on his face, and KELLY, a woman wearing a black trench coat, her face obscured by a gas mask.
+TWO PEOPLE walk up to her: PATRICK, a man wearing a t-shirt, jeans, and an easy smile, and KELLY, a woman wearing a black trench coat, her face obscured by a gas mask.
 
 PATRICK
 Ahoy there!
@@ -51,26 +47,31 @@ ext. Wooded Hollow - later
 Patrick, Kelly, and Jaden sit in a circle, around the burned-out firepit, eating out of CANS of TOMATO SOUP. 
 
 PATRICK
-I apologize for Kelly's caution. She thinks everything's a threat until proven otherwise.
+So, what you doing so close to the city. Raiding and pillaging are we?
 
 Patrick's SPOON scrapes the metal at the bottom of the can.
 
 Kelly frowns. Her gas mask is down around her neck. Her face is marred with an ugly scar. Jaden tries not to stare at the scar.
 
 JADEN
-I don't see the point in it-- going around, hurting one another. 
+NO! I was just visiting my dad! 
 
 KELLY
-(nods)
-Too many of us dead as-is.
+Patrick's kidding. 
+
+PATRICK
+Yea. No reason to steal from the living. The dead are easy pickings.
+
+KELLY
+Kudos to your dad though. How he lives in that nightmare pit of zombies is beyond me.
 
 JADEN
-Speaking of the dead... what's up with the zombie? 
+
 
 Patrick laughs and stands up.
 
 PATRICK
-I'll show you.
+Was wondering if you'd ask that. I'll show you.
 
 ext. grassy knoll - moments later
 
@@ -466,4 +467,4 @@ THE END
 
 
 
-/* If you're seeing this, you can remove the following stuff - BEAT: {"Review Ranges":[],"Revision":{},"Window Width":1470,"headerString":"v.7","Sidebar Visible":true,"Heading UUIDs":[{"string":"ext. old Road - dAy","uuid":"837465B8-EFE0-45A4-96D5-514FE9372923"},{"string":"ext. Wooded Hollow - later","uuid":"F9FBF8EF-7BB8-499E-9045-25EEF8348CCA"},{"string":"ext. grassy knoll - moments later","uuid":"54EFBB73-E11E-488D-8BC6-04A52575A49D"},{"string":"EXT. OLD ROAD - continuous","uuid":"8836F1E7-137B-4CC9-924E-E2801CDA9FC7"},{"string":"EXT. WOODED HOLLOW - Morning","uuid":"12140251-C804-4069-A81B-A34AB8D2400F"},{"string":".Later","uuid":"3135C1DD-70E4-45B2-88F4-4868771E12E2"},{"string":"Ext. Wooded Hollow - night","uuid":"DD0E3F18-A614-4CFD-82EA-CE23C7913A01"},{"string":".Later","uuid":"434A7DAD-0B22-4260-918F-6DCAE9ADAF92"},{"string":".Blank Screen: ","uuid":"674AFA9F-516F-42E4-B02C-034F7FD2BF8F"}],"Tags":[],"Active Plugins":[],"Revision Level":0,"Window Height":845,"CharacterData":{"JADEN":{"name":"JADEN","gender":"man"},"KELLY":{"name":"KELLY","gender":"woman"},"PATRICK":{"name":"PATRICK","gender":"man"}},"Caret Position":1214,"Text Length":11120,"TagDefinitions":[]} END_BEAT */
+/* If you're seeing this, you can remove the following stuff - BEAT: {"Review Ranges":[],"Revision":{},"Window Width":1470,"headerString":"v.7","Sidebar Visible":true,"Heading UUIDs":[{"string":"ext. old Road - dAy","uuid":"837465B8-EFE0-45A4-96D5-514FE9372923"},{"string":"ext. Wooded Hollow - later","uuid":"F9FBF8EF-7BB8-499E-9045-25EEF8348CCA"},{"string":"ext. grassy knoll - moments later","uuid":"54EFBB73-E11E-488D-8BC6-04A52575A49D"},{"string":"EXT. OLD ROAD - continuous","uuid":"8836F1E7-137B-4CC9-924E-E2801CDA9FC7"},{"string":"EXT. WOODED HOLLOW - Morning","uuid":"12140251-C804-4069-A81B-A34AB8D2400F"},{"string":".Later","uuid":"3135C1DD-70E4-45B2-88F4-4868771E12E2"},{"string":"Ext. Wooded Hollow - night","uuid":"DD0E3F18-A614-4CFD-82EA-CE23C7913A01"},{"string":".Later","uuid":"434A7DAD-0B22-4260-918F-6DCAE9ADAF92"},{"string":".Blank Screen: ","uuid":"674AFA9F-516F-42E4-B02C-034F7FD2BF8F"}],"Tags":[],"Active Plugins":[],"Revision Level":0,"Window Height":845,"CharacterData":{"JADEN":{"name":"JADEN","gender":"man"},"KELLY":{"name":"KELLY","gender":"woman"},"PATRICK":{"name":"PATRICK","gender":"man"}},"Caret Position":2182,"Text Length":11033,"TagDefinitions":[]} END_BEAT */
