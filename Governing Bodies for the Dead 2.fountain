@@ -107,9 +107,19 @@ Half a dozen figures stand silhouetted by the moonlight. They watch the house al
 
 A mud covered hand with overgrown nails drips blood down onto the grass. A mosquito flies and lands on the hand. It drinks deeply. 
 
+ext. Railroad tracks - moments later
+
+A ROLY POLY walks along the metal rail. 
+
+A TRAIN HORN SOUNDS. The roly poly curls up into a ball and rols off the track. 
+
+Light in the distance of the tracks.
+
 int. Kitchen - later
 
 The Father seals the Mother with the hair dryer. 
+
+He checks his watch.
 
 Int. living room - continuous
 
@@ -121,7 +131,7 @@ The two children freeze and look.
 
 INT. KITCHEN - SIMULTANIOUSLY
 
-The Father's head snaps over to look. He hands the Mother the hairdryer and runs to the front door. 
+The Father's head snaps over to look. He hands the Mother the hairdryer and puts his hand on his hip, where a REVOLVER rests.
 
 John enters with his pack. He's covered head to toe in MEDICAL PPE. 
 
@@ -141,13 +151,14 @@ Father looks over to his kids and looks back angrily.
 He grabs him by the wrist and marches him out into the portico.
 
 FATHER
-I have kids in this house. You
+I have kids in this house. You piece of shit.
 
 EXT. NEIGHBORHOOD - SIMULTANIOUSLY
 
 Ten figures stand silhouetted by the moonlight against the starred sky. 
+
 FATHER (O.S.)
-better learn how to hold your tongue while you're here. 
+Learn how to hold your tongue while you're here. 
 
 His voice echoes out into the houses and knolls nearby. 
 
@@ -159,10 +170,26 @@ It screams down past them.
 
 The necks of the figures crack as they look to see it pass. 
 
-Zero figures stand there anymore. 
+Zero figures stand there anymore.
 
-JOHN (O.S.)
+ext. railroad crossing - simultaneously
+
+The red lights blink and the arm gate comes down.
+
+ext. House - simultaneously 
+
+JOHN
 I understand it Dan. I'll listen. 
+
+They hear the railroad crossing's alarm.
+
+Dan looks at his watch. 
+
+DAN
+They shouldn't be here yet. 
+
+JOHN
+They said they'd leave at eight, they'll leave at eight. It can arrive whenever it likes.
 
 int. living room - Simultaniously
 
@@ -220,13 +247,16 @@ They sent the distraction already? I thought we'd have more time.
 JOHN
 I saw it. Its already on the highway. Already past us. 
 
-They all freeze.
+The train horn sounds. They all freeze.
 
 EAS
 EVACUATE NOW. TRAVEL BY NIGHT. WEAR DARK CLOTHING. APPLICABLE LOCATIONS AS FOLLOWS: TARRANT COUNTY. DALLAS COUNTY. MCKINNEY...
 
-YOUNGER DAUGHTER
-Did you?
+They begin rushing out of the house. 
+
+As they leave, the younger daughter drops a stuffed animal as they close the door.
+
+She reaches back.
 
 
 EXT. House - MOments later
@@ -293,4 +323,4 @@ Jerky shadows follow them, and then the zombies that cast them.
 
 
 
-/* If you're seeing this, you can remove the following stuff - BEAT: {"Review Ranges":[],"Revision":{},"Window Width":1187,"Heading UUIDs":[{"string":"int. Living Room - Night","uuid":"07EA31AF-923A-4FDA-B343-8C0E63AD7CDF"},{"string":"int. kitchen - Simultaniously","uuid":"914B2C0F-FEEE-4FDB-9B2B-B6D6FBAA937D"},{"string":"ext. neighborhood - simultaniously","uuid":"CE1BB602-ACB4-46D3-A3C4-C0E908A09A55"},{"string":"INT. LIVING ROOM - moments later","uuid":"3A4D2062-0BD3-4C9E-823C-A57D31126860"},{"string":"int. Kitchen - Simultaniously","uuid":"426023B8-4271-45FA-8B6F-A7365EF838D8"},{"string":"EXT. NEIGHBORHOOD - SIMULTANIOUSLY","uuid":"9BD31658-4A1A-4AFB-BAA5-873BE97327ED"},{"string":"int. kitchen - moments later","uuid":"9A1BF4B0-3EEE-407B-9F42-BE0FCAB37E0B"},{"string":"ext. John's House - Simultanioulsy","uuid":"51F3D5C1-A147-4FF0-BF5E-4FBD7EA55D1B"},{"string":"Int. John's House - Continous","uuid":"40691BFE-3373-4D7B-B21A-39F41C9AE351"},{"string":"int. John's house Bathroom - Continous","uuid":"6F4923F6-C7B0-46D5-8971-9F6D7784ED18"},{"string":"EXT. NEIGHBORHOOD - SIMULTANIOUSLY","uuid":"00D5B0A6-B197-48A0-9E1F-954F4B5C2B07"},{"string":"int. Kitchen - later","uuid":"D12184CE-1765-40D5-9535-BEFB23FBD85F"},{"string":"Int. living room - continuous","uuid":"B58A0CCD-2A18-4EB8-99EC-1A69E8173303"},{"string":"INT. KITCHEN - SIMULTANIOUSLY","uuid":"6FE513C7-6ACA-41C8-81AE-064E1E433F3E"},{"string":"EXT. NEIGHBORHOOD - SIMULTANIOUSLY","uuid":"BAF1E8E2-A7D1-422F-A4C7-CE0928DEBF77"},{"string":"int. living room - Simultaniously","uuid":"BCF088FF-0B11-4B00-9013-69CD601EBD69"},{"string":"EXT. House - MOments later","uuid":"A5F143E0-4DB0-4CFD-8950-FC300CBA1107"}],"CharacterData":{"MOTHER":{"name":"MOTHER","gender":"woman"},"JOHN":{"name":"JOHN","gender":"man"},"WOMAN":{"name":"WOMAN","gender":"woman"},"YOUNGER DAUGHTER":{"gender":"woman","name":"YOUNGER DAUGHTER"},"FATHER":{"gender":"man","name":"FATHER"},"ELDER DAUGHTER":{"gender":"woman","name":"ELDER DAUGHTER"}},"Tags":[],"Active Plugins":[],"Revision Level":0,"Window Height":856,"Caret Position":8678,"Text Length":8681,"TagDefinitions":[]} END_BEAT */
+/* If you're seeing this, you can remove the following stuff - BEAT: {"Review Ranges":[],"Revision":{},"Window Width":1187,"Heading UUIDs":[{"string":"int. Living Room - Night","uuid":"07EA31AF-923A-4FDA-B343-8C0E63AD7CDF"},{"string":"int. kitchen - Simultaniously","uuid":"914B2C0F-FEEE-4FDB-9B2B-B6D6FBAA937D"},{"string":"ext. neighborhood - simultaniously","uuid":"CE1BB602-ACB4-46D3-A3C4-C0E908A09A55"},{"string":"INT. LIVING ROOM - moments later","uuid":"3A4D2062-0BD3-4C9E-823C-A57D31126860"},{"string":"int. Kitchen - Simultaniously","uuid":"426023B8-4271-45FA-8B6F-A7365EF838D8"},{"string":"EXT. NEIGHBORHOOD - SIMULTANIOUSLY","uuid":"9BD31658-4A1A-4AFB-BAA5-873BE97327ED"},{"string":"int. kitchen - moments later","uuid":"9A1BF4B0-3EEE-407B-9F42-BE0FCAB37E0B"},{"string":"ext. John's House - Simultanioulsy","uuid":"51F3D5C1-A147-4FF0-BF5E-4FBD7EA55D1B"},{"string":"Int. John's House - Continous","uuid":"40691BFE-3373-4D7B-B21A-39F41C9AE351"},{"string":"int. John's house Bathroom - Continous","uuid":"6F4923F6-C7B0-46D5-8971-9F6D7784ED18"},{"string":"EXT. NEIGHBORHOOD - SIMULTANIOUSLY","uuid":"00D5B0A6-B197-48A0-9E1F-954F4B5C2B07"},{"string":"ext. Railroad tracks - moments later","uuid":"65C141F8-0668-48D9-A178-F4977D880945"},{"string":"int. Kitchen - later","uuid":"D12184CE-1765-40D5-9535-BEFB23FBD85F"},{"string":"Int. living room - continuous","uuid":"B58A0CCD-2A18-4EB8-99EC-1A69E8173303"},{"string":"INT. KITCHEN - SIMULTANIOUSLY","uuid":"6FE513C7-6ACA-41C8-81AE-064E1E433F3E"},{"string":"EXT. NEIGHBORHOOD - SIMULTANIOUSLY","uuid":"BAF1E8E2-A7D1-422F-A4C7-CE0928DEBF77"},{"string":"ext. railroad crossing - simultaneously","uuid":"B871ADBD-FFDF-4CE1-BB23-8BA215581970"},{"string":"ext. House - simultaneously ","uuid":"7F97C898-FA90-4675-9594-AC5895D573A0"},{"string":"int. living room - Simultaniously","uuid":"BCF088FF-0B11-4B00-9013-69CD601EBD69"},{"string":"EXT. House - MOments later","uuid":"A5F143E0-4DB0-4CFD-8950-FC300CBA1107"}],"CharacterData":{"JOHN":{"name":"JOHN","gender":"man"},"WOMAN":{"name":"WOMAN","gender":"woman"},"FATHER":{"name":"FATHER","gender":"man"},"ELDER DAUGHTER":{"name":"ELDER DAUGHTER","gender":"woman"},"MOTHER":{"name":"MOTHER","gender":"woman"},"YOUNGER DAUGHTER":{"name":"YOUNGER DAUGHTER","gender":"woman"}},"Tags":[],"Active Plugins":[],"Revision Level":0,"Window Height":847,"Caret Position":7470,"Text Length":9387,"TagDefinitions":[]} END_BEAT */
